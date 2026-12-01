@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSVN Catalogue 2026 — Verified Vendors | csvn.in</title>
+<meta name="description" content="CSVN Catalogue 2026 — Verified vendors across 12 categories, Pan India. Download catalogue, view profile, request quote. Zero commission.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:'Plus Jakarta Sans','Inter',system-ui,sans-serif;background:#F8FAFC;color:#0F172A}
+a{text-decoration:none;color:inherit}
+/* NAV v4 SAME */
+.csvn-nav{background:#0F172A;position:sticky;top:0;z-index:1000;border-bottom:1px solid #1E293B}
+.csvn-nav-inner{max-width:1360px;margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;gap:16px;white-space:nowrap}
+.csvn-logo{font-size:28px;font-weight:800;color:#fff}.csvn-logo span{color:#38B6FF}
+.csvn-links{display:flex;gap:2px;margin-left:auto}.csvn-links a{color:#CBD5E1;font-size:14px;font-weight:600;padding:9px 11px;border-radius:999px}.csvn-links a:hover{color:#fff;background:#1E293B}
+.csvn-cta{background:#0D9BF0;color:#fff;font-weight:800;font-size:14px;padding:11px 18px;border-radius:999px}
+.csvn-burger{display:none;margin-left:auto;background:#1E293B;border:1px solid #334155;color:#fff;width:44px;height:44px;border-radius:10px;cursor:pointer;align-items:center;justify-content:center;font-size:20px}
+.csvn-mobile{display:none;border-top:1px solid #1E293B;padding:10px 20px 16px;background:#0F172A}.csvn-mobile a{display:block;color:#E2E8F0;padding:12px 10px;border-radius:10px;font-weight:600}
+.csvn-mobile.open{display:block}
+@media(max-width:1080px){.csvn-links,.csvn-cta{display:none}.csvn-burger{display:flex}.csvn-logo{font-size:24px}}
+.wrap{max-width:1100px;margin:0 auto;padding:22px 16px 40px}
+.hero{background:#0F172A;color:#fff;border-radius:18px;padding:28px 26px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 55%,rgba(13,155,240,.35))}
+.hero h1{font-size:clamp(24px,4vw,34px);margin:6px 0 8px;letter-spacing:-.02em;position:relative}.hero h1 span{color:#38B6FF}
+.hero p{color:#CBD5E1;line-height:1.65;max-width:640px;margin:0;position:relative;font-size:14px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;position:relative}
+.hero-meta span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);padding:7px 12px;border-radius:999px;font-size:12.5px;font-weight:700}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;position:relative}
+.btn-white{background:#fff;color:#0F172A;font-weight:800;padding:12px 18px;border-radius:12px;font-size:14px}
+.btn-blue{background:#0D9BF0;color:#fff;font-weight:800;padding:12px 18px;border-radius:12px;font-size:14px}
+.btn-outline{background:transparent;color:#fff;font-weight:700;padding:12px 16px;border-radius:12px;border:1px solid #475569;font-size:14px;cursor:pointer}
+.filters{background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:16px;margin-top:18px;display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:12px}
+@media(max-width:800px){.filters{grid-template-columns:1fr 1fr}.filters button{grid-column:span 2}}
+.filters input,.filters select{width:100%;padding:12px;border:1px solid #CBD5E1;border-radius:11px;font-size:14px;font-family:inherit}
+.filters button{background:#0F172A;color:#fff;border:none;padding:12px 18px;border-radius:11px;font-weight:800;cursor:pointer}
+.count{font-size:13px;color:#64748B;margin:16px 2px 6px;font-weight:600}
+.cat-head{margin:26px 0 12px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cat-head h2{font-size:18px;margin:0}.cat-head span{font-size:12px;background:#EFF6FF;color:#0369A1;border:1px solid #BFDBFE;padding:4px 10px;border-radius:999px;font-weight:700}
+/* CATALOGUE CARD - compact version of new vendor-detail card */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.vcard{background:#fff;border:1px solid #E2E8F0;border-radius:16px;overflow:hidden;box-shadow:0 12px 28px -18px rgba(15,23,42,.25)}
+.vcard:hover{border-color:#CBD5E1}
+.accent{height:4px;background:linear-gradient(90deg,#0F172A,#0D9BF0,#10B981)}
+.body{padding:16px 18px}
+.top{display:flex;gap:12px;align-items:flex-start}
+.mono{width:48px;height:48px;border-radius:12px;background:#0F172A;color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:800;flex-shrink:0;position:relative}
+.tick{position:absolute;bottom:-5px;right:-5px;width:20px;height:20px;border-radius:999px;background:#059669;color:#fff;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800}
+.name{font-size:16px;font-weight:800;line-height:1.25;margin:0}
+.name a:hover{color:#0D9BF0}
+.sub{font-size:12.5px;color:#475569;font-weight:600;margin:4px 0 0;line-height:1.5}
+.meta{font-size:12px;color:#64748B;margin-top:7px}
+.verified{display:inline-flex;gap:5px;background:#ECFDF5;color:#047857;border:1px solid #A7F3D0;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;margin-top:7px}
+.desc{font-size:13px;line-height:1.65;color:#475569;margin:12px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.tag{background:#F1F5F9;color:#334155;padding:4px 8px;border-radius:7px;font-size:11.5px;font-weight:600}
+.kpi{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px;background:#F8FAFC;padding:10px;border-radius:11px;border:1px solid #E2E8F0}
+.kpi div{background:#fff;padding:7px 9px;border-radius:8px;border:1px solid #F1F5F9}.kpi label{font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#94A3B8}.kpi b{font-size:13px;display:block;margin-top:2px}
+.actions{display:flex;gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid #F1F5F9;flex-wrap:wrap}
+/* CTA: NO WhatsApp, NO Email, NO Website, NO Phone — ONLY Catalogue + View Profile + Request Quote */
+.btn-view,.btn-quote,.btn-cat{flex:1 1 90px}
+.btn-view{flex:1;text-align:center;padding:10px;border:1px solid #CBD5E1;border-radius:11px;font-weight:700;font-size:13px;background:#fff}
+.btn-quote{flex:1;text-align:center;padding:10px;border-radius:11px;font-weight:800;font-size:13px;background:#0D9BF0;color:#fff}
+.btn-cat{flex:1;text-align:center;padding:10px;border-radius:11px;font-weight:700;font-size:13px;background:#0F172A;color:#fff}
+.empty{background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:28px;text-align:center;color:#475569;line-height:1.7}
+.footer{background:#0F172A;color:#CBD5E1;padding:36px 0 18px;margin-top:10px}.footer-grid{max-width:1360px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+@media(max-width:800px){.footer-grid{grid-template-columns:1fr 1fr}}
+.footer h4{color:#fff;margin:0 0 12px;font-size:14px}.footer a{display:block;color:#94A3B8;font-size:13px;padding:5px 0}.footer p{font-size:13px;line-height:1.7;color:#94A3B8;margin:0}
+.footer-logo{font-size:26px;font-weight:800;color:#fff}.footer-logo span{color:#38B6FF}
+.footer-bottom{max-width:1360px;margin:24px auto 0;padding:16px 20px 0;border-top:1px solid #1E293B;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12px;color:#64748B}
+@media print{ .csvn-nav,.filters,.btn-row,.footer{display:none!important} .wrap{max-width:100%;padding:0} .hero{background:#fff!important;color:#0F172A!important;border:1px solid #ddd} .hero p{color:#475569!important} .vcard{break-inside:avoid;box-shadow:none} }
+</style>
+</head>
+<body>
+<header class="csvn-nav"><div class="csvn-nav-inner"><a href="/" class="csvn-logo">CSV<span>N</span></a><nav class="csvn-links"><a href="/">Home</a><a href="/catalogue.html" style="color:#fff;background:#1E293B">Catalogue</a><a href="/about.html">About</a><a href="/payment.html">Payment</a><a href="/contact.html">Contact</a></nav><a href="/list-your-business.html" class="csvn-cta">List Your Business</a><button class="csvn-burger" onclick="document.getElementById('m').classList.toggle('open')">☰</button></div><div class="csvn-mobile" id="m"><a href="/">Home</a><a href="/catalogue.html">Catalogue</a><a href="/about.html">About</a><a href="/payment.html">Payment</a><a href="/contact.html">Contact</a><a href="/list-your-business.html" style="background:#0D9BF0;color:#fff;text-align:center;margin-top:8px;font-weight:800;border-radius:10px">List Your Business</a></div></header>
+<div class="wrap">
+  <div class="hero"><p style="font-size:12px;letter-spacing:.08em;font-weight:800;color:#38B6FF">CSVN.IN • PAN INDIA • 2026</p><h1>CSVN Catalogue <span>2026</span> — Verified Vendors</h1><p>One catalogue for all 12 categories. Search by category, city or service. View profile, download vendor catalogue, or send enquiry. Zero commission — you pay vendor directly.</p><div class="hero-meta"><span>✓ 12 Categories</span><span>✓ GST Verified</span><span>✓ 0% Commission</span><span>✓ Pan India</span></div><div class="btn-row"><a class="btn-white" href="#catalogue">Browse Catalogue ↓</a><a class="btn-blue" href="/CSVM-Catalogue-2026.pdf" target="_blank">📄 Download PDF Catalogue</a><button class="btn-outline" onclick="window.print()">🖨 Print Catalogue</button></div></div>
+  <div class="filters" id="catalogue"><input id="q" placeholder="Search — vendor, service, city…  (e.g. Pest Control, Pune)" oninput="render()"><select id="cat" onchange="render()"><option value="">All Categories</option><option value="facility-management">Facility Management</option><option value="technical-services">Technical Services</option><option value="security-safety">Security & Safety</option><option value="it-technology">IT & Technology</option><option value="office-setup">Office Setup</option><option value="food-catering">Food & Catering</option><option value="transport-logistics">Transport & Logistics</option><option value="marketing-services">Marketing</option><option value="hr-people">HR & People</option><option value="finance-services">Finance</option><option value="travel-services">Travel</option><option value="other-services">Other Services</option></select><input id="city" placeholder="City (e.g. Pune, Mumbai)" oninput="render()"><button onclick="render()">Search</button></div>
+  <div class="count" id="count">Loading catalogue from same 12 JSON files…</div>
+  <div id="list"></div>
+  <div style="background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:18px;margin-top:22px;line-height:1.7;font-size:13.5px;color:#475569"><b style="color:#0F172A">How to use this catalogue:</b> 1) Find vendor → 2) Click View Profile for full details → 3) Click Request Quote to send enquiry → 4) If vendor has catalogue, click Download Catalogue on his profile. To list your business in next catalogue, <a href="/list-your-business.html" style="color:#0D9BF0;font-weight:800">List Your Business — Rs 3,999 / year →</a></div>
+</div>
+<footer class="footer"><div class="footer-grid"><div><div class="footer-logo">CSV<span>N</span></div><p style="margin-top:12px">Corporate Services Vendor Network. GST verified vendors for facility, IT, security, HR, food, transport and more.</p><p style="margin-top:12px">info@csvn.in • +91 87939 32827<br>Nigdi, Pune</p></div><div><h4>Categories</h4><a href="/facility-management.html">Facility Management</a><a href="/technical-services.html">Technical Services</a><a href="/security-safety.html">Security & Safety</a><a href="/it-technology.html">IT & Technology</a></div><div><h4>Company</h4><a href="/about.html">About</a><a href="/list-your-business.html">List Your Business</a><a href="/pricing.html">Pricing</a><a href="/payment.html">Payment</a><a href="/contact.html">Contact</a></div><div><h4>Legal</h4><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/refund-policy.html">Refund Policy</a></div></div><div class="footer-bottom"><span>© 2026 CSVN.in</span><span>Catalogue auto-updates from vendor JSON files</span></div></footer>
+<script>
+const FILES=[['facility-management','Facility Management'],['technical-services','Technical Services'],['security-safety','Security & Safety'],['it-technology','IT & Technology'],['office-setup','Office Setup'],['food-catering','Food & Catering'],['transport-logistics','Transport & Logistics'],['marketing-services','Marketing'],['hr-people','HR & People'],['finance-services','Finance'],['travel-services','Travel'],['other-services','Other Services']];
+let ALL=[];
+async function fetchOne(f){ for(const u of ['https://cdn.jsdelivr.net/gh/iicpindia/b2bCSVN@main/data/'+f+'.json','https://raw.githubusercontent.com/iicpindia/b2bCSVN/main/data/'+f+'.json']){ try{ const r=await fetch(u); if(!r.ok) continue; const j=await r.json(); return Array.isArray(j)?j:(j.vendors||[]);}catch(e){} } return []; }
+async function load(){ const res=await Promise.allSettled(FILES.map(([f])=>fetchOne(f))); ALL=[]; res.forEach((r,i)=>{ if(r.status==='fulfilled') r.value.forEach(v=>ALL.push({...v,_cat:FILES[i][0],_catLabel:FILES[i][1]})); }); render(); }
+function slugify(s){ return String(s||'').toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''); }
+function render(){
+  const q=(document.getElementById('q').value||'').toLowerCase(); const cat=document.getElementById('cat').value; const city=(document.getElementById('city').value||'').toLowerCase();
+  let list=ALL.filter(v=>{
+    if(cat && v._cat!==cat) return false;
+    if(city && !( (v.city||'').toLowerCase().includes(city) || (v.serviceCities||[]).join(' ').toLowerCase().includes(city) )) return false;
+    if(q){ const hay=[v.name,v.city,v.subcategory,v.service,v.description,(v.offerings||[]).join(' ')].join(' ').toLowerCase(); if(!hay.includes(q)) return false; }
+    return true;
+  });
+  document.getElementById('count').textContent = list.length + ' vendor(s) in catalogue' + (cat?' • '+cat:'') + (ALL.length? ' • Total live: '+ALL.length:'');
+  const wrap=document.getElementById('list'); wrap.innerHTML='';
+  if(!list.length){ wrap.innerHTML='<div class="empty"><b>No vendors found.</b><br>Try another category / city, or <a href="/list-your-business.html" style="color:#0D9BF0;font-weight:800">list your business</a> to appear here.</div>'; return; }
+  // Group by category
+  const groups={}; list.forEach(v=>{ (groups[v._catLabel]=groups[v._catLabel]||[]).push(v); });
+  Object.keys(groups).forEach(label=>{
+    const h=document.createElement('div'); h.className='cat-head'; h.innerHTML='<h2>'+label+'</h2><span>'+groups[label].length+' vendors</span>'; wrap.appendChild(h);
+    const g=document.createElement('div'); g.className='grid'; wrap.appendChild(g);
+    groups[label].forEach(v=>{
+      const slug=v.slug||slugify(v.name); const offerings=v.offerings||[]; const links=Array.isArray(v.catalogueLinks)?v.catalogueLinks.filter(Boolean):[];
+      const el=document.createElement('div'); el.className='vcard';
+      el.innerHTML='<div class="accent"></div><div class="body"><div class="top"><div class="mono">'+(v.name||'V').trim().charAt(0).toUpperCase()+'<span class="tick">✓</span></div><div style="min-width:0"><p class="name"><a href="/vendor-detail.html?vendor='+encodeURIComponent(slug)+'">'+(v.name||'Vendor')+'</a></p><p class="sub">'+(v.subcategory||v.service||label)+' • '+(v.serviceCities? v.serviceCities.slice(0,2).join(', ') : (v.city||''))+'</p><div class="meta">📍 '+(v.city||'')+', '+(v.state||'')+' • Avg. response &lt; 2 hrs • Audited 2026</div><span class="verified">✓ Verified Supplier</span></div></div><p class="desc">'+(v.description||'')+'</p><div class="tags">'+offerings.slice(0,4).map(t=>'<span class="tag">'+t+'</span>').join('')+'</div><div class="kpi"><div><label>Min. Order</label><b>'+(v.minOrder||'Rs 999+')+'</b></div><div><label>Experience</label><b>'+(v.years? v.years+' Yrs':'—')+'</b></div></div><div class="actions"><a class="btn-view" href="/vendor-detail.html?vendor='+encodeURIComponent(slug)+'">View Profile →</a>'+(links.length?'<a class="btn-cat" href="'+links[0]+'" target="_blank" rel="noopener">📄 Catalogue</a>':'<a class="btn-cat" href="/vendor-detail.html?vendor='+encodeURIComponent(slug)+'#quote">📄 Catalogue on Request</a>')+'<a class="btn-quote" href="/vendor-detail.html?vendor='+encodeURIComponent(slug)+'#quote">💬 Request Quote</a></div></div>';
+      g.appendChild(el);
+    });
+  });
+}
+load();
+</script>
+</body>
+</html>
