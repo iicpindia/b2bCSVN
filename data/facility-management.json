@@ -1,0 +1,792 @@
+[
+  {
+    "id": 101,
+    "slug": "shieldguard-corporate-pest-mumbai-400069",
+    "name": "ShieldGuard Corporate Pest & Facility",
+    "category": "facility-management",
+    "subcategory": "pest-control",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "area": "Andheri East, Mumbai",
+    "pincode": "400069",
+    "servicePincodes": [
+      "400069",
+      "400059",
+      "400093",
+      "400072",
+      "400099"
+    ],
+    "serviceCities": [
+      "Mumbai",
+      "Thane",
+      "Navi Mumbai"
+    ],
+    "offerings": [
+      "Industrial Rodent Control",
+      "Cleanroom Fumigation",
+      "Annual Facility AMC",
+      "HACCP Certified"
+    ],
+    "description": "ISO 9001:2015 certified corporate pest management provider serving pharma, food and IT campuses across MMR.",
+    "minOrder": "Annual / Quarterly",
+    "years": 12,
+    "email": "sales@shieldguard.in",
+    "phone": "919820003344",
+    "whatsapp": "919820003344",
+    "gst": "27AABCS1234R1ZM",
+    "website": "https://shieldguard.in",
+    "catalogueLinks": [
+      "https://shieldguard.in/services-catalogue-2024.pdf"
+    ],
+    "certifications": [
+      "ISO 9001:2015",
+      "MSME",
+      "HACCP"
+    ],
+    "verifiedOn": "2025-03-12",
+    "paymentTerms": "30 days credit",
+    "workingHours": "Mon-Sat, 9:00 AM to 7:00 PM",
+    "companyType": "Private Limited",
+    "responseTime": "Under 1 hr",
+    "lat": 19.1136,
+    "lng": 72.8697
+  },
+  {
+    "id": 102,
+    "slug": "pestshield-india-pune-411057",
+    "name": "PestShield India Pvt. Ltd.",
+    "category": "facility-management",
+    "subcategory": "pest-control",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "area": "Hinjewadi Phase 2, Pune",
+    "pincode": "411057",
+    "servicePincodes": [
+      "411057",
+      "411045",
+      "411027",
+      "411014",
+      "412115"
+    ],
+    "serviceCities": [
+      "Pune",
+      "PCMC"
+    ],
+    "offerings": [
+      "Termite Pre-Construction",
+      "Rodent Baiting",
+      "Mosquito Fogging",
+      "Bed Bug Treatment"
+    ],
+    "description": "Licensed pest control operator for residential societies, corporate offices and warehousing units in Pune and PCMC.",
+    "minOrder": "Rs 15,000",
+    "years": 15,
+    "email": "info@pestshieldindia.com",
+    "phone": "919822004455",
+    "whatsapp": "919822004455",
+    "gst": "27AABCP5678K1Z9",
+    "website": "https://pestshieldindia.com",
+    "catalogueLinks": [],
+    "certifications": [
+      "Licensed PCO",
+      "MSME"
+    ],
+    "verifiedOn": "2025-03-10",
+    "paymentTerms": "15 days credit",
+    "workingHours": "Mon-Sat, 9:00 AM to 6:30 PM",
+    "companyType": "Private Limited",
+    "responseTime": "Under 2 hrs",
+    "lat": 18.5913,
+    "lng": 73.7389
+  },
+  {
+    "id": 103,
+    "slug": "greenleaf-eco-pest-bengaluru-560066",
+    "name": "GreenLeaf Eco Pest Solutions",
+    "category": "facility-management",
+    "subcategory": "pest-control",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "area": "Whitefield, Bengaluru",
+    "pincode": "560066",
+    "servicePincodes": [
+      "560066",
+      "560048",
+      "560037",
+      "560103",
+      "560016"
+    ],
+    "serviceCities": [
+      "Bengaluru",
+      "Whitefield",
+      "KR Puram"
+    ],
+    "offerings": [
+      "Eco-Friendly Gel Treatment",
+      "Cockroach Control",
+      "Anti-Termite Barrier",
+      "Green Pest Management"
+    ],
+    "description": "Eco-conscious pest management using low-toxicity chemicals, ideal for hospitals, schools and green-certified buildings.",
+    "minOrder": "Rs 8,000",
+    "years": 8,
+    "email": "hello@greenleafeco.in",
+    "phone": "919845006677",
+    "whatsapp": "919845006677",
+    "gst": "29AABCG9012M1Z4",
+    "website": "https://greenleafeco.in",
+    "catalogueLinks": [
+      "https://greenleafeco.in/eco-services.pdf"
+    ],
+    "certifications": [
+      "ISO 14001:2015",
+      "GreenPro"
+    ],
+    "verifiedOn": "2025-03-14",
+    "paymentTerms": "Advance / 15 days",
+    "workingHours": "Mon-Sat, 8:30 AM to 7:00 PM",
+    "companyType": "Private Limited",
+    "responseTime": "Under 3 hrs",
+    "lat": 12.9698,
+    "lng": 77.75
+  },
+  {
+    "id": 104,
+    "slug": "terminatorx-commercial-pest-delhi-ncr-122016",
+    "name": "TerminatorX Commercial Pest Control",
+    "category": "facility-management",
+    "subcategory": "pest-control",
+    "city": "Delhi NCR",
+    "state": "Haryana",
+    "area": "Udyog Vihar, Gurugram",
+    "pincode": "122016",
+    "servicePincodes": [
+      "122016",
+      "122002",
+      "122001",
+      "110020",
+      "201301"
+    ],
+    "serviceCities": [
+      "Gurugram",
+      "Delhi",
+      "Noida",
+      "Faridabad"
+    ],
+    "offerings": [
+      "Wood Borer Treatment",
+      "Snake & Wildlife Removal",
+      "Fumigation",
+      "Bird Netting Installation"
+    ],
+    "description": "Large-scale pest control contractor for warehouses, malls, hotels and factory canteens across NCR.",
+    "minOrder": "Rs 20,000",
+    "years": 18,
+    "email": "corporate@terminatorx.in",
+    "phone": "919811008899",
+    "whatsapp": "919811008899",
+    "gst": "06AABCT3456P1Z7",
+    "website": "https://terminatorx.in",
+    "catalogueLinks": [
+      "https://terminatorx.in/commercial-plans.pdf",
+      "https://terminatorx.in/fumigation-sop.pdf"
+    ],
+    "certifications": [
+      "ISO 9001:2015",
+      "ISPM-15",
+      "MSME"
+    ],
+    "verifiedOn": "2025-02-28",
+    "paymentTerms": "30 days credit",
+    "workingHours": "Mon-Sat, 9:00 AM to 7:00 PM",
+    "companyType": "Private Limited",
+    "responseTime": "Under 4 hrs",
+    "lat": 28.4595,
+    "lng": 77.0266
+  },
+  {
+    "id": 105,
+    "slug": "safespace-pest-chennai-600058",
+    "name": "SafeSpace Pest Solutions",
+    "category": "facility-management",
+    "subcategory": "pest-control",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "area": "Ambattur Industrial Estate, Chennai",
+    "pincode": "600058",
+    "servicePincodes": [
+      "600058",
+      "600050",
+      "600040",
+      "600032",
+      "600098"
+    ],
+    "serviceCities": [
+      "Chennai",
+      "Sriperumbudur",
+      "Chengalpattu"
+    ],
+    "offerings": [
+      "Cockroach Gel",
+      "Rodent Control",
+      "Mosquito Control",
+      "Termite Treatment"
+    ],
+    "description": "Rapid-response pest control for offices, retail chains and F&B outlets with 24x7 emergency support.",
+    "minOrder": "Rs 10,000",
+    "years": 13,
+    "email": "support@safespacepest.in",
+    "phone": "919840009900",
+    "whatsapp": "919840009900",
+    "gst": "33AABCS2345Q1Z6",
+    "website": "https://safespacepest.in",
+    "catalogueLinks": [
+      "https://safespacepest.in/service-catalogue.pdf"
+    ],
+    "certifications": [
+      "Licensed PCO",
+      "ISO 9001:2015"
+    ],
+    "verifiedOn": "2025-03-05",
+    "paymentTerms": "Advance / 30 days",
+    "workingHours": "Mon-Sun, 7:00 AM to 9:00 PM",
+    "companyType": "Private Limited",
+    "responseTime": "Under 1 hr",
+    "lat": 13.1143,
+    "lng": 80.1548
+  },
+  {
+    "id": 106,
+    "slug": "urbanshield-facility-pest-hyderabad-500081",
+    "name": "UrbanShield Facility & Pest Management",
+    "category": "facility-management",
+    "subcategory": "pest-control",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "area": "HITEC City, Hyderabad",
+    "pincode": "500081",
+    "servicePincodes": [
+      "500081",
+      "500032",
+      "500019",
+      "500084"
+    ],
+    "serviceCities": [
+      "Hyderabad",
+      "Secunderabad",
+      "Gachibowli"
+    ],
+    "offerings": [
+      "Integrated Pest Management",
+      "Warehouse Fumigation",
+      "Rodent Proofing",
+      "Snake Catchers"
+    ],
+    "description": "IPM-certified pest control with emphasis on prevention, monitoring and documentation for corporate clients.",
+    "minOrder": "Rs 12,000",
+    "years": 10,
+    "email": "contact@urbanshield.in",
+    "phone": "919848007788",
+    "whatsapp": "919848007788",
+    "gst": "36AABCU7890N1Z2",
+    "website": "https://urbanshield.in",
+    "catalogueLinks": [],
+    "certifications": [
+      "IPM Certified",
+      "MSME"
+    ],
+    "verifiedOn": "2025-03-01",
+    "paymentTerms": "30 days credit",
+    "workingHours": "Mon-Sat, 9:00 AM to 6:00 PM",
+    "companyType": "Private Limited",
+    "responseTime": "Under 2 hrs",
+    "lat": 17.4435,
+    "lng": 78.3772
+  },
+  {
+    "id": 107,
+    "slug": "apex-fumigation-termite-pune-410501",
+    "name": "Apex Fumigation & Termite Services",
+    "category": "facility-management",
+    "subcategory": "pest-control",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "area": "Chakan MIDC, Pune",
+    "pincode": "410501",
+    "servicePincodes": [
+      "410501",
+      "412105",
+      "410505",
+      "411019"
+    ],
+    "serviceCities": [
+      "Pune",
+      "Chakan",
+      "Talegaon"
+    ],
+    "offerings": [
+      "Container Fumigation",
+      "Pre & Post Construction Anti-Termite",
+      "Wood Preservation",
+      "ISPM-15 Compliance"
+    ],
+    "description": "Specialist in export container fumigation and structural termite treatment for industrial and logistics clients.",
+    "minOrder": "Rs 25,000",
+    "years": 20,
+    "email": "ops@apexfumigation.in",
+    "phone": "919823001133",
+    "whatsapp": "919823001133",
+    "gst": "27AABCA6789W1Z1",
+    "website": "https://apexfumigation.in",
+    "catalogueLinks": [
+      "https://apexfumigation.in/ispm15-guide.pdf"
+    ],
+    "certifications": [
+      "ISPM-15",
+      "ISO 9001:2015",
+      "MSME"
+    ],
+    "verifiedOn": "2025-02-20",
+    "paymentTerms": "50% advance, balance on completion",
+    "workingHours": "Mon-Sat, 8:00 AM to 6:00 PM",
+    "companyType": "Partnership",
+    "responseTime": "Under 3 hrs",
+    "lat": 18.76,
+    "lng": 73.86
+  },
+  {
+    "id": 108,
+    "slug": "cleanmark-hygiene-pest-mumbai-400051",
+    "name": "CleanMark Hygiene & Pest Control",
+    "category": "facility-management",
+    "subcategory": "pest-control",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "area": "BKC, Mumbai",
+    "pincode": "400051",
+    "servicePincodes": [
+      "400051",
+      "400013",
+      "400070",
+      "400072"
+    ],
+    "serviceCities": [
+      "Mumbai",
+      "Navi Mumbai"
+    ],
+    "offerings": [
+      "Combined Pest & Hygiene AMC",
+      "Hand Sanitizer Stations",
+      "Washroom Hygiene",
+      "Rodent Control"
+    ],
+    "description": "Integrated pest control and facility hygiene services for corporate offices, coworking spaces and hospitals.",
+    "minOrder": "Annual AMC",
+    "years": 7,
+    "email": "sales@cleanmarkhygiene.in",
+    "phone": "919820005577",
+    "whatsapp": "919820005577",
+    "gst": "27AABCC2345X1Z8",
+    "website": "https://cleanmarkhygiene.in",
+    "catalogueLinks": [
+      "https://cleanmarkhygiene.in/amc-plans.pdf"
+    ],
+    "certifications": [
+      "ISO 9001:2015",
+      "MSME"
+    ],
+    "verifiedOn": "2025-03-08",
+    "paymentTerms": "Quarterly billing",
+    "workingHours": "Mon-Sat, 9:00 AM to 7:00 PM",
+    "companyType": "Private Limited",
+    "responseTime": "Under 2 hrs",
+    "lat": 19.0596,
+    "lng": 72.8656
+  },
+  {
+    "id": 109,
+    "slug": "pestpro-technical-bengaluru-560058",
+    "name": "PestPro Technical Services",
+    "category": "facility-management",
+    "subcategory": "pest-control",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "area": "Peenya Industrial Area, Bengaluru",
+    "pincode": "560058",
+    "servicePincodes": [
+      "560058",
+      "560022",
+      "560073",
+      "560010"
+    ],
+    "serviceCities": [
+      "Bengaluru",
+      "Tumakuru Road",
+      "Nelamangala"
+    ],
+    "offerings": [
+      "Commercial Fumigation",
+      "Rodent Baiting",
+      "Cockroach Control",
+      "Anti-Termite Treatment"
+    ],
+    "description": "Technology-driven pest control for factories and warehouses with digital monitoring and reporting.",
+    "minOrder": "Rs 9,000",
+    "years": 9,
+    "email": "info@pestpro.in",
+    "phone": "919845002244",
+    "whatsapp": "919845002244",
+    "gst": "29AABCP2345R1Z8",
+    "website": "https://pestpro.in",
+    "catalogueLinks": [
+      "https://pestpro.in/industrial-services.pdf"
+    ],
+    "certifications": [
+      "MSME",
+      "Licensed PCO"
+    ],
+    "verifiedOn": "2025-03-03",
+    "paymentTerms": "15 days credit",
+    "workingHours": "Mon-Sat, 9:00 AM to 6:00 PM",
+    "companyType": "Private Limited",
+    "responseTime": "Under 2 hrs",
+    "lat": 13.029,
+    "lng": 77.515
+  },
+  {
+    "id": 110,
+    "slug": "national-pest-control-delhi-ncr-110020",
+    "name": "National Pest Control Co.",
+    "category": "facility-management",
+    "subcategory": "pest-control",
+    "city": "Delhi NCR",
+    "state": "Delhi",
+    "area": "Okhla Phase 2, New Delhi",
+    "pincode": "110020",
+    "servicePincodes": [
+      "110020",
+      "110025",
+      "110013",
+      "110024",
+      "201301"
+    ],
+    "serviceCities": [
+      "Delhi",
+      "Noida",
+      "Ghaziabad"
+    ],
+    "offerings": [
+      "General Pest Control",
+      "Termite Treatment",
+      "Mosquito Control",
+      "Bird Control"
+    ],
+    "description": "Trusted pest control for government offices, schools and residential complexes across Delhi NCR.",
+    "minOrder": "Rs 7,500",
+    "years": 14,
+    "email": "sales@nationalpest.in",
+    "phone": "919811003366",
+    "whatsapp": "919811003366",
+    "gst": "07AABCN6789T1Z2",
+    "website": "https://nationalpest.in",
+    "catalogueLinks": [],
+    "certifications": [
+      "MSME",
+      "Shop Act"
+    ],
+    "verifiedOn": "2025-02-25",
+    "paymentTerms": "Cash / UPI on completion",
+    "workingHours": "Mon-Sat, 9:00 AM to 6:00 PM",
+    "companyType": "Proprietorship",
+    "responseTime": "Under 4 hrs",
+    "lat": 28.5355,
+    "lng": 77.271
+  },
+  {
+    "id": 111,
+    "slug": "quickshield-pest-mumbai-400013",
+    "name": "QuickShield Pest Care",
+    "category": "facility-management",
+    "subcategory": "pest-control",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "area": "Lower Parel, Mumbai",
+    "pincode": "400013",
+    "servicePincodes": [
+      "400013",
+      "400018",
+      "400012",
+      "400011"
+    ],
+    "serviceCities": [
+      "South Mumbai",
+      "Central Mumbai"
+    ],
+    "offerings": [
+      "Cockroach Control",
+      "Mosquito Fogging",
+      "Rodent Control"
+    ],
+    "description": "Affordable pest control services for small offices, shops and apartments in Mumbai.",
+    "minOrder": "Rs 5,000",
+    "years": 5,
+    "email": "hello@quickshield.in",
+    "phone": "919820009988",
+    "whatsapp": "919820009988",
+    "gst": "27AABCQ1122A1Z3",
+    "website": "https://quickshield.in",
+    "catalogueLinks": [],
+    "certifications": [
+      "Shop Act"
+    ],
+    "verifiedOn": "2025-03-11",
+    "paymentTerms": "Payment on completion",
+    "workingHours": "Mon-Sat, 10:00 AM to 7:00 PM",
+    "companyType": "Proprietorship",
+    "responseTime": "Under 6 hrs",
+    "lat": 19.001,
+    "lng": 72.828
+  },
+  {
+    "id": 112,
+    "slug": "bioguard-pest-pune-411018",
+    "name": "BioGuard Pest Management",
+    "category": "facility-management",
+    "subcategory": "pest-control",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "area": "Pimpri, Pune",
+    "pincode": "411018",
+    "servicePincodes": [
+      "411018",
+      "411017",
+      "411034",
+      "411044"
+    ],
+    "serviceCities": [
+      "Pimpri-Chinchwad",
+      "Pune"
+    ],
+    "offerings": [
+      "Bio-Friendly Pest Control",
+      "Termite Treatment",
+      "Ant Control"
+    ],
+    "description": "Eco-friendly pest control using herbal and bio-pesticide formulations for sensitive environments.",
+    "minOrder": "Rs 6,500",
+    "years": 6,
+    "email": "info@bioguardpest.in",
+    "phone": "919823005544",
+    "whatsapp": "919823005544",
+    "gst": "27AABCB2233B1Z4",
+    "website": "https://bioguardpest.in",
+    "catalogueLinks": [
+      "https://bioguardpest.in/bio-pesticides.pdf"
+    ],
+    "certifications": [
+      "Udyam Aadhar"
+    ],
+    "verifiedOn": "2025-03-06",
+    "paymentTerms": "Payment on completion",
+    "workingHours": "Mon-Sat, 9:00 AM to 6:00 PM",
+    "companyType": "Proprietorship",
+    "responseTime": "Under 5 hrs",
+    "lat": 18.6298,
+    "lng": 73.7997
+  },
+  {
+    "id": 113,
+    "slug": "ecotermite-solutions-hyderabad-500032",
+    "name": "EcoTermite Solutions",
+    "category": "facility-management",
+    "subcategory": "pest-control",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "area": "Gachibowli, Hyderabad",
+    "pincode": "500032",
+    "servicePincodes": [
+      "500032",
+      "500081",
+      "500019"
+    ],
+    "serviceCities": [
+      "Hyderabad",
+      "Rangareddy"
+    ],
+    "offerings": [
+      "Termite Pre-Treatment",
+      "Wood Protection",
+      "Post-Construction Treatment"
+    ],
+    "description": "Termite-only specialist for builders and architects needing certified pre-construction treatment.",
+    "minOrder": "Rs 12,000",
+    "years": 4,
+    "email": "contact@ecotermite.in",
+    "phone": "919848001122",
+    "whatsapp": "919848001122",
+    "gst": "36AABCE3344C1Z5",
+    "website": "https://ecotermite.in",
+    "catalogueLinks": [],
+    "certifications": [
+      "Licensed PCO"
+    ],
+    "verifiedOn": "2025-03-09",
+    "paymentTerms": "40% advance, balance on completion",
+    "workingHours": "Mon-Sat, 9:30 AM to 6:30 PM",
+    "companyType": "Partnership",
+    "responseTime": "Under 8 hrs",
+    "lat": 17.44,
+    "lng": 78.348
+  },
+  {
+    "id": 114,
+    "slug": "citywide-pest-chennai-600032",
+    "name": "CityWide Pest Control",
+    "category": "facility-management",
+    "subcategory": "pest-control",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "area": "Guindy, Chennai",
+    "pincode": "600032",
+    "servicePincodes": [
+      "600032",
+      "600025",
+      "600042",
+      "600097"
+    ],
+    "serviceCities": [
+      "Chennai city",
+      "Tambaram"
+    ],
+    "offerings": [
+      "General Pest Control",
+      "Mosquito Control",
+      "Rodent Control",
+      "Snake Removal"
+    ],
+    "description": "Family-run pest control business serving Chennai households and shops for over 8 years.",
+    "minOrder": "Rs 4,500",
+    "years": 8,
+    "email": "sales@citywidepest.in",
+    "phone": "919840003344",
+    "whatsapp": "919840003344",
+    "gst": "33AABCC4455D1Z6",
+    "website": "https://citywidepest.in",
+    "catalogueLinks": [],
+    "certifications": [
+      "Shop Act",
+      "Udyam Aadhar"
+    ],
+    "verifiedOn": "2025-03-04",
+    "paymentTerms": "Payment on completion",
+    "workingHours": "Mon-Sat, 9:00 AM to 7:00 PM",
+    "companyType": "Proprietorship",
+    "responseTime": "Under 6 hrs",
+    "lat": 13.0067,
+    "lng": 80.2206
+  },
+  {
+    "id": 115,
+    "slug": "shield-and-save-pest-bengaluru-560100",
+    "name": "Shield & Save Pest Services",
+    "category": "facility-management",
+    "subcategory": "pest-control",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "area": "Electronic City, Bengaluru",
+    "pincode": "560100",
+    "servicePincodes": [
+      "560100",
+      "560102",
+      "560068",
+      "560076"
+    ],
+    "serviceCities": [
+      "Electronic City",
+      "HSR Layout",
+      "Bommanahalli"
+    ],
+    "offerings": [
+      "Cockroach Gel",
+      "Mosquito Control",
+      "General Disinfection"
+    ],
+    "description": "Budget-friendly pest control for startups and small businesses in Electronic City and HSR Layout.",
+    "minOrder": "Rs 3,000",
+    "years": 3,
+    "email": "hello@shieldsave.in",
+    "phone": "919845001133",
+    "whatsapp": "919845001133",
+    "gst": "29AABCS5566E1Z7",
+    "website": "https://shieldsave.in",
+    "catalogueLinks": [],
+    "certifications": [
+      "Udyam Aadhar"
+    ],
+    "verifiedOn": "2025-03-13",
+    "paymentTerms": "UPI on completion",
+    "workingHours": "Mon-Sat, 10:00 AM to 6:00 PM",
+    "companyType": "Proprietorship",
+    "responseTime": "Under 12 hrs",
+    "lat": 12.8452,
+    "lng": 77.6602
+  },
+  {
+    "id": 116,
+    "slug": "sark-pest-control-by-rd-satara-415001",
+    "name": "Sark Pest Control by RD",
+    "category": "facility-management",
+    "subcategory": "pest-control",
+    "city": "Satara",
+    "state": "Maharashtra",
+    "area": "Satara, Maharashtra",
+    "pincode": "415001",
+    "servicePincodes": [
+      "415001",
+      "415002",
+      "415004",
+      "415519",
+      "411001"
+    ],
+    "serviceCities": [
+      "Satara",
+      "Pune"
+    ],
+    "offerings": [
+      "General Pest Control (GPC)",
+      "Termite Control",
+      "Rodent Control",
+      "Cockroach Control",
+      "Bed Bug Treatment",
+      "Mosquito Control",
+      "Ant Control",
+      "Fly Control",
+      "Commercial Pest Management",
+      "Industrial Pest Control",
+      "AMC Pest Control Services"
+    ],
+    "description": "Professional pest management for residential, commercial, industrial and corporate clients across Satara and Pune, specialising in general pest control, termite treatment, rodent and bed bug control.",
+    "minOrder": "Rs 1,000",
+    "years": 14,
+    "email": "sarkpestcontrolbyrd10@gmail.com",
+    "phone": "919561173595",
+    "whatsapp": "919561173595",
+    "gst": "27ANBPD5355M1ZV",
+    "website": "http://sarkpestcontrol.in",
+    "catalogueLinks": [
+      "https://drive.google.com/file/d/1FPZrQeLqkpz1vMbTZ35hZZWomGjPrzE4/view"
+    ],
+    "certifications": [
+      "GST Verified",
+      "Shop Act",
+      "Udyam Aadhar"
+    ],
+    "verifiedOn": "2025-03-15",
+    "paymentTerms": "Payment upon service completion / as per agreement",
+    "workingHours": "9:00 AM to 9:00 PM (all days)",
+    "companyType": "Proprietorship",
+    "responseTime": "Under 24 hrs",
+    "lat": 17.6805,
+    "lng": 74.0183
+  }
+]
