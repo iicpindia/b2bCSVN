@@ -140,6 +140,14 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
 .footer-logo{font-size:26px;font-weight:800;color:#fff}
 .footer-logo span{color:#38B6FF}
 .footer-bottom{max-width:1360px;margin:28px auto 0;padding:18px 20px 0;border-top:1px solid #1E293B;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#64748B}
+
+/* CATALOGUE BAR - NEW LOOK ONLY, uses existing catalogueLinks field from JSON */
+.catalogue-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:14px;padding:14px 16px}
+.catalogue-bar b{font-size:14px}
+.catalogue-bar span{font-size:12.5px;color:#475569;display:block;margin-top:2px}
+.btn-catalogue{display:inline-flex;align-items:center;gap:7px;background:#0F172A;color:#fff;font-weight:800;font-size:13.5px;padding:11px 16px;border-radius:11px;white-space:nowrap}
+.btn-catalogue:hover{background:#1E293B}
+.btn-catalogue-outline{display:inline-flex;align-items:center;gap:7px;background:#fff;color:#0F172A;font-weight:700;font-size:13.5px;padding:11px 16px;border-radius:11px;border:1px solid #CBD5E1;white-space:nowrap;cursor:pointer}
 </style>
 </head>
 <body>
@@ -210,6 +218,15 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
       </div>
     </article>
 
+    <!-- ===== CATALOGUE — uses vendor.catalogueLinks from JSON. If no catalogue, shows 'On Request' ===== -->
+    <div class="catalogue-bar" id="catalogueBar">
+      <div><b>📄 Vendor Catalogue</b><span id="catalogueText">Catalogue available on request — send enquiry and vendor will share full catalogue.</span></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap" id="catalogueBtns">
+        <button class="btn-catalogue-outline" onclick="openQuoteModal()">Request Catalogue via Enquiry →</button>
+      </div>
+    </div>
+
+
     <div class="detail-grid">
       <div>
         <div class="card">
@@ -229,6 +246,7 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
             <tr><td>City / Pincode</td><td id="dPincode">—</td></tr>
             <tr><td>Working Hours</td><td>Mon – Sat, 10 AM – 6 PM IST</td></tr>
             <tr><td>Response Time</td><td>Within 2 hours (working hours)</td></tr>
+            <tr><td>Catalogue</td><td id="dCatalogue">On Request</td></tr>
             <tr><td>Commission</td><td>0% — You pay vendor directly</td></tr>
           </table>
         </div>
@@ -293,7 +311,7 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
 <footer class="footer"><div class="footer-grid"><div><div class="footer-logo">CSV<span>N</span></div><p style="margin-top:12px">Corporate Services Vendor Network. GST verified vendors for facility management, IT, security, HR, food, transport and more.</p><p style="margin-top:12px">Email: info@csvn.in<br>+91 87939 32827<br>Nigdi, Pune</p></div><div><h4>Categories</h4><a href="/facility-management.html">Facility Management</a><a href="/technical-services.html">Technical Services</a><a href="/security-safety.html">Security &amp; Safety</a><a href="/it-technology.html">IT &amp; Technology</a><a href="/hr-people.html">HR &amp; People</a></div><div><h4>Company</h4><a href="/about.html">About Us</a><a href="/list-your-business.html">List Your Business</a><a href="/pricing.html">Pricing</a><a href="/payment.html">Payment</a><a href="/contact.html">Contact Us</a></div><div><h4>Legal</h4><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/refund-policy.html">Refund Policy</a></div></div><div class="footer-bottom"><span>© 2026 CSVN.in - All rights reserved.</span><span>Made in India • Pan India Directory</span></div></footer>
 
 <script>
-/* ===== FUNCTIONALITY UNCHANGED FROM v11 — ONLY CARD LOOK CHANGED ===== */
+/* ===== FUNCTIONALITY UNCHANGED FROM v11 — v12 adds Catalogue display only (catalogueLinks field) — ONLY CARD LOOK CHANGED ===== */
 let currentVendor = null;
 function getParam(name){ try{ return new URLSearchParams(location.search).get(name)||''; }catch(e){ return ''; } }
 function slugify(s){ return String(s||'').toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''); }
@@ -394,6 +412,7 @@ function renderVendor(v, file, similar){
   document.getElementById('modalVendor').textContent = name;
   // Bookmark state
   updateBookmarkUI();
+  renderCatalogue(v);
   // Similar
   if(similar && similar.length){
     document.getElementById('similarWrap').style.display='block';
@@ -405,6 +424,30 @@ function renderVendor(v, file, similar){
     });
   }
 }
+
+function renderCatalogue(v){
+  const links = Array.isArray(v.catalogueLinks) ? v.catalogueLinks.filter(Boolean) : (v.catalogueLink ? [v.catalogueLink] : (v.catalogue ? [v.catalogue] : []));
+  const btns = document.getElementById('catalogueBtns');
+  const txt = document.getElementById('catalogueText');
+  const dCat = document.getElementById('dCatalogue');
+  if(!btns) return;
+  if(links.length){
+    txt.textContent = 'Vendor has shared ' + links.length + ' catalogue file(s). Download below.';
+    btns.innerHTML = '';
+    links.forEach((u,i)=>{
+      const a=document.createElement('a'); a.className='btn-catalogue'; a.href=u; a.target='_blank'; a.rel='noopener';
+      a.textContent = (links.length>1 ? '📄 Download Catalogue '+(i+1) : '📄 Download Catalogue');
+      btns.appendChild(a);
+    });
+    const req=document.createElement('button'); req.className='btn-catalogue-outline'; req.textContent='Request Latest Catalogue →'; req.onclick=()=>openQuoteModal(); btns.appendChild(req);
+    if(dCat) dCat.innerHTML = links.map((u,i)=>'<a href="'+u+'" target="_blank" rel="noopener" style="color:#0D9BF0;font-weight:700">Download Catalogue '+(links.length>1?(i+1):'')+' →</a>').join(' &nbsp; ');
+  } else {
+    txt.textContent = 'Catalogue available on request — send enquiry and vendor will share full catalogue.';
+    btns.innerHTML = '<button class="btn-catalogue-outline" onclick="openQuoteModal()">Request Catalogue via Enquiry →</button>';
+    if(dCat) dCat.textContent = 'On Request';
+  }
+}
+
 function toggleBookmark(){
   if(!currentVendor) return;
   const slug = currentVendor.slug || slugify(currentVendor.name);
