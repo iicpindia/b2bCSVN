@@ -81,6 +81,8 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
 .btn-share:hover{background:#F8FAFC;border-color:#94A3B8}
 .btn-quote{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:11px 20px;border-radius:12px;font-size:14px;font-weight:800;color:#fff;background:#0D9BF0;border:1px solid #0D9BF0;box-shadow:0 8px 20px -8px rgba(13,155,240,.7);flex:1;white-space:nowrap;cursor:pointer}
 .btn-quote:hover{background:#0284C7}
+.btn-catalogue-cta{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:11px 18px;border-radius:12px;font-size:14px;font-weight:800;color:#fff;background:#0F172A;border:1px solid #0F172A;white-space:nowrap;cursor:pointer;flex:1}
+.btn-catalogue-cta:hover{background:#1E293B}
 @media(min-width:700px){.btn-share,.btn-quote{flex:none}}
 /* DETAIL LAYOUT - SAME AS BEFORE, ONLY SPACING */
 .detail-grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:18px}
@@ -210,8 +212,10 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
         </div>
         <div class="vcard-bottom">
           <div class="clients"><b>Serves:</b> <span id="vClients">—</span></div>
+          <!-- CTA: NO WhatsApp, NO Email, NO Website, NO Phone Number — ONLY Catalogue + Share + Request Quote -->
           <div class="actions">
-            <button class="btn-share" onclick="shareProfile()">↗ Share Profile</button>
+            <button class="btn-catalogue-cta" id="ctaCatalogueBtn" onclick="handleCtaCatalogue()">📄 Catalogue</button>
+            <button class="btn-share" onclick="shareProfile()">↗ Share</button>
             <button class="btn-quote" onclick="openQuoteModal()">💬 Request Quote</button>
           </div>
         </div>
@@ -431,6 +435,9 @@ function renderCatalogue(v){
   const txt = document.getElementById('catalogueText');
   const dCat = document.getElementById('dCatalogue');
   if(!btns) return;
+  // CTA Catalogue button — SAME logic as catalogue bar
+  const ctaBtn = document.getElementById('ctaCatalogueBtn');
+  if(ctaBtn){ if(links.length){ ctaBtn.textContent='📄 Catalogue'; } else { ctaBtn.textContent='📄 Catalogue on Request'; } }
   if(links.length){
     txt.textContent = 'Vendor has shared ' + links.length + ' catalogue file(s). Download below.';
     btns.innerHTML = '';
