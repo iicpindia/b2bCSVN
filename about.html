@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSVN · About — Corporate Services Vendor Network | csvn.in</title>
+<meta name="description" content="CSVN is an India-focused B2B visibility network connecting corporate service providers with decision-makers. No commissions, no middlemen.">
+<link rel="canonical" href="https://csvn.in/about.html">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:'Plus Jakarta Sans','Inter',system-ui,sans-serif;background:#F8FAFC;color:#0F172A;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+/* === TOP NAV v4 - POLISHED, SAME ON ALL PAGES === */
+.csvn-nav{background:#0F172A;position:sticky;top:0;z-index:1000;border-bottom:1px solid #1E293B;box-shadow:0 8px 30px -12px rgba(0,0,0,.45)}
+.csvn-nav-inner{max-width:1360px;margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;gap:16px;flex-wrap:nowrap;white-space:nowrap}
+.csvn-logo{font-size:28px;font-weight:800;letter-spacing:-.02em;color:#fff;line-height:1;flex-shrink:0}
+.csvn-logo span{color:#38B6FF}
+.csvn-links{display:flex;gap:2px;margin-left:auto;align-items:center;flex-wrap:nowrap;flex-shrink:0}
+.csvn-links a{color:#CBD5E1;font-size:14px;font-weight:600;padding:9px 11px;border-radius:999px;white-space:nowrap}
+.csvn-links a:hover{color:#fff;background:#1E293B}
+.csvn-links a.active{color:#fff;background:#1E293B;box-shadow:inset 0 0 0 1px #334155}
+.csvn-cta{background:#0D9BF0;color:#fff;font-weight:800;font-size:14px;padding:11px 18px;border-radius:999px;white-space:nowrap;flex-shrink:0;box-shadow:0 8px 20px -8px rgba(13,155,240,.7)}
+.csvn-cta:hover{background:#0284C7}
+.csvn-burger{display:none;margin-left:auto;background:#1E293B;border:1px solid #334155;color:#fff;width:44px;height:44px;border-radius:10px;cursor:pointer;align-items:center;justify-content:center;flex-shrink:0;font-size:20px}
+.csvn-mobile{display:none;border-top:1px solid #1E293B;padding:10px 20px 16px;background:#0F172A}
+.csvn-mobile a{display:block;color:#E2E8F0;padding:12px 10px;border-radius:10px;font-weight:600;font-size:15px}
+.csvn-mobile a:hover{background:#1E293B}
+.csvn-mobile a.cta{background:#0D9BF0;color:#fff;text-align:center;margin-top:8px;font-weight:800}
+@media(max-width:1080px){.csvn-links,.csvn-cta{display:none}.csvn-burger{display:flex}.csvn-nav-inner{padding:0 12px;height:60px}.csvn-logo{font-size:24px}}
+.csvn-mobile.open{display:block}
+/* === HERO - POLISHED === */
+.hero{background:linear-gradient(180deg,#0F172A 0%,#0B2A44 58%,#0D9BF0 100%);color:#fff;padding:56px 0 0;overflow:hidden}
+.hero-inner{max-width:1360px;margin:0 auto;padding:0 20px 44px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);padding:7px 13px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.badge i{width:8px;height:8px;background:#38B6FF;border-radius:50%;display:inline-block;box-shadow:0 0 0 4px rgba(56,182,255,.25)}
+.hero h1{font-size:clamp(36px,5.2vw,56px);line-height:1.02;letter-spacing:-.03em;margin:18px 0 10px;font-weight:800}
+.hero h1 span{color:#38B6FF}
+.hero p.sub{font-size:clamp(15px,2vw,18px);line-height:1.65;color:#CBD5E1;max-width:720px;margin:0}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn-primary{background:#fff;color:#0F172A;padding:13px 20px;border-radius:12px;font-weight:800;font-size:14px;box-shadow:0 12px 24px -10px rgba(0,0,0,.4)}
+.btn-secondary{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#fff;padding:13px 20px;border-radius:12px;font-weight:700;font-size:14px}
+.hero-stats{max-width:1360px;margin:28px auto 0;padding:0 20px 28px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media(max-width:800px){.hero-stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:16px 18px;backdrop-filter:blur(8px)}
+.stat b{font-size:26px;line-height:1;display:block;letter-spacing:-.02em}
+.stat span{font-size:12px;color:#CBD5E1;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+/* === LAYOUT === */
+.wrap{max-width:1360px;margin:0 auto;padding:0 20px}
+.section{padding:40px 0 0}
+.card{background:#fff;border:1px solid #E2E8F0;border-radius:20px;box-shadow:0 18px 40px -24px rgba(15,23,42,.28),0 2px 6px -3px rgba(15,23,42,.06);padding:clamp(20px,3.5vw,36px)}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#0D9BF0;margin:0}
+.h2{font-size:clamp(22px,3vw,30px);line-height:1.2;letter-spacing:-.02em;margin:8px 0 10px}
+.lead{color:#475569;line-height:1.75;margin:0;max-width:820px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+@media(max-width:800px){.two{grid-template-columns:1fr}}
+.mini{border:1px solid #E2E8F0;border-radius:16px;padding:20px;background:#F8FAFC}
+.mini h3{margin:0 0 8px;font-size:17px}
+.mini p{margin:0;color:#475569;line-height:1.7;font-size:14.5px}
+.mini .icon{width:44px;height:44px;border-radius:12px;background:#EFF6FF;color:#0D9BF0;display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:12px}
+.mark{background:#EFF6FF;color:#0C4D75;font-weight:700;padding:1px 6px;border-radius:5px}
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+@media(max-width:900px){.values{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.values{grid-template-columns:1fr}}
+.value{background:#fff;border:1px solid #E2E8F0;border-left:4px solid #38B6FF;border-radius:16px;padding:18px;transition:.18s}
+.value:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px rgba(13,155,240,.55);border-color:#BFDBFE}
+.value .icon{width:42px;height:42px;border-radius:12px;background:#EFF6FF;color:#0D9BF0;display:flex;align-items:center;justify-content:center;font-size:19px;margin-bottom:12px}
+.value b{display:block;font-size:16px;margin-bottom:4px}
+.value span{font-size:13.5px;color:#64748B;line-height:1.6;display:block}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.pill{background:#fff;border:1.5px solid #D9E6F2;border-radius:999px;padding:9px 16px;font-size:13.5px;font-weight:700;color:#0E4A70;box-shadow:0 4px 12px -8px rgba(15,23,42,.15)}
+.checks{margin:16px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:600px){.checks{grid-template-columns:1fr}}
+.checks li{background:#F0FDF4;border:1px solid #BBF7D0;border-radius:12px;padding:12px 14px;font-size:14px;color:#166534;font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+@media(max-width:800px){.steps{grid-template-columns:1fr}}
+.step{background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:20px}
+.step .num{width:36px;height:36px;border-radius:50%;background:#0D9BF0;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.step b{font-size:15px}
+.step p{margin:6px 0 0;color:#64748B;font-size:13.5px;line-height:1.65}
+/* Contact + CTA */
+.contact-dark{margin-top:28px;background:#0F172A;border-radius:20px;padding:24px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;color:#CBD5E1}
+@media(max-width:900px){.contact-dark{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.contact-dark{grid-template-columns:1fr}}
+.contact-dark a{color:#fff;font-weight:700}
+.contact-dark small{color:#94A3B8;display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;margin-bottom:6px}
+.contact-dark p{margin:0;font-size:14px;line-height:1.6}
+.cta-banner{margin:28px 0 48px;background:linear-gradient(135deg,#0D9BF0,#38B6FF);border-radius:20px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:#fff;box-shadow:0 20px 40px -18px rgba(13,155,240,.6)}
+.cta-banner h3{margin:0;font-size:22px;letter-spacing:-.02em}
+.cta-banner p{margin:6px 0 0;color:#EFF6FF;font-size:14px}
+.cta-banner a{background:#0F172A;color:#fff;padding:13px 20px;border-radius:12px;font-weight:800;font-size:14px;white-space:nowrap}
+.greeting{margin-top:18px;padding-top:16px;border-top:1px solid #E2E8F0;display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:13.5px;color:#64748B}
+.greeting b{background:#EFF6FF;color:#0C4D75;padding:5px 12px;border-radius:999px;font-size:12px}
+/* Footer */
+.footer{background:#0F172A;color:#CBD5E1;padding:44px 0 20px}
+.footer-grid{max-width:1360px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+@media(max-width:800px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:500px){.footer-grid{grid-template-columns:1fr}}
+.footer h4{color:#fff;margin:0 0 14px;font-size:14px}
+.footer a{display:block;color:#94A3B8;font-size:13px;padding:5px 0}
+.footer a:hover{color:#fff}
+.footer p{font-size:13px;line-height:1.7;color:#94A3B8;margin:0}
+.footer-logo{font-size:26px;font-weight:800;color:#fff}
+.footer-logo span{color:#38B6FF}
+.footer-bottom{max-width:1360px;margin:28px auto 0;padding:18px 20px 0;border-top:1px solid #1E293B;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#64748B}
+</style>
+</head>
+<body>
+<header class="csvn-nav">
+  <div class="csvn-nav-inner">
+    <a href="/" class="csvn-logo">CSV<span>N</span></a>
+    <nav class="csvn-links"><a href="/">Home</a><a href="/about.html" class="active">About</a><a href="/payment.html">Payment</a><a href="/pricing.html">Pricing</a><a href="/contact.html">Contact</a></nav>
+    <a href="/list-your-business.html" class="csvn-cta">List Your Business</a>
+    <button class="csvn-burger" onclick="document.getElementById('csvnMobile').classList.toggle('open')" aria-label="Menu">☰</button>
+  </div>
+  <div class="csvn-mobile" id="csvnMobile"><a href="/">Home</a><a href="/about.html">About</a><a href="/payment.html">Payment</a><a href="/pricing.html">Pricing</a><a href="/contact.html">Contact</a><a href="/list-your-business.html" class="cta">List Your Business - Rs 3,999/yr</a></div>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <span class="badge"><i></i> Independent since 2021 · Pune, India</span>
+    <h1>CSVN — Corporate Services<br>Vendor <span>Network</span></h1>
+    <p class="sub"><b style="color:#fff">CSVN</b> is an India-focused B2B visibility &amp; promotion network connecting corporate service providers with decision-makers — without commissions, middlemen, or lead brokers.</p>
+    <div class="hero-actions"><a href="/list-your-business.html" class="btn-primary">List Your Business — Rs 3,999/yr →</a><a href="/facility-management.html" class="btn-secondary">Browse Facility Management →</a></div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><b>91</b><span>Categories</span></div>
+    <div class="stat"><b>12</b><span>Service Groups</span></div>
+    <div class="stat"><b>90+</b><span>Cities</span></div>
+    <div class="stat"><b>100+</b><span>Industrial Belts</span></div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="section"><div class="card">
+    <p class="kicker">About CSVN</p><h2 class="h2">Built for fair visibility. Built for direct deals.</h2>
+    <p class="lead">Every CSVN listing reflects exactly what the vendor chooses to publish — clear, accurate, and trustworthy. Listings rotate within their tier so every vendor enjoys equitable visibility.</p>
+    <div class="two">
+      <div class="mini"><div class="icon">🎯</div><h3>Our Mission</h3><p>Make it easier for service providers to be discovered by decision-makers, and easier for businesses to find the right vendor. We deliver visibility and promotional reach that puts your business in front of the right people.</p></div>
+      <div class="mini"><div class="icon">👁️</div><h3>Our Vision</h3><p>A transparent, commission-free platform where every vendor gets fair visibility and every buyer finds reliable contacts. <span class="mark">Equal rotation within tiers</span> is the cornerstone of our model.</p></div>
+    </div>
+  </div></div>
+
+  <div class="section"><div class="card">
+    <p class="kicker">Our Values</p><h2 class="h2">What we never compromise on</h2>
+    <div class="values">
+      <div class="value"><div class="icon">🛡️</div><b>Honesty</b><span>We say what we do, and we do what we say.</span></div>
+      <div class="value"><div class="icon">👁️</div><b>Transparency</b><span>Clear pricing, clear terms, no hidden fees.</span></div>
+      <div class="value"><div class="icon">⚖️</div><b>Fairness</b><span>Every vendor gets equal rotation within their tier.</span></div>
+      <div class="value"><div class="icon">🤝</div><b>Directness</b><span>No middlemen, no lead brokers, no commissions.</span></div>
+    </div>
+    <h3 style="margin:24px 0 0;font-size:17px">What We Stand For</h3>
+    <ul class="checks"><li>✓ Vendor controls what is published</li><li>✓ No commission on your deals</li><li>✓ Direct contact — buyer to vendor</li><li>✓ Equal rotation within tiers</li></ul>
+  </div></div>
+
+  <div class="section"><div class="card">
+    <p class="kicker">How CSVN Works</p><h2 class="h2">List once. Get discovered Pan-India.</h2>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><b>List Your Business</b><p>Pay Rs 3,999/yr. Publish your services, city, and contact — you control it.</p></div>
+      <div class="step"><div class="num">2</div><b>Get Discovered</b><p>Appear in A–Z, Head-wise &amp; City-wise listings. Equal rotation in your tier.</p></div>
+      <div class="step"><div class="num">3</div><b>Connect Direct</b><p>Buyers call / WhatsApp you directly. No broker, no commission.</p></div>
+    </div>
+    <h3 style="margin:24px 0 0;font-size:17px">Reach &amp; Coverage</h3>
+    <div class="pills"><span class="pill">91 categories</span><span class="pill">12 service groups</span><span class="pill">90+ cities</span><span class="pill">100+ industrial belts</span><span class="pill">Pan-India network</span></div>
+    <p style="color:#475569;line-height:1.7;font-size:14.5px;margin:16px 0 0">CSVN delivers visibility and promotional reach, putting your business in front of decision-makers across India.</p>
+  </div></div>
+
+  <div class="contact-dark">
+    <div><small>Email</small><p><a href="mailto:info@csvn.in">info@csvn.in</a></p></div>
+    <div><small>Phone / WhatsApp</small><p><a href="tel:+918793932827">+91 87939 32827</a></p></div>
+    <div><small>Office</small><p>Nigdi, Pimpri-Chinchwad, Pune, Maharashtra, India</p></div>
+    <div><small>Hours</small><p>Mon–Sat, 10 AM – 6 PM IST</p></div>
+  </div>
+
+  <div class="cta-banner"><div><h3>Ready to get discovered?</h3><p>Join CSVN for Rs 3,999/yr. No commission. Direct enquiries.</p></div><a href="/list-your-business.html">List Your Business →</a></div>
+  <div class="greeting" id="greeting"><b>Welcome</b><span>CSVN connects you with decision-makers across India.</span></div>
+  <div style="height:32px"></div>
+</div>
+
+<footer class="footer"><div class="footer-grid"><div><div class="footer-logo">CSV<span>N</span></div><p style="margin-top:12px">Corporate Services Vendor Network. GST verified vendors for facility management, IT, security, HR, food, transport and more.</p><p style="margin-top:12px">Email: support@csvn.in<br>Pan India</p></div><div><h4>Categories</h4><a href="/facility-management.html">Facility Management</a><a href="/technical-services.html">Technical Services</a><a href="/security-safety.html">Security &amp; Safety</a><a href="/it-technology.html">IT &amp; Technology</a><a href="/hr-people.html">HR &amp; People</a></div><div><h4>Company</h4><a href="/about.html">About Us</a><a href="/list-your-business.html">List Your Business</a><a href="/pricing.html">Pricing</a><a href="/payment.html">Payment</a><a href="/contact.html">Contact Us</a></div><div><h4>Legal</h4><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/refund-policy.html">Refund Policy</a></div></div><div class="footer-bottom"><span>© 2026 CSVN.in - All rights reserved.</span><span>Made in India • Pan India Directory</span></div></footer>
+<script>(function(){try{var n=new Date();var h=n.getHours();var g=h<12?'Good morning':(h<18?'Good afternoon':'Good evening');var d=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];document.getElementById('greeting').innerHTML='<b>'+g+'</b><span>It\u2019s '+d[n.getDay()]+'. CSVN connects you with decision-makers across India.</span>'}catch(e){}})();</script>
+</body>
+</html>
