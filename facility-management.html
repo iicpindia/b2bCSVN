@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSVN · Facility Management Vendors | csvn.in</title>
+<meta name="description" content="Verified Facility Management vendors in India — Pest Control, Housekeeping, Cleaning, Gardening. Filter by city, pincode, budget. ₹3,999/year listing, zero commission.">
+<link rel="canonical" href="https://csvn.in/facility-management.html">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:'Plus Jakarta Sans','Inter',system-ui,sans-serif;background:#F8FAFC;color:#0F172A;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+/* NAV v4 */
+.csvn-nav{background:#0F172A;position:sticky;top:0;z-index:1000;border-bottom:1px solid #1E293B;box-shadow:0 8px 30px -12px rgba(0,0,0,.45)}
+.csvn-nav-inner{max-width:1360px;margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;gap:16px;flex-wrap:nowrap;white-space:nowrap}
+.csvn-logo{font-size:28px;font-weight:800;letter-spacing:-.02em;color:#fff;line-height:1;flex-shrink:0}
+.csvn-logo span{color:#38B6FF}
+.csvn-links{display:flex;gap:2px;margin-left:auto;align-items:center;flex-wrap:nowrap;flex-shrink:0}
+.csvn-links a{color:#CBD5E1;font-size:14px;font-weight:600;padding:9px 11px;border-radius:999px;white-space:nowrap}
+.csvn-links a:hover{color:#fff;background:#1E293B}
+.csvn-links a.active{color:#fff;background:#0D9BF0}
+.csvn-cta{background:#0D9BF0;color:#fff;font-weight:800;font-size:14px;padding:11px 18px;border-radius:999px;white-space:nowrap;flex-shrink:0;box-shadow:0 8px 20px -8px rgba(13,155,240,.7)}
+.csvn-cta:hover{background:#0284C7}
+.csvn-burger{display:none;margin-left:auto;background:#1E293B;border:1px solid #334155;color:#fff;width:44px;height:44px;border-radius:10px;cursor:pointer;align-items:center;justify-content:center;flex-shrink:0;font-size:20px}
+.csvn-mobile{display:none;border-top:1px solid #1E293B;padding:10px 20px 16px;background:#0F172A}
+.csvn-mobile a{display:block;color:#E2E8F0;padding:12px 10px;border-radius:10px;font-weight:600;font-size:15px}
+.csvn-mobile a:hover{background:#1E293B}
+.csvn-mobile a.cta{background:#0D9BF0;color:#fff;text-align:center;margin-top:8px;font-weight:800}
+@media(max-width:1080px){.csvn-links,.csvn-cta{display:none}.csvn-burger{display:flex}.csvn-nav-inner{padding:0 12px;height:60px}.csvn-logo{font-size:24px}}
+.csvn-mobile.open{display:block}
+/* HERO - FULL WIDTH, HOMEPAGE BLUE */
+.hero{background:linear-gradient(180deg,#FFFFFF 0%,#EFF6FF 100%);border-bottom:1px solid #E2E8F0;padding:52px 16px 44px;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:#0F172A;color:#93C5FD;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:999px;margin-bottom:20px}
+.hero-badge i{width:8px;height:8px;background:#38B6FF;border-radius:50%;display:inline-block}
+.hero h1{font-size:48px;line-height:1.05;letter-spacing:-.02em;font-weight:800;margin:0}
+.hero h1 span{background:linear-gradient(90deg,#0D9BF0,#38B6FF);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{color:#64748B;font-size:16px;line-height:1.7;max-width:680px;margin:16px auto 0}
+.hero-stats{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:22px}
+.hero-stats span{background:#fff;border:1px solid #E2E8F0;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;color:#334155}
+.hero-stats b{color:#0D9BF0}
+/* CONTENT */
+.wrap{max-width:1360px;margin:0 auto;padding:0 20px 48px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:22px 2px 18px}
+.tabs button{padding:7px 14px;border-radius:999px;border:1px solid #E2E8F0;background:#fff;color:#334155;font-weight:700;font-size:13px;cursor:pointer}
+.tabs button.active{background:#0D9BF0;color:#fff;border-color:#0D9BF0}
+.debug{margin:0 0 12px;font-size:12px;font-weight:600;background:#FFFBEB;border:1px solid #FDE68A;color:#92400E;border-radius:12px;padding:12px 14px}
+.service-banner{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px;background:#EFF6FF;border:1px solid #D6EAF8;border-radius:12px;padding:10px 12px;font-size:13px;color:#0284C7}
+.service-banner b{color:#0F172A}
+.service-banner button{margin-left:auto;background:#fff;border:1px solid #D6EAF8;color:#0284C7;padding:6px 10px;border-radius:8px;font-size:12px;font-weight:700;cursor:pointer}
+.filters{background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:14px;box-shadow:0 20px 40px -15px rgba(15,23,42,.12);margin-bottom:20px}
+@media(min-width:768px){.filters{padding:18px}}
+.row{display:flex;flex-direction:column;gap:10px;margin-bottom:10px}
+@media(min-width:720px){.row{flex-direction:row}}
+.field{position:relative;flex:1;min-width:0}
+.field svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:#94A3B8;pointer-events:none}
+.field input,.field select{width:100%;padding:14px 12px 14px 38px;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;font-size:15px;color:#0F172A;outline:none;min-height:46px}
+.field select{appearance:none;padding-right:32px;font-weight:600;cursor:pointer}
+.field .chev{left:auto;right:12px}
+.field input:focus,.field select:focus{border-color:#0D9BF0;box-shadow:0 0 0 3px rgba(13,155,240,.15);background:#fff}
+.loading{text-align:center;padding:60px 0}
+.spinner{display:inline-block;width:40px;height:40px;border:4px solid #0D9BF0;border-top-color:transparent;border-radius:999px;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.loading p{color:#64748B;font-size:14px;margin-top:12px}
+.grid{display:grid;grid-template-columns:1fr;gap:14px;width:100%}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1024px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:#fff;border:1px solid #E2E8F0;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;min-width:0;width:100%;box-shadow:0 4px 20px rgba(15,23,42,.05);transition:box-shadow .2s}
+.card:hover{box-shadow:0 20px 40px rgba(15,23,42,.08)}
+.card-body{padding:24px;flex:1;display:flex;flex-direction:column;min-width:0}
+.card-head{display:flex;justify-content:space-between;gap:8px;margin-bottom:12px}
+.badge{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;background:#EFF6FF;color:#0284C7;border:1px solid #D6EAF8;border-radius:999px;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.share{padding:6px 8px;border:1px solid #E2E8F0;background:#fff;border-radius:8px;font-size:11px;font-weight:700;color:#64748B;cursor:pointer;display:inline-flex;align-items:center;gap:4px;min-height:32px}
+.card h3{font-size:16px;line-height:1.35;font-weight:800;margin:0 0 10px;cursor:pointer;word-break:break-word;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.loc{font-size:12px;color:#64748B;display:flex;align-items:center;gap:6px;margin:0 0 6px}
+.email{font-size:12px;color:#64748B;display:flex;align-items:center;gap:6px;text-decoration:none;min-width:0;margin-bottom:10px}
+.email span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px 0;border-top:1px solid #F1F5F9;border-bottom:1px solid #F1F5F9;margin-bottom:12px}
+.stats small{display:block;font-size:10px;font-weight:800;color:#94A3B8;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+.stats b{font-size:14px;word-break:break-word}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.chip{padding:7px 12px;background:#fff;border:1px solid #E2E8F0;border-radius:999px;font-size:12px;font-weight:600;color:#334155;word-break:break-word;max-width:100%}
+.chip-more{background:#EFF6FF;color:#0D9BF0;border-color:#D6EAF8;font-weight:800}
+.card-foot{padding:14px 24px 24px;background:#fff;border-top:1px solid #F1F5F9;display:flex;gap:8px}
+.btn{flex:1;padding:12px 8px;min-height:44px;border-radius:12px;font-size:13px;font-weight:700;cursor:pointer;text-align:center;display:flex;align-items:center;justify-content:center;gap:6px;border:1px solid #E2E8F0;background:#fff;color:#334155}
+.btn-primary{background:#0D9BF0;color:#fff;border-color:#0D9BF0}
+.btn-primary:hover{background:#0284C7}
+.empty{text-align:center;padding:48px 16px;background:#fff;border:1px solid #E2E8F0;border-radius:16px}
+.empty h3{font-size:20px;margin:0 0 8px}
+.empty p{color:#64748B;font-size:14px;margin:0 0 16px}
+.empty button{padding:10px 20px;background:#0D9BF0;color:#fff;border:none;border-radius:12px;font-size:14px;font-weight:700;cursor:pointer;min-height:44px}
+.pagination{margin-top:20px;display:flex;flex-direction:column;gap:12px;align-items:center;background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:14px 16px;font-size:14px;color:#475569}
+@media(min-width:640px){.pagination{flex-direction:row;justify-content:space-between}}
+.page-btns{display:flex;align-items:center;gap:10px}
+.page-btns button{padding:9px 14px;min-height:40px;border:1px solid #CBD5E1;background:#fff;border-radius:8px;font-size:13px;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:4px}
+.page-btns button:disabled{opacity:.4;cursor:default}
+.seo{background:#F8FAFC;border-top:1px solid #E2E8F0;padding:40px 16px}
+.seo-inner{max-width:880px;margin:0 auto}
+.seo h2{font-size:22px;font-weight:800;margin:28px 0 10px}
+.seo h3{font-size:16px;font-weight:700;margin:20px 0 6px}
+.seo p{color:#475569;font-size:14px;line-height:1.7;margin:0 0 12px}
+.cta{background:#fff;border-top:1px solid #E2E8F0;padding:36px 16px;text-align:center}
+.cta h3{font-size:20px;font-weight:800;margin:0 0 8px}
+.cta p{color:#64748B;font-size:14px;margin:0 auto 16px;max-width:560px}
+.cta a{display:inline-flex;align-items:center;gap:6px;padding:13px 22px;background:#0D9BF0;color:#fff;border-radius:12px;font-weight:700;font-size:14px}
+.cta a:hover{background:#0284C7}
+/* MODAL - FIXED */
+.modal{position:fixed;inset:0;z-index:9999;background:rgba(15,23,42,.7);backdrop-filter:blur(4px);display:flex;align-items:flex-end;justify-content:center;padding:0}
+@media(min-width:640px){.modal{align-items:center;padding:16px}}
+.modal-box{background:#fff;border-radius:20px 20px 0 0;max-width:560px;width:100%;max-height:88vh;max-height:88dvh;overflow-y:auto;-webkit-overflow-scrolling:touch;box-shadow:0 -10px 40px rgba(0,0,0,.25);margin-top:auto}
+@media(min-width:640px){.modal-box{border-radius:16px;max-height:90vh;margin:auto}}
+.modal-head{padding:18px;border-bottom:1px solid #E2E8F0;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#fff;border-radius:20px 20px 0 0}
+@media(min-width:640px){.modal-head{border-radius:16px 16px 0 0}}
+.modal-head h3{font-size:20px;font-weight:800;margin:0}
+.modal-head button{padding:8px;min-width:40px;min-height:40px;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:10px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.form{padding:20px;display:flex;flex-direction:column;gap:14px}
+.form label{display:block;font-size:11px;font-weight:800;color:#475569;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.form input,.form textarea{width:100%;padding:11px 14px;border:1px solid #CBD5E1;border-radius:12px;font-size:14px;color:#0F172A;outline:none}
+.form-grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:560px){.form-grid{grid-template-columns:1fr 1fr}}
+.vendor-box{background:#EFF6FF;border:1px solid #D6EAF8;border-radius:12px;padding:14px}
+.vendor-box small{font-size:11px;font-weight:800;color:#0284C7;letter-spacing:.06em;text-transform:uppercase}
+.vendor-box p{font-weight:700;font-size:16px;margin:2px 0 0}
+.submit{width:100%;padding:14px;background:#0D9BF0;color:#fff;border:none;border-radius:12px;font-weight:700;font-size:14px;cursor:pointer;min-height:48px}
+.submit:hover{background:#0284C7}
+.toast-wrap{position:fixed;bottom:16px;right:16px;left:16px;z-index:10000;display:flex;flex-direction:column;gap:10px;align-items:flex-end;pointer-events:none}
+@media(min-width:640px){.toast-wrap{left:auto}}
+.toast{pointer-events:auto;max-width:340px;padding:12px 14px;border-radius:12px;color:#fff;font-size:14px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.hidden{display:none}
+.footer{background:#0F172A;color:#CBD5E1;padding:44px 0 20px}
+.footer-grid{max-width:1360px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+@media(max-width:800px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:500px){.footer-grid{grid-template-columns:1fr}}
+.footer h4{color:#fff;margin:0 0 14px;font-size:14px}
+.footer a{display:block;color:#94A3B8;font-size:13px;padding:5px 0}
+.footer a:hover{color:#fff}
+.footer p{font-size:13px;line-height:1.7;color:#94A3B8;margin:0}
+.footer-logo{font-size:26px;font-weight:800;color:#fff}
+.footer-logo span{color:#38B6FF}
+.footer-bottom{max-width:1360px;margin:28px auto 0;padding:18px 20px 0;border-top:1px solid #1E293B;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#64748B}
+@media(max-width:767px){.hero{padding:36px 12px 32px}.hero h1{font-size:30px;line-height:1.1}.hero p{font-size:14px}.card-body{padding:20px}.card-foot{padding:12px 20px 20px}}
+</style>
+</head>
+<body>
+<header class="csvn-nav">
+  <div class="csvn-nav-inner">
+    <a href="/" class="csvn-logo">CSV<span>N</span></a>
+    <nav class="csvn-links"><a href="/">Home</a><a href="/about.html">About</a><a href="/payment.html">Payment</a><a href="/pricing.html">Pricing</a><a href="/contact.html">Contact</a></nav>
+    <a href="/list-your-business.html" class="csvn-cta">List Your Business</a>
+    <button class="csvn-burger" onclick="document.getElementById('csvnMobile').classList.toggle('open')" aria-label="Menu">☰</button>
+  </div>
+  <div class="csvn-mobile" id="csvnMobile"><a href="/">Home</a><a href="/about.html">About</a><a href="/payment.html">Payment</a><a href="/pricing.html">Pricing</a><a href="/contact.html">Contact</a><a href="/list-your-business.html" class="cta">List Your Business - Rs 3,999/yr</a></div>
+</header>
+
+<section class="hero">
+  <div class="hero-badge"><i></i> Facility Management • Verified</div>
+  <h1>Verified <span>Facility Management</span><br>Providers</h1>
+  <p>Pest Control, Housekeeping, Cleaning and Gardening vendors across India. Filter by sub-category, city, pincode or budget. Flat-fee listings, no paid ranking, order rotates on every load.</p>
+  <div class="hero-stats"><span><b id="hero-count">—</b> Verified Vendors</span><span>20 per page</span><span>Zero Commission</span><span>₹3,999 / year to list</span></div>
+</section>
+
+<div class="wrap">
+  <div id="category-tabs" class="tabs"></div>
+  <div id="b2b-debug" class="debug hidden"></div>
+  <div id="service-banner" class="service-banner hidden"></div>
+  <section class="filters">
+    <div class="row">
+      <div class="field"><i data-lucide="search"></i><input id="directory-search" oninput="debouncedFilter()" placeholder="Search by name, service or keyword..." /></div>
+      <div class="field" style="flex:0 0 auto"><i data-lucide="building-2"></i><select id="directory-city-filter" onchange="filterVendors()"><option value="all">All Cities</option></select><i data-lucide="chevron-down" class="chev"></i></div>
+    </div>
+    <div class="row">
+      <div class="field"><i data-lucide="map-pin"></i><input id="directory-pincode" type="text" inputmode="numeric" maxlength="6" oninput="this.value=this.value.replace(/\D/g,'').slice(0,6); debouncedFilter()" placeholder="Pincode (e.g. 400069, or 400)" /></div>
+      <div class="field"><i data-lucide="wallet"></i><select id="directory-minorder" onchange="filterVendors()"><option value="">Any Min. Order</option><option value="under5k">Under Rs 5,000</option><option value="5k-15k">Rs 5,000 - Rs 15,000</option><option value="15k-25k">Rs 15,000 - Rs 25,000</option><option value="25k-plus">Rs 25,000 and above</option><option value="quote">Quote-based only</option></select><i data-lucide="chevron-down" class="chev"></i></div>
+      <div class="field"><i data-lucide="arrow-up-down"></i><select id="directory-sort" onchange="filterVendors()"><option value="random">Random Order</option><option value="name">Name (A-Z)</option><option value="experience">Experience (High to Low)</option></select><i data-lucide="chevron-down" class="chev"></i></div>
+    </div>
+  </section>
+  <div id="vendor-loading" class="loading"><div class="spinner"></div><p>Loading verified suppliers...</p></div>
+  <div id="vendor-grid" class="grid hidden"></div>
+  <div id="empty-vendors" class="empty hidden"><h3>No providers match your filters</h3><p>Try a shorter pincode, different budget, or clear all filters.</p><button onclick="resetAll()">Clear All Filters</button></div>
+  <div id="vendor-pagination" class="pagination hidden"><div>Showing <b id="page-start">1</b>-<b id="page-end">20</b> of <b id="page-total">0</b> providers</div><div class="page-btns"><button id="page-prev" onclick="prevPage()"><i data-lucide="chevron-left"></i> Prev</button><span>Page <b id="page-current">1</b> / <b id="page-last">1</b></span><button id="page-next" onclick="nextPage()">Next <i data-lucide="chevron-right"></i></button></div></div>
+</div>
+
+<section class="seo"><div class="seo-inner"><h2>How to Choose the Right Facility Partner</h2><p>Match the vendor specialisation to your actual risk. A pharma site needs documented fumigation, a restaurant needs regular cockroach and rodent control, an office needs housekeeping plus deep cleaning. Verify GST, safety data sheets for food or healthcare areas, and a written AMC scope with visits, emergency call-outs and chemical costs.</p><h2>Frequently Asked Questions</h2><h3>How do I find a vendor near my pincode?</h3><p>Enter first 3 digits (e.g. 400) for the whole belt, or full 6 digits (e.g. 400069) for precise match. Vendors list service pincodes, so a firm based in Andheri East can show for a Bandra query if they serve that area.</p><h3>How are providers ordered?</h3><p>Random order on every page load. No provider can pay for higher position. You can also sort by Name or Experience.</p><h3>Why no star ratings?</h3><p>We show verifiable facts only: GST status, years active, and verified date. All listings are equal at a flat fee.</p></div></section>
+<section class="cta"><h3>Are you a facility management company?</h3><p>Get listed. One flat plan - <strong>Rs 3,999/year</strong>. Same placement for all. Zero commission.</p><a href="/list-your-business.html">List Your Business - Rs 3,999/year <i data-lucide="arrow-right"></i></a></section>
+
+<div id="rfq-modal" class="modal hidden" onclick="backdropClose(event,'rfq-modal')"><div class="modal-box" onclick="event.stopPropagation()"><div class="modal-head"><h3>Request Quote</h3><button onclick="closeRFQModal()"><i data-lucide="x"></i></button></div><form id="rfq-form" method="POST" class="form"><input type="hidden" name="_subject" id="rfq-subject" value="New B2B Quote Request"><input type="hidden" name="_cc" id="rfq-vendor-email" value=""><input type="hidden" name="_captcha" value="false"><input type="hidden" name="Vendor_Name" id="rfq-vendor-name-input" value=""><div class="vendor-box"><small>Vendor</small><p id="rfq-vendor-name"></p></div><div><label>Your Name *</label><input required name="Client_Name" placeholder="Full Name" /></div><div class="form-grid"><div><label>Phone *</label><input required name="Client_Phone" type="tel" placeholder="Phone" /></div><div><label>Email *</label><input required name="Client_Email" type="email" placeholder="Work Email" /></div></div><div><label>Requirement *</label><textarea required name="Requirement" rows="3" placeholder="Describe requirement, site type, preferred timing..."></textarea></div><button type="submit" class="submit">Send Quote Request</button></form></div></div>
+<div id="toast-container" class="toast-wrap"></div>
+
+<footer class="footer"><div class="footer-grid"><div><div class="footer-logo">CSV<span>N</span></div><p style="margin-top:12px">Corporate Services Vendor Network. GST verified vendors for facility management, IT, security, HR, food, transport and more.</p><p style="margin-top:12px">Email: support@csvn.in<br>Pan India</p></div><div><h4>Categories</h4><a href="/facility-management.html">Facility Management</a><a href="/technical-services.html">Technical Services</a><a href="/security-safety.html">Security &amp; Safety</a><a href="/it-technology.html">IT &amp; Technology</a><a href="/hr-people.html">HR &amp; People</a></div><div><h4>Company</h4><a href="/about.html">About Us</a><a href="/list-your-business.html">List Your Business</a><a href="/pricing.html">Pricing</a><a href="/payment.html">Payment</a><a href="/contact.html">Contact Us</a></div><div><h4>Legal</h4><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/refund-policy.html">Refund Policy</a></div></div><div class="footer-bottom"><span>© 2026 CSVN.in - All rights reserved.</span><span>Made in India • Pan India Directory</span></div></footer>
+
+<script>
+(function(){
+  'use strict';
+  var ITEMS_PER_PAGE=20;
+  var RFQ_EMAIL='indiatrades1@gmail.com';
+  var DETAIL_PAGE='/vendor-detail.html';
+  var DATA_URL='https://cdn.jsdelivr.net/gh/iicpindia/b2bCSVN@main/data/facility-management.json';
+  var allVendors=[], filteredVendors=[], currentPage=1, activeCategory='all', activeService='';
+  function el(id){ return document.getElementById(id); }
+  function refreshIcons(){
+    if(!window.lucide) return;
+    document.querySelectorAll('[data-lucide]').forEach(function(node){
+      try{
+        var name=node.getAttribute('data-lucide')||'';
+        var pascal=name.split('-').map(function(p){return p.charAt(0).toUpperCase()+p.slice(1);}).join('');
+        var Icon=window.lucide.icons&&window.lucide.icons[pascal];
+        if(window.lucide.createElement&&Icon){
+          var svg=window.lucide.createElement(Icon);
+          var cls=node.getAttribute('class'); if(cls) svg.setAttribute('class',cls);
+          svg.setAttribute('width','16'); svg.setAttribute('height','16'); svg.setAttribute('aria-hidden','true');
+          node.parentNode.replaceChild(svg,node);
+        }
+      }catch(e){}
+    });
+  }
+  function escapeHtml(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function shuffleArray(arr){ var a=arr.slice(); for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;} return a; }
+  function parseMinOrder(s){ if(!s) return null; var m=String(s).match(/(\d[\d,]*)/); if(!m) return null; var n=parseInt(m[1].replace(/,/g,''),10); return isNaN(n)?null:n; }
+  function displayMinOrder(s){ if(!s) return '—'; var n=parseMinOrder(s); if(n!==null) return 'Rs '+n.toLocaleString('en-IN'); var t=String(s).toLowerCase(); if(t.indexOf('annual')!==-1) return 'Annual'; if(t.indexOf('monthly')!==-1) return 'Monthly'; if(t.indexOf('quote')!==-1||t.indexOf('custom')!==-1) return 'Quote'; return s; }
+  function minOrderMatch(v,filter){ if(!filter) return true; var mo=parseMinOrder(v.minOrder); if(filter==='quote') return mo===null; if(mo===null) return false; if(filter==='under5k') return mo<5000; if(filter==='5k-15k') return mo>=5000&&mo<15000; if(filter==='15k-25k') return mo>=15000&&mo<25000; if(filter==='25k-plus') return mo>=25000; return true; }
+  function pincodeMatch(v,pin){ if(!pin) return true; var codes=[v.pincode].concat(v.servicePincodes||[]); for(var i=0;i<codes.length;i++){var d=String(codes[i]||'').replace(/\D/g,''); if(d&&d.indexOf(pin)===0) return true;} return false; }
+  function cityMatch(v,city){ if(city==='all') return true; var c=city.toLowerCase(); if((v.city||'').toLowerCase()===c) return true; var sc=(v.serviceCities||[]).join(' ').toLowerCase(); if(sc&&sc.indexOf(c)!==-1) return true; return false; }
+  function prettySub(s){ if(!s) return 'Facility Management'; var v=String(s).toLowerCase().replace(/^fm-/,''); var map={'pest-control':'Pest Control','housekeeping':'Housekeeping','cleaning':'Cleaning','gardening':'Gardening','facility-management':'Facility Management'}; return map[v]||(v.charAt(0).toUpperCase()+v.slice(1).replace(/-/g,' ')); }
+  function prettyCityName(s){ if(!s) return ''; var l=String(s).trim().toLowerCase(); if(l==='pcmc') return 'PCMC'; if(l==='navi-mumbai'||l==='navi mumbai') return 'Navi Mumbai'; if(l==='mumbai') return 'Mumbai'; if(l==='pune') return 'Pune'; if(l==='thane') return 'Thane'; if(l==='maharashtra') return 'Maharashtra'; return l.split(/[\s-]+/).map(function(w){return w.charAt(0).toUpperCase()+w.slice(1);}).join(' '); }
+  function mapSubCategory(s){
+    if(!s) return 'facility-management';
+    var v=String(s).trim().toLowerCase().replace(/^fm-/,'').replace(/_/g,'-').replace(/\s+/g,'-');
+    if(v==='pest'||v==='pest-control') return 'pest-control';
+    if(v==='housekeeping') return 'housekeeping';
+    if(v==='cleaning') return 'cleaning';
+    if(v==='gardening') return 'gardening';
+    if(v==='facility-management'||v==='facility'||v==='all'||v==='facility-management-services') return 'facility-management';
+    if(v==='housekeeping-cleaning'||v==='housekeeping-and-cleaning') return 'housekeeping';
+    return v;
+  }
+  function mapHeadToCategory(head){
+    if(!head) return 'all';
+    var h=String(head).toLowerCase().replace(/_/g,'-').replace(/\s+/g,'-');
+    if(h.indexOf('facility')!==-1) return 'all';
+    if(h.indexOf('housekeeping')!==-1||h.indexOf('cleaning')!==-1) return 'housekeeping';
+    if(h.indexOf('pest')!==-1) return 'pest-control';
+    if(h.indexOf('garden')!==-1) return 'gardening';
+    return mapSubCategory(h);
+  }
+  function showToast(msg,type){
+    var c=el('toast-container'); if(!c) return;
+    var bg=type==='success'?'#0D9BF0':type==='error'?'#DC2626':'#0F172A';
+    var t=document.createElement('div'); t.className='toast'; t.style.background=bg; t.textContent=msg; c.appendChild(t);
+    setTimeout(function(){t.remove();},4000);
+  }
+  function getSlug(v){ if(v.slug) return String(v.slug).toLowerCase(); var base=((v.name||'')+'-'+(v.city||'')+'-'+(v.pincode||'')).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''); return base||('vendor-'+v._num); }
+  function getShareUrl(v){ return window.location.origin+DETAIL_PAGE+'?vendor='+encodeURIComponent(getSlug(v)); }
+  window.openVendorTab=function(num){ var v=allVendors.find(function(x){return x._num===num;}); if(!v) return; window.open(getShareUrl(v),'_blank','noopener'); };
+  window.copyShareLink=function(num){ var v=allVendors.find(function(x){return x._num===num;}); if(!v) return; var url=getShareUrl(v); if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(function(){showToast('Share link copied','success');}).catch(function(){window.prompt('Copy share link:',url);});} else window.prompt('Copy share link:',url); };
+  async function fetchVendorPosts(){
+    try{
+      var res = await fetch(DATA_URL, {cache:'no-store'});
+      if(!res.ok) throw new Error('HTTP '+res.status);
+      var arr = await res.json();
+      if(!Array.isArray(arr)) return [];
+      var out = arr.map(function(v,k){
+        v._num = v.id ? Number(v.id) : (k+1);
+        v.subcategory = mapSubCategory(v.subcategory || v.category || 'pest-control');
+        v.servicePincodes = v.servicePincodes || [];
+        v.serviceCities = v.serviceCities || [];
+        v.offerings = v.offerings || [];
+        v.certifications = v.certifications || [];
+        v.catalogueLinks = v.catalogueLinks || [];
+        v.city = prettyCityName(v.city) || v.city || 'Pan India';
+        v.slug = getSlug(v);
+        return v;
+      });
+      var uniq={}; var dedup=[];
+      out.forEach(function(v){ var key=(v.name||'').toLowerCase()+'|'+(v.city||'').toLowerCase()+'|'+(v.slug||''); if(!uniq[key]){uniq[key]=true; dedup.push(v);} });
+      return dedup;
+    }catch(e){ console.error('GitHub fetch error', e); return []; }
+  }
+  function buildTabs(){
+    var c=el('category-tabs'); if(!c) return;
+    var subs={}; allVendors.forEach(function(v){ if(v.subcategory) subs[v.subcategory]=true; });
+    var list=Object.keys(subs).sort();
+    var TABS=[{id:'all',name:'All Facility Management'}].concat(list.map(function(s){return {id:s,name:prettySub(s)};}));
+    if(activeCategory==='facility-management') activeCategory='all';
+    c.innerHTML=TABS.map(function(tab){
+      var active=tab.id===activeCategory;
+      return '<button onclick="handleTabClick(\''+tab.id+'\')" class="'+(active?'active':'')+'">'+escapeHtml(tab.name)+'</button>';
+    }).join('');
+  }
+  function buildCityOptions(){
+    var sel=el('directory-city-filter'); if(!sel) return;
+    var cities={}; allVendors.forEach(function(v){ if(v.city) cities[v.city]=true; (v.serviceCities||[]).forEach(function(sc){ if(sc) cities[sc.trim()]=true; }); });
+    var sorted=Object.keys(cities).sort();
+    sel.innerHTML='<option value="all">All Cities</option>'+sorted.map(function(c){return '<option value="'+escapeHtml(c)+'">'+escapeHtml(c)+'</option>';}).join('');
+  }
+  window.handleTabClick=function(catId){
+    if(el('directory-search')) el('directory-search').value='';
+    if(el('directory-pincode')) el('directory-pincode').value='';
+    if(el('directory-city-filter')) el('directory-city-filter').value='all';
+    if(el('directory-minorder')) el('directory-minorder').value='';
+    activeCategory=catId; activeService='';
+    var banner=el('service-banner'); if(banner) banner.classList.add('hidden');
+    try{ var u=new URL(window.location.href); u.searchParams.delete('service'); u.searchParams.set('category',catId); window.history.replaceState(null,'',u.toString()); }catch(e){}
+    buildTabs(); filterVendors();
+  };
+  var filterTimer=null;
+  window.debouncedFilter=function(){ clearTimeout(filterTimer); filterTimer=setTimeout(filterVendors,250); };
+  window.filterVendors=function(){
+    var q=((el('directory-search')&&el('directory-search').value)||'').toLowerCase().trim();
+    var city=el('directory-city-filter')?el('directory-city-filter').value:'all';
+    var pin=((el('directory-pincode')&&el('directory-pincode').value)||'').replace(/\D/g,'');
+    var mo=el('directory-minorder')?el('directory-minorder').value:'';
+    var sort=el('directory-sort')?el('directory-sort').value:'random';
+    var serviceQ=activeService.toLowerCase().trim();
+    var filtered=allVendors.filter(function(v){
+      if(activeCategory!=='all'&&v.subcategory!==activeCategory) return false;
+      if(!cityMatch(v,city)) return false;
+      if(!pincodeMatch(v,pin)) return false;
+      if(!minOrderMatch(v,mo)) return false;
+      if(serviceQ){
+        var svcHay=((v.offerings||[]).join(' ')+' '+prettySub(v.subcategory)+' '+(v.description||'')).toLowerCase();
+        if(svcHay.indexOf(serviceQ)===-1) return false;
+      }
+      if(q){
+        var hay=((v.name||'')+' '+(v.area||'')+' '+(v.city||'')+' '+(v.state||'')+' '+(v.pincode||'')+' '+(v.description||'')+' '+(v.offerings||[]).join(' ')+' '+(v.subcategory||'')).toLowerCase();
+        if(hay.indexOf(q)===-1) return false;
+      }
+      return true;
+    });
+    if(sort==='name') filtered.sort(function(a,b){return String(a.name||'').localeCompare(String(b.name||''));});
+    else if(sort==='experience') filtered.sort(function(a,b){return (b.years||0)-(a.years||0);});
+    filteredVendors=filtered; currentPage=1; renderVendorPage();
+  };
+  function renderVendorPage(){
+    var total=filteredVendors.length; var totalPages=Math.max(1,Math.ceil(total/ITEMS_PER_PAGE));
+    if(currentPage>totalPages) currentPage=totalPages; if(currentPage<1) currentPage=1;
+    var start=(currentPage-1)*ITEMS_PER_PAGE; var end=Math.min(start+ITEMS_PER_PAGE,total);
+    renderVendors(filteredVendors.slice(start,end));
+    var bar=el('vendor-pagination');
+    if(bar){
+      if(total>ITEMS_PER_PAGE){ bar.classList.remove('hidden'); el('page-start').textContent=start+1; el('page-end').textContent=end; el('page-total').textContent=total; el('page-current').textContent=currentPage; el('page-last').textContent=totalPages; el('page-prev').disabled=currentPage===1; el('page-next').disabled=currentPage===totalPages; }
+      else bar.classList.add('hidden');
+    }
+    var empty=el('empty-vendors'); if(empty) empty.classList.toggle('hidden',total!==0);
+    refreshIcons();
+  }
+  function renderVendors(items){
+    var grid=el('vendor-grid'); if(!grid) return;
+    if(!items.length){ grid.innerHTML=''; return; }
+    grid.innerHTML=items.map(function(v){
+      var offeringsArr=v.offerings||[];
+      var offerings=offeringsArr.slice(0,3).map(function(o){return '<span class="chip">'+escapeHtml(o)+'</span>';}).join('');
+      var moreChips=offeringsArr.length>3?'<span class="chip chip-more">+'+(offeringsArr.length-3)+'</span>':'';
+      var emailHtml=v.email?'<a class="email" href="mailto:'+escapeHtml(v.email)+'"><i data-lucide="mail"></i><span>'+escapeHtml(v.email)+'</span></a>':'';
+      return '<article class="card"><div class="card-body">'
+        +'<div class="card-head"><span class="badge"><i data-lucide="badge-check"></i> Verified</span><button class="share" onclick="copyShareLink('+v._num+')"><i data-lucide="share-2"></i> Share</button></div>'
+        +'<h3 onclick="openVendorTab('+v._num+')">'+escapeHtml(v.name)+'</h3>'
+        +'<p class="loc"><i data-lucide="map-pin"></i><span>'+escapeHtml([v.area,v.city].filter(Boolean).join(', ')||'Pan India')+(v.pincode?' - '+escapeHtml(v.pincode):'')+'</span></p>'+emailHtml
+        +'<div class="stats"><div><small>Experience</small><b>'+(v.years||0)+' yrs</b></div><div><small>Min. Order</small><b>'+escapeHtml(displayMinOrder(v.minOrder))+'</b></div></div>'
+        +'<div class="chips">'+offerings+moreChips+'</div></div>'
+        +'<div class="card-foot"><button class="btn" onclick="openVendorTab('+v._num+')">View Details</button><button class="btn btn-primary" onclick="openRFQModal('+v._num+')">Get Quote <i data-lucide="arrow-right"></i></button></div></article>';
+    }).join('');
+    refreshIcons();
+  }
+  window.prevPage=function(){ if(currentPage>1){currentPage--; renderVendorPage(); window.scrollTo({top:0,behavior:'smooth'});} };
+  window.nextPage=function(){ if(currentPage<Math.ceil(filteredVendors.length/ITEMS_PER_PAGE)){currentPage++; renderVendorPage(); window.scrollTo({top:0,behavior:'smooth'});} };
+  window.resetAll=function(){
+    if(el('directory-search')) el('directory-search').value='';
+    if(el('directory-city-filter')) el('directory-city-filter').value='all';
+    if(el('directory-pincode')) el('directory-pincode').value='';
+    if(el('directory-minorder')) el('directory-minorder').value='';
+    if(el('directory-sort')) el('directory-sort').value='random';
+    activeCategory='all'; activeService='';
+    var b=el('service-banner'); if(b) b.classList.add('hidden');
+    buildTabs(); filterVendors();
+  };
+  window.openRFQModal=function(num){
+    var v=allVendors.find(function(x){return x._num===num;}); if(!v) return;
+    el('rfq-vendor-name').textContent=v.name;
+    if(el('rfq-vendor-email')) el('rfq-vendor-email').value=v.email||'';
+    if(el('rfq-subject')) el('rfq-subject').value='New Quote Request: '+v.name;
+    if(el('rfq-vendor-name-input')) el('rfq-vendor-name-input').value=v.name;
+    var form=el('rfq-form'); if(form) form.action='https://formsubmit.co/ajax/'+encodeURIComponent(RFQ_EMAIL);
+    el('rfq-modal').classList.remove('hidden'); document.body.style.overflow='hidden'; refreshIcons();
+  };
+  window.closeRFQModal=function(){ el('rfq-modal').classList.add('hidden'); document.body.style.overflow=''; };
+  window.backdropClose=function(e,modalId){ if(e.target.id!==modalId) return; if(modalId==='rfq-modal') closeRFQModal(); };
+  function initFormSubmit(){
+    var form=el('rfq-form'); if(!form) return;
+    form.addEventListener('submit',function(e){
+      e.preventDefault(); var btn=form.querySelector('button[type="submit"]'); var original=btn.innerHTML; btn.innerHTML='Sending...'; btn.disabled=true;
+      fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
+        .then(function(r){return r.json();})
+        .then(function(data){ if(data.success==='true'||data.success===true){showToast('Quote request sent. Vendor notified.','success'); form.reset(); closeRFQModal();} else showToast('Something went wrong. Try again.','error'); })
+        .catch(function(err){ console.error(err); showToast('Network error. Try again.','error'); })
+        .finally(function(){btn.innerHTML=original; btn.disabled=false;});
+    });
+  }
+  function init(){
+    refreshIcons(); initFormSubmit();
+    var params=new URLSearchParams(window.location.search);
+    var rawCat=params.get('category')||params.get('head')||'';
+    var rawService=params.get('service')||'';
+    var rawSearch=params.get('search')||'';
+    if(rawCat){
+      var decodedCat=decodeURIComponent(rawCat);
+      if(decodedCat.toLowerCase()==='facility-management'||decodedCat.toLowerCase()==='all') activeCategory='all';
+      else activeCategory=mapHeadToCategory(decodedCat);
+      if(activeCategory==='facility-management') activeCategory='all';
+    }
+    if(rawService){
+      activeService=decodeURIComponent(rawService).replace(/-/g,' ').trim();
+      if(activeService.toLowerCase().indexOf('housekeeping')!==-1||activeService.toLowerCase().indexOf('cleaning')!==-1) activeCategory='housekeeping';
+    }
+    if(rawSearch&&el('directory-search')) el('directory-search').value=decodeURIComponent(rawSearch);
+    if(activeService){
+      var banner=el('service-banner');
+      if(banner){ banner.classList.remove('hidden'); banner.innerHTML='Showing results for: <b>'+escapeHtml(activeService)+'</b> <button onclick="resetAll()">Clear &times;</button>'; }
+    }
+    el('vendor-loading').classList.remove('hidden'); el('vendor-grid').classList.add('hidden');
+    fetchVendorPosts().then(function(vendors){
+      allVendors=shuffleArray(vendors||[]);
+      if(el('hero-count')) el('hero-count').textContent=allVendors.length;
+      buildTabs(); buildCityOptions();
+      var dbg=el('b2b-debug');
+      if(dbg){
+        if(!allVendors.length){ dbg.classList.remove('hidden'); dbg.innerHTML='Found 0 vendors. Check: 1) GitHub file is Public at data/facility-management.json 2) jsDelivr URL is correct 3) JSON is valid array.'; }
+        else { dbg.classList.remove('hidden'); dbg.innerHTML='Loaded '+allVendors.length+' vendor(s) from GitHub JSON. Showing 20 per page.'; }
+      }
+      el('vendor-loading').classList.add('hidden'); el('vendor-grid').classList.remove('hidden');
+      filterVendors();
+    }).catch(function(err){
+      console.error('Fetch error:',err);
+      el('vendor-loading').classList.add('hidden'); el('vendor-grid').classList.remove('hidden'); el('empty-vendors').classList.remove('hidden');
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+})();
+</script>
+</body>
+</html>
