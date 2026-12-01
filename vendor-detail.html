@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSVN · Vendor Detail | csvn.in</title>
+<meta name="description" content="Verified vendor details on CSVN — GST, experience, services, payment terms, contact. Request a quote directly.">
+<link rel="canonical" href="https://csvn.in/vendor-detail.html">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:'Plus Jakarta Sans','Inter',system-ui,sans-serif;background:#F8FAFC;color:#0F172A;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+/* NAV v4 */
+.csvn-nav{background:#0F172A;position:sticky;top:0;z-index:1000;border-bottom:1px solid #1E293B;box-shadow:0 8px 30px -12px rgba(0,0,0,.45)}
+.csvn-nav-inner{max-width:1360px;margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;gap:16px;flex-wrap:nowrap;white-space:nowrap}
+.csvn-logo{font-size:28px;font-weight:800;letter-spacing:-.02em;color:#fff;line-height:1;flex-shrink:0}
+.csvn-logo span{color:#38B6FF}
+.csvn-links{display:flex;gap:2px;margin-left:auto;align-items:center;flex-wrap:nowrap;flex-shrink:0}
+.csvn-links a{color:#CBD5E1;font-size:14px;font-weight:600;padding:9px 11px;border-radius:999px;white-space:nowrap}
+.csvn-links a:hover{color:#fff;background:#1E293B}
+.csvn-cta{background:#0D9BF0;color:#fff;font-weight:800;font-size:14px;padding:11px 18px;border-radius:999px;white-space:nowrap;flex-shrink:0;box-shadow:0 8px 20px -8px rgba(13,155,240,.7)}
+.csvn-cta:hover{background:#0284C7}
+.csvn-burger{display:none;margin-left:auto;background:#1E293B;border:1px solid #334155;color:#fff;width:44px;height:44px;border-radius:10px;cursor:pointer;align-items:center;justify-content:center;flex-shrink:0;font-size:20px}
+.csvn-mobile{display:none;border-top:1px solid #1E293B;padding:10px 20px 16px;background:#0F172A}
+.csvn-mobile a{display:block;color:#E2E8F0;padding:12px 10px;border-radius:10px;font-weight:600;font-size:15px}
+.csvn-mobile a:hover{background:#1E293B}
+.csvn-mobile a.cta{background:#0D9BF0;color:#fff;text-align:center;margin-top:8px;font-weight:800}
+@media(max-width:1080px){.csvn-links,.csvn-cta{display:none}.csvn-burger{display:flex}.csvn-nav-inner{padding:0 12px;height:60px}.csvn-logo{font-size:24px}}
+.csvn-mobile.open{display:block}
+/* DETAIL - CENTERED 1200px, NOT vw hack */
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px 48px}
+@media(max-width:767px){.wrap{padding:0 12px 32px}}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:#64748B;margin:14px 0 12px}
+.back:hover{color:#0D9BF0}
+.hero{background:linear-gradient(180deg,#FFFFFF 0%,#EFF6FF 100%);border:1px solid #E2E8F0;border-radius:20px;padding:32px 28px;box-shadow:0 4px 20px rgba(15,23,42,.05);margin-bottom:16px}
+@media(max-width:767px){.hero{padding:24px 20px}}
+.bread{font-size:12px;color:#94A3B8;margin-bottom:14px;word-break:break-word}
+.bread a{color:#94A3B8}
+.bread span{color:#0F172A}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.pill{display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.pill-verified{background:#EFF6FF;color:#0284C7;border:1px solid #D6EAF8}
+.pill-grey{background:#fff;color:#334155;border:1px solid #E2E8F0}
+.hero h1{color:#0F172A;font-size:36px;line-height:1.1;font-weight:800;margin:0 0 12px;word-break:break-word;letter-spacing:-.02em}
+@media(max-width:767px){.hero h1{font-size:28px}}
+.hero-meta{display:flex;flex-direction:column;gap:10px}
+@media(min-width:720px){.hero-meta{flex-direction:row;flex-wrap:wrap;gap:18px}}
+.hero-meta span,.hero-meta a{display:flex;align-items:center;gap:8px;font-size:14px;color:#64748B;word-break:break-word}
+.hero-meta a{color:#0D9BF0;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:16px}
+@media(min-width:768px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stat{background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:20px 12px;text-align:center;box-shadow:0 4px 20px rgba(15,23,42,.05);min-width:0}
+.stat b{font-size:20px;display:block;line-height:1.2;word-break:break-word}
+.stat small{font-size:10px;font-weight:800;color:#94A3B8;letter-spacing:.06em;text-transform:uppercase}
+.stat-green{background:#EFF6FF;border-color:#D6EAF8}
+.stat-green b{color:#0284C7}
+.stat-green small{color:#0D9BF0}
+.card{background:#fff;border:1px solid #E2E8F0;border-radius:20px;padding:24px;margin-bottom:14px;box-shadow:0 4px 20px rgba(15,23,42,.05)}
+.card h3{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#94A3B8;margin:0 0 12px;display:flex;align-items:center;gap:6px}
+.card p{color:#475569;font-size:15px;line-height:1.7;margin:0;word-break:break-word}
+.pills2{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:7px 12px;background:#fff;border:1px solid #E2E8F0;border-radius:999px;font-size:13px;font-weight:600;color:#334155;word-break:break-word}
+.chip-cert{background:#EFF6FF;color:#0284C7;border-color:#D6EAF8;font-weight:700;display:inline-flex;align-items:center;gap:5px}
+.details{display:grid;grid-template-columns:1fr;gap:0;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:16px;padding:8px 16px}
+@media(min-width:720px){.details{grid-template-columns:1fr 1fr}}
+.row{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid #E2E8F0;min-width:0}
+.row:last-child{border-bottom:none}
+.row-icon{width:40px;height:40px;flex-shrink:0;background:#EFF6FF;border:1px solid #D6EAF8;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#0D9BF0}
+.row small{display:block;font-size:10px;font-weight:800;color:#94A3B8;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+.row b{font-size:14px;word-break:break-word;overflow-wrap:anywhere}
+.row-full{grid-column:1 / -1}
+.share{display:flex;flex-direction:column;gap:12px;background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:16px;margin-bottom:14px;box-shadow:0 4px 20px rgba(15,23,42,.05)}
+@media(min-width:640px){.share{flex-direction:row;align-items:center;justify-content:space-between}}
+.share b{font-size:14px}
+.share small{color:#64748B;font-size:12px}
+.copy{padding:10px 16px;min-height:40px;background:#fff;border:1px solid #CBD5E1;border-radius:10px;font-size:13px;font-weight:700;color:#334155;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.cta-sticky{position:sticky;bottom:0;background:#fff;border-top:1px solid #E2E8F0;padding:12px;margin:0 -12px -32px;display:flex;flex-direction:column;gap:8px;z-index:10}
+@media(min-width:640px){.cta-sticky{position:static;margin:0;padding:0;border:none;background:transparent;flex-direction:column}}
+.btn{width:100%;padding:14px;min-height:50px;border-radius:12px;font-size:15px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;border:none}
+.btn-primary{background:#0D9BF0;color:#fff;box-shadow:0 8px 20px rgba(13,155,240,.25)}
+.btn-primary:hover{background:#0284C7}
+.btn-outline{background:#fff;color:#334155;border:1.5px solid #E2E8F0}
+.btn-row{display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:640px){.btn-row{grid-template-columns:1fr 1fr 1fr}}
+.btn-email{background:#EFF6FF;color:#0284C7;border:1px solid #D6EAF8}
+.btn-call{background:#F1F5F9;color:#0F172A;border:1px solid #E2E8F0}
+.btn-wa{background:#25D366;color:#fff}
+.map{display:inline-flex;align-items:center;gap:6px;padding:11px 16px;background:#fff;border:1px solid #E2E8F0;border-radius:12px;font-size:13px;font-weight:700;color:#334155}
+.loading{text-align:center;padding:60px 0}
+.spinner{display:inline-block;width:40px;height:40px;border:4px solid #0D9BF0;border-top-color:transparent;border-radius:999px;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.empty{text-align:center;padding:48px 16px;background:#fff;border:1px solid #E2E8F0;border-radius:16px}
+.empty h3{font-size:20px;margin:0 0 8px}
+.empty p{color:#64748B;font-size:14px;margin:0 0 16px}
+.empty a{display:inline-block;padding:11px 20px;background:#0D9BF0;color:#fff;border-radius:12px;font-weight:700;font-size:14px}
+/* MODAL FIXED */
+.modal{position:fixed;inset:0;z-index:9999;background:rgba(15,23,42,.7);backdrop-filter:blur(4px);display:flex;align-items:flex-end;justify-content:center;padding:0}
+@media(min-width:640px){.modal{align-items:center;padding:16px}}
+.modal-box{background:#fff;border-radius:20px 20px 0 0;max-width:560px;width:100%;max-height:88vh;max-height:88dvh;overflow-y:auto;-webkit-overflow-scrolling:touch;box-shadow:0 -10px 40px rgba(0,0,0,.25);margin-top:auto}
+@media(min-width:640px){.modal-box{border-radius:16px;max-height:90vh;margin:auto}}
+.modal-head{padding:18px;border-bottom:1px solid #E2E8F0;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#fff;border-radius:20px 20px 0 0}
+@media(min-width:640px){.modal-head{border-radius:16px 16px 0 0}}
+.modal-head h3{font-size:20px;font-weight:800;margin:0}
+.modal-head button{padding:8px;min-width:40px;min-height:40px;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:10px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.form{padding:20px;display:flex;flex-direction:column;gap:14px}
+.form label{display:block;font-size:11px;font-weight:800;color:#475569;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.form input,.form textarea{width:100%;padding:11px 14px;border:1px solid #CBD5E1;border-radius:12px;font-size:14px;color:#0F172A;outline:none}
+.form input:focus,.form textarea:focus{border-color:#0D9BF0;box-shadow:0 0 0 3px rgba(13,155,240,.15)}
+.form-grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:560px){.form-grid{grid-template-columns:1fr 1fr}}
+.vendor-box{background:#EFF6FF;border:1px solid #D6EAF8;border-radius:12px;padding:14px}
+.vendor-box small{font-size:11px;font-weight:800;color:#0284C7;letter-spacing:.06em;text-transform:uppercase}
+.vendor-box p{font-weight:700;font-size:16px;margin:2px 0 0}
+.submit{width:100%;padding:14px;background:#0D9BF0;color:#fff;border:none;border-radius:12px;font-weight:700;font-size:14px;cursor:pointer;min-height:48px}
+.submit:hover{background:#0284C7}
+.toast-wrap{position:fixed;bottom:16px;right:16px;left:16px;z-index:10000;display:flex;flex-direction:column;gap:10px;align-items:flex-end;pointer-events:none}
+@media(min-width:640px){.toast-wrap{left:auto}}
+.toast{pointer-events:auto;max-width:340px;padding:12px 14px;border-radius:12px;color:#fff;font-size:14px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.hidden{display:none}
+.footer{background:#0F172A;color:#CBD5E1;padding:44px 0 20px}
+.footer-grid{max-width:1360px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+@media(max-width:800px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:500px){.footer-grid{grid-template-columns:1fr}}
+.footer h4{color:#fff;margin:0 0 14px;font-size:14px}
+.footer a{display:block;color:#94A3B8;font-size:13px;padding:5px 0}
+.footer a:hover{color:#fff}
+.footer p{font-size:13px;line-height:1.7;color:#94A3B8;margin:0}
+.footer-logo{font-size:26px;font-weight:800;color:#fff}
+.footer-logo span{color:#38B6FF}
+.footer-bottom{max-width:1360px;margin:28px auto 0;padding:18px 20px 0;border-top:1px solid #1E293B;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#64748B}
+</style>
+</head>
+<body>
+<header class="csvn-nav">
+  <div class="csvn-nav-inner">
+    <a href="/" class="csvn-logo">CSV<span>N</span></a>
+    <nav class="csvn-links"><a href="/">Home</a><a href="/about.html">About</a><a href="/payment.html">Payment</a><a href="/pricing.html">Pricing</a><a href="/contact.html">Contact</a></nav>
+    <a href="/list-your-business.html" class="csvn-cta">List Your Business</a>
+    <button class="csvn-burger" onclick="document.getElementById('csvnMobile').classList.toggle('open')" aria-label="Menu">☰</button>
+  </div>
+  <div class="csvn-mobile" id="csvnMobile"><a href="/">Home</a><a href="/about.html">About</a><a href="/payment.html">Payment</a><a href="/pricing.html">Pricing</a><a href="/contact.html">Contact</a><a href="/list-your-business.html" class="cta">List Your Business - Rs 3,999/yr</a></div>
+</header>
+
+<div class="wrap">
+  <a href="/facility-management.html" class="back" id="back-link"><i data-lucide="arrow-left"></i> Back to Facility Management</a>
+  <div id="vendor-loading" class="loading"><div class="spinner"></div><p style="color:#64748B;font-size:14px;margin-top:12px">Loading vendor details...</p></div>
+  <div id="vendor-notfound" class="empty hidden"><h3>Vendor not found</h3><p>This link may be old or the vendor was removed.</p><a href="/facility-management.html">Browse All Vendors</a></div>
+  <div id="vendor-detail" class="hidden"></div>
+</div>
+
+<div id="rfq-modal" class="modal hidden" onclick="backdropClose(event,'rfq-modal')">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <div class="modal-head"><h3>Request Quote</h3><button onclick="closeRFQModal()"><i data-lucide="x"></i></button></div>
+    <form id="rfq-form" method="POST" class="form">
+      <input type="hidden" name="_subject" id="rfq-subject" value="New B2B Quote Request">
+      <input type="hidden" name="_cc" id="rfq-vendor-email" value="">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="Vendor_Name" id="rfq-vendor-name-input" value="">
+      <div class="vendor-box"><small>Vendor</small><p id="rfq-vendor-name"></p></div>
+      <div><label>Your Name *</label><input required name="Client_Name" placeholder="Full Name" /></div>
+      <div class="form-grid">
+        <div><label>Phone *</label><input required name="Client_Phone" type="tel" placeholder="Phone" /></div>
+        <div><label>Email *</label><input required name="Client_Email" type="email" placeholder="Work Email" /></div>
+      </div>
+      <div><label>Requirement *</label><textarea required name="Requirement" rows="3" placeholder="Describe requirement, site type, preferred timing..."></textarea></div>
+      <button type="submit" class="submit">Send Quote Request</button>
+    </form>
+  </div>
+</div>
+<div id="toast-container" class="toast-wrap"></div>
+
+<footer class="footer"><div class="footer-grid"><div><div class="footer-logo">CSV<span>N</span></div><p style="margin-top:12px">Corporate Services Vendor Network. GST verified vendors for facility management, IT, security, HR, food, transport and more.</p><p style="margin-top:12px">Email: support@csvn.in<br>Pan India</p></div><div><h4>Categories</h4><a href="/facility-management.html">Facility Management</a><a href="/technical-services.html">Technical Services</a><a href="/security-safety.html">Security &amp; Safety</a><a href="/it-technology.html">IT &amp; Technology</a><a href="/hr-people.html">HR &amp; People</a></div><div><h4>Company</h4><a href="/about.html">About Us</a><a href="/list-your-business.html">List Your Business</a><a href="/pricing.html">Pricing</a><a href="/payment.html">Payment</a><a href="/contact.html">Contact Us</a></div><div><h4>Legal</h4><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/refund-policy.html">Refund Policy</a></div></div><div class="footer-bottom"><span>© 2026 CSVN.in - All rights reserved.</span><span>Made in India • Pan India Directory</span></div></footer>
+
+<script>
+(function(){
+  'use strict';
+  var RFQ_EMAIL='indiatrades1@gmail.com';
+  var CDN_BASE='https://cdn.jsdelivr.net/gh/iicpindia/b2bCSVN@main/data/';
+  // Facility first, then other categories when you add them - detail page works for all
+  var CATEGORY_FILES=['facility-management.json','technical-services.json','security-safety.json','it-technology.json','office-setup.json','food-hospitality.json','transport-logistics.json','marketing-branding.json','hr-people.json','finance-legal.json','travel-events.json','other-services.json'];
+  function el(id){ return document.getElementById(id); }
+  function refreshIcons(){
+    if(!window.lucide) return;
+    document.querySelectorAll('[data-lucide]').forEach(function(node){
+      try{
+        var name=node.getAttribute('data-lucide')||'';
+        var pascal=name.split('-').map(function(p){return p.charAt(0).toUpperCase()+p.slice(1);}).join('');
+        var Icon=window.lucide.icons&&window.lucide.icons[pascal];
+        if(window.lucide.createElement&&Icon){
+          var svg=window.lucide.createElement(Icon);
+          var cls=node.getAttribute('class'); if(cls) svg.setAttribute('class',cls);
+          svg.setAttribute('width','16'); svg.setAttribute('height','16'); svg.setAttribute('aria-hidden','true');
+          node.parentNode.replaceChild(svg,node);
+        }
+      }catch(e){}
+    });
+  }
+  function escapeHtml(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function fmtDate(s){ if(!s) return '—'; var d=new Date(s); if(isNaN(d)) return s; var m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']; return d.getDate()+' '+m[d.getMonth()]+' '+d.getFullYear(); }
+  function prettySub(s){ if(!s) return 'Facility Management'; var v=String(s).toLowerCase().replace(/^fm-/,''); var map={'pest-control':'Pest Control','housekeeping':'Housekeeping','cleaning':'Cleaning','gardening':'Gardening','facility-management':'Facility Management'}; return map[v]||(v.charAt(0).toUpperCase()+v.slice(1).replace(/-/g,' ')); }
+  function prettyCityName(s){ if(!s) return ''; var l=String(s).trim().toLowerCase(); if(l==='pcmc') return 'PCMC'; if(l==='navi-mumbai'||l==='navi mumbai') return 'Navi Mumbai'; if(l==='mumbai') return 'Mumbai'; if(l==='pune') return 'Pune'; return l.split(/[\s-]+/).map(function(w){return w.charAt(0).toUpperCase()+w.slice(1);}).join(' '); }
+  function mapSubCategory(s){ if(!s) return 'facility-management'; var v=String(s).trim().toLowerCase().replace(/^fm-/,'').replace(/_/g,'-'); if(v==='pest'||v==='pest-control') return 'pest-control'; return v; }
+  function getSlug(v){ if(v.slug) return String(v.slug).toLowerCase(); var base=((v.name||'')+'-'+(v.city||'')+'-'+(v.pincode||'')).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''); return base||('vendor-'+v._num); }
+  function getShareUrl(v){ return window.location.origin+window.location.pathname+'?vendor='+encodeURIComponent(getSlug(v)); }
+  function mapsUrl(v){ if(v.lat!=null&&v.lng!=null) return 'https://www.google.com/maps/search/?api=1&query='+v.lat+','+v.lng; var q=[v.name,v.area,v.city,v.pincode].filter(Boolean).join(', '); return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q); }
+  function showToast(msg,type){ var c=el('toast-container'); if(!c) return; var bg=type==='success'?'#0D9BF0':type==='error'?'#DC2626':'#0F172A'; var t=document.createElement('div'); t.className='toast'; t.style.background=bg; t.textContent=msg; c.appendChild(t); setTimeout(function(){t.remove();},4000); }
+  function formatUrl(url){ if(!url) return ''; return url.replace(/^https?:\/\//,'').replace(/\/$/,''); }
+  function categoryFromVendor(v){
+    var c=(v.category||'').toString().toLowerCase().trim();
+    if(c) return c.replace(/_/g,'-').replace(/\s+/g,'-');
+    return 'facility-management';
+  }
+  function categoryLabel(c){
+    var map={'facility-management':'Facility Management','technical-services':'Technical Services','security-safety':'Security & Safety','it-technology':'IT & Technology','office-setup':'Office Setup','food-hospitality':'Food & Hospitality','transport-logistics':'Transport & Logistics','marketing-branding':'Marketing & Branding','hr-people':'HR & People','finance-legal':'Finance & Legal','travel-events':'Travel & Events','other-services':'Other Services'};
+    return map[c]||prettySub(c);
+  }
+  // ===== GITHUB ONLY - REPLACES Blogger feed =====
+  async function fetchOneFile(file){
+    try{
+      var res=await fetch(CDN_BASE+file,{cache:'no-store'});
+      if(!res.ok) return [];
+      var arr=await res.json();
+      if(!Array.isArray(arr)) return [];
+      return arr.map(function(v,k){
+        v._num=v.id?Number(v.id):(k+1);
+        v.subcategory=mapSubCategory(v.subcategory||v.category||'pest-control');
+        v.servicePincodes=v.servicePincodes||[];
+        v.serviceCities=v.serviceCities||[];
+        v.offerings=v.offerings||[];
+        v.certifications=v.certifications||[];
+        v.catalogueLinks=v.catalogueLinks||[];
+        v.city=prettyCityName(v.city)||v.city||'Pan India';
+        v.slug=getSlug(v);
+        v._file=file;
+        return v;
+      });
+    }catch(e){ return []; }
+  }
+  async function fetchAllVendors(){
+    var results=await Promise.all(CATEGORY_FILES.map(fetchOneFile));
+    var all=[]; results.forEach(function(a){ all=all.concat(a); });
+    var uniq={}; var out=[];
+    all.forEach(function(v){ var k=(v.name||'').toLowerCase()+'|'+(v.city||'').toLowerCase()+'|'+v.slug; if(!uniq[k]){uniq[k]=true; out.push(v);} });
+    return out;
+  }
+  var currentVendor=null;
+  window.copyShareLink=function(){ if(!currentVendor) return; var url=getShareUrl(currentVendor); if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(function(){showToast('Share link copied to clipboard','success');}).catch(function(){window.prompt('Copy share link:',url);});} else window.prompt('Copy share link:',url); };
+  window.openRFQModal=function(){ if(!currentVendor) return; var v=currentVendor; el('rfq-vendor-name').textContent=v.name; if(el('rfq-vendor-email')) el('rfq-vendor-email').value=v.email||''; if(el('rfq-subject')) el('rfq-subject').value='New Quote Request: '+v.name; if(el('rfq-vendor-name-input')) el('rfq-vendor-name-input').value=v.name; var form=el('rfq-form'); if(form) form.action='https://formsubmit.co/ajax/'+encodeURIComponent(RFQ_EMAIL); el('rfq-modal').classList.remove('hidden'); document.body.style.overflow='hidden'; refreshIcons(); };
+  window.closeRFQModal=function(){ el('rfq-modal').classList.add('hidden'); document.body.style.overflow=''; };
+  window.backdropClose=function(e,id){ if(e.target.id!==id) return; if(id==='rfq-modal') closeRFQModal(); };
+  function renderVendor(v){
+    currentVendor=v;
+    var cat=categoryFromVendor(v);
+    var catLabel=categoryLabel(cat);
+    document.title=v.name+' - '+v.city+' | CSVN';
+    var back=el('back-link');
+    if(back){ back.href='/'+cat+'.html'; back.innerHTML='<i data-lucide="arrow-left"></i> Back to '+escapeHtml(catLabel); }
+    var offerPills=(v.offerings||[]).map(function(o){return '<span class="chip">'+escapeHtml(o)+'</span>';}).join('');
+    var certPills=(v.certifications||[]).map(function(c){return '<span class="chip chip-cert"><i data-lucide="shield-check"></i>'+escapeHtml(c)+'</span>';}).join('');
+    var waNumber=(v.whatsapp||v.phone||'').replace(/\D/g,'');
+    var waLink=waNumber?'https://wa.me/'+waNumber+'?text='+encodeURIComponent('Hi, I found '+v.name+' on CSVN.'):'';
+    var callLink=v.phone?'tel:+'+String(v.phone).replace(/\D/g,''):'';
+    var emailLink=v.email?'mailto:'+v.email+'?subject='+encodeURIComponent('Enquiry for '+v.name):'';
+    var webLink=v.website?(v.website.startsWith('http')?v.website:'https://'+v.website):'';
+    el('vendor-detail').innerHTML=
+      '<nav class="bread"><a href="/">Home</a> &nbsp;/&nbsp; <a href="/'+cat+'.html">'+escapeHtml(catLabel)+'</a> &nbsp;/&nbsp; <span>'+escapeHtml(v.name)+'</span></nav>'
+      +'<div class="hero"><div class="pills"><span class="pill pill-verified"><i data-lucide="badge-check"></i> Verified Partner</span><span class="pill pill-grey">'+escapeHtml(prettySub(v.subcategory))+'</span>'+(v.companyType?'<span class="pill pill-grey">'+escapeHtml(v.companyType)+'</span>':'')+'</div>'
+      +'<h1>'+escapeHtml(v.name)+'</h1>'
+      +'<div class="hero-meta"><span><i data-lucide="map-pin"></i>'+escapeHtml([v.area,v.city].filter(Boolean).join(', '))+(v.pincode?' - '+escapeHtml(v.pincode):'')+'</span>'
+      +(emailLink?'<a href="'+escapeHtml(emailLink)+'"><i data-lucide="mail"></i>'+escapeHtml(v.email)+'</a>':'')
+      +(webLink?'<a href="'+escapeHtml(webLink)+'" target="_blank" rel="noopener"><i data-lucide="globe"></i>'+escapeHtml(formatUrl(v.website))+'</a>':'')+'</div></div>'
+      +'<div class="stats"><div class="stat"><b>'+(v.years||0)+'</b><small>Years Active</small></div><div class="stat"><b>'+escapeHtml(fmtDate(v.verifiedOn))+'</b><small>Verified On</small></div><div class="stat stat-green"><b>'+escapeHtml(v.responseTime||'< 24 hrs')+'</b><small>Response Time</small></div><div class="stat"><b>'+escapeHtml(v.minOrder||'—')+'</b><small>Min. Order</small></div></div>'
+      +'<div class="card"><h3><i data-lucide="building"></i> About the Company</h3><p>'+escapeHtml(v.description||'Verified B2B service provider.')+'</p></div>'
+      +(certPills?'<div class="card"><h3><i data-lucide="shield"></i> Certifications</h3><div class="pills2">'+certPills+'</div></div>':'')
+      +(offerPills?'<div class="card"><h3><i data-lucide="check-circle"></i> Specializations</h3><div class="pills2">'+offerPills+'</div></div>':'')
+      +'<div class="card"><h3><i data-lucide="briefcase"></i> Business Details</h3><div class="details">'
+      +'<div class="row"><div class="row-icon"><i data-lucide="wallet"></i></div><div><small>Min Order</small><b>'+escapeHtml(v.minOrder||'—')+'</b></div></div>'
+      +'<div class="row"><div class="row-icon"><i data-lucide="credit-card"></i></div><div><small>Payment Terms</small><b>'+escapeHtml(v.paymentTerms||'—')+'</b></div></div>'
+      +'<div class="row"><div class="row-icon"><i data-lucide="clock"></i></div><div><small>Working Hours</small><b>'+escapeHtml(v.workingHours||'—')+'</b></div></div>'
+      +'<div class="row"><div class="row-icon"><i data-lucide="file-badge"></i></div><div><small>GSTIN</small><b>'+escapeHtml(v.gst||'—')+'</b></div></div>'
+      +((v.servicePincodes&&v.servicePincodes.length)?'<div class="row row-full"><div class="row-icon"><i data-lucide="map"></i></div><div><small>Service Pincodes</small><b>'+v.servicePincodes.map(escapeHtml).join(' · ')+'</b></div></div>':'')
+      +((v.serviceCities&&v.serviceCities.length)?'<div class="row row-full"><div class="row-icon"><i data-lucide="building-2"></i></div><div><small>Service Cities</small><b>'+v.serviceCities.map(escapeHtml).join(', ')+'</b></div></div>':'')
+      +'</div></div>'
+      +'<div style="margin-bottom:14px"><a class="map" href="'+escapeHtml(mapsUrl(v))+'" target="_blank" rel="noopener"><i data-lucide="map-pin"></i> View Location on Google Maps</a></div>'
+      +'<div class="share"><div><b>Share this vendor</b><br><small>Copy the verified link to share.</small></div><button class="copy" onclick="copyShareLink()"><i data-lucide="copy"></i> Copy Link</button></div>'
+      +'<div class="cta-sticky">'
+      +((v.catalogueLinks&&v.catalogueLinks[0])?'<a class="btn btn-outline" href="'+escapeHtml(v.catalogueLinks[0])+'" target="_blank" rel="noopener"><i data-lucide="file-text"></i> Download Catalogue (PDF)</a>':'')
+      +'<button class="btn btn-primary" onclick="openRFQModal()">Request Quote <i data-lucide="arrow-right"></i></button>'
+      +'<div class="btn-row">'
+      +(emailLink?'<a class="btn btn-email" href="'+escapeHtml(emailLink)+'"><i data-lucide="mail"></i> Email Vendor</a>':'')
+      +(callLink?'<a class="btn btn-call" href="'+escapeHtml(callLink)+'"><i data-lucide="phone"></i> Call Now</a>':'')
+      +(waLink?'<a class="btn btn-wa" href="'+escapeHtml(waLink)+'" target="_blank" rel="noopener"><i data-lucide="message-circle"></i> WhatsApp</a>':'')
+      +'</div></div>';
+    el('vendor-loading').classList.add('hidden');
+    el('vendor-detail').classList.remove('hidden');
+    refreshIcons();
+  }
+  function initFormSubmit(){
+    var form=el('rfq-form'); if(!form) return;
+    form.addEventListener('submit',function(e){
+      e.preventDefault(); var btn=form.querySelector('button[type="submit"]'); var original=btn.innerHTML; btn.innerHTML='Sending...'; btn.disabled=true;
+      fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
+        .then(function(r){return r.json();})
+        .then(function(data){ if(data.success==='true'||data.success===true){showToast('Quote request sent successfully.','success'); form.reset(); closeRFQModal();} else showToast('Something went wrong. Try again.','error'); })
+        .catch(function(){ showToast('Network error. Try again.','error'); })
+        .finally(function(){btn.innerHTML=original; btn.disabled=false;});
+    });
+  }
+  function init(){
+    refreshIcons(); initFormSubmit();
+    var params=new URLSearchParams(window.location.search);
+    var slug=params.get('vendor');
+    if(!slug){ el('vendor-loading').classList.add('hidden'); el('vendor-notfound').classList.remove('hidden'); return; }
+    fetchAllVendors().then(function(vendors){
+      var found=vendors.find(function(x){return getSlug(x)===slug.toLowerCase();});
+      if(!found){ el('vendor-loading').classList.add('hidden'); el('vendor-notfound').classList.remove('hidden'); return; }
+      renderVendor(found);
+    }).catch(function(){ el('vendor-loading').classList.add('hidden'); el('vendor-notfound').classList.remove('hidden'); });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+})();
+</script>
+</body>
+</html>
