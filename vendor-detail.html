@@ -77,35 +77,33 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
 .vcard-bottom{margin-top:22px;padding-top:16px;border-top:1px solid #F1F5F9;display:flex;flex-direction:column;gap:12px}
 .clients{font-size:12.5px;color:#64748B;line-height:1.6;width:100%}
 .clients b{color:#334155}
-/* CTA GRID — Grid, equal width, equal height 44px, FA icons, NO emojis */
-.cta-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;width:100%}
-@media(max-width:900px){.cta-grid{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:560px){.cta-grid{grid-template-columns:repeat(2,1fr)} .cta-grid .cta-cat{grid-column:span 2}}
-.cta-btn{height:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0 10px;border-radius:12px;font-size:13.5px;font-weight:800;white-space:nowrap;border:1px solid transparent;box-sizing:border-box;line-height:1}
-.cta-btn i{font-size:14px}
-.cta-wa{background:#25D366;color:#fff}
-.cta-wa:hover{background:#1FB857}
-.cta-call{background:#0D9BF0;color:#fff}
-.cta-call:hover{background:#0284C7}
-.cta-email{background:#fff;color:#0F172A;border-color:#CBD5E1}
-.cta-email:hover{background:#F8FAFC}
-.cta-web{background:#fff;color:#0F172A;border-color:#CBD5E1}
-.cta-web:hover{background:#F8FAFC}
-.cta-cat{background:#0F172A;color:#fff}
-.cta-cat:hover{background:#1E293B}
+/* SMALL SQUARE CTA — very simple, uniform, NOT bulky — 38px squares, 13px icon */
 .cta-note{font-size:12px;color:#64748B;margin-top:2px}
-/* Share + Request Quote — equal width, same height */
-.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
-.btn-share{height:44px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 16px;border-radius:12px;font-size:14px;font-weight:700;color:#334155;background:#fff;border:1px solid #CBD5E1;cursor:pointer;box-sizing:border-box}
-.btn-share:hover{background:#F8FAFC;border-color:#94A3B8}
-.btn-quote{height:44px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0 20px;border-radius:12px;font-size:14px;font-weight:800;color:#fff;background:#0D9BF0;border:1px solid #0D9BF0;box-shadow:0 8px 20px -8px rgba(13,155,240,.7);white-space:nowrap;cursor:pointer;box-sizing:border-box}
-.btn-quote:hover{background:#0284C7}
+.mini-squares{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.sq-btn{width:38px;height:38px;min-width:38px;display:inline-flex;align-items:center;justify-content:center;border-radius:10px;font-size:13px;border:1px solid #E2E8F0;background:#fff;color:#0F172A;cursor:pointer;box-sizing:border-box;text-decoration:none;transition:all .15s}
+.sq-btn i{font-size:13px;line-height:1}
+.sq-btn:hover{transform:translateY(-1px);box-shadow:0 4px 10px -4px rgba(15,23,42,.25)}
+.sq-btn.wa{background:#25D366;border-color:#25D366;color:#fff}
+.sq-btn.wa:hover{background:#1FB857}
+.sq-btn.call{background:#0D9BF0;border-color:#0D9BF0;color:#fff}
+.sq-btn.call:hover{background:#0284C7}
+.sq-btn.email{background:#fff;color:#475569}
+.sq-btn.email:hover{background:#F8FAFC;border-color:#94A3B8}
+.sq-btn.web{background:#fff;color:#0F172A}
+.sq-btn.web:hover{background:#F8FAFC;border-color:#94A3B8}
+.sq-btn.cat{background:#0F172A;border-color:#0F172A;color:#fff}
+.sq-btn.cat:hover{background:#1E293B}
+.sq-btn.share{background:#F8FAFC;color:#334155}
+.sq-btn.share:hover{background:#EFF6FF;border-color:#BFDBFE}
+/* Request Quote — slim, same height as squares, NOT bulky */
+.btn-quote-slim{height:38px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 14px;border-radius:10px;font-size:13px;font-weight:700;color:#fff;background:#0D9BF0;border:1px solid #0D9BF0;cursor:pointer;box-sizing:border-box;white-space:nowrap}
+.btn-quote-slim i{font-size:12px}
+.btn-quote-slim:hover{background:#0284C7}
 /* CATALOGUE BAR */
 .catalogue-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:14px;padding:14px 16px}
 .catalogue-bar b{font-size:14px}
 .catalogue-bar span{font-size:12.5px;color:#475569;display:block;margin-top:2px}
-.btn-catalogue{height:42px;display:inline-flex;align-items:center;justify-content:center;gap:7px;background:#0F172A;color:#fff;font-weight:800;font-size:13.5px;padding:0 16px;border-radius:11px;white-space:nowrap;box-sizing:border-box}
-.btn-catalogue-outline{height:42px;display:inline-flex;align-items:center;justify-content:center;gap:7px;background:#fff;color:#0F172A;font-weight:700;font-size:13.5px;padding:0 16px;border-radius:11px;border:1px solid #CBD5E1;white-space:nowrap;cursor:pointer;box-sizing:border-box}
+/* Catalogue bar uses same sq-btn squares */
 /* DETAIL LAYOUT - SAME AS BEFORE, ONLY SPACING */
 .detail-grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:18px}
 @media(min-width:900px){.detail-grid{grid-template-columns:7fr 5fr;align-items:start}}
@@ -166,18 +164,19 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
 .footer-bottom{max-width:1360px;margin:28px auto 0;padding:18px 20px 0;border-top:1px solid #1E293B;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#64748B}
 
 /* CONTACT SQUARE — like Vendor Details square, FA icons, NO emojis */
-.contact-table td:first-child{width:42%}
+.contact-table td:first-child{width:70%} .contact-table td:last-child{text-align:right}
 .contact-table td:first-child i{width:22px;text-align:center;color:#0D9BF0;font-size:14px}
 .contact-table td:first-child i.fa-whatsapp{color:#25D366}
 .contact-table td:first-child i.fa-phone{color:#0D9BF0}
 .contact-table td:first-child i.fa-envelope{color:#475569}
 .contact-table td:first-child i.fa-globe{color:#0F172A}
 .contact-table td:first-child i.fa-file-pdf{color:#DC2626}
-.mini-cta{display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:9px;font-size:13px;font-weight:700;white-space:nowrap}
+/* Contact square also uses same small squares — uniform everywhere */
+.mini-cta{width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;border-radius:10px;font-size:13px;white-space:nowrap;box-sizing:border-box}
 .mini-cta.wa{background:#25D366;color:#fff}
 .mini-cta.call{background:#0D9BF0;color:#fff}
-.mini-cta.email{background:#EFF6FF;color:#0369A1;border:1px solid #BFDBFE}
-.mini-cta.web{background:#F1F5F9;color:#0F172A;border:1px solid #E2E8F0}
+.mini-cta.email{background:#fff;color:#475569;border:1px solid #E2E8F0}
+.mini-cta.web{background:#fff;color:#0F172A;border:1px solid #E2E8F0}
 .mini-cta.cat{background:#0F172A;color:#fff}
 .mini-cta:hover{opacity:.92}
 .cta-btn i{font-size:14px}
@@ -245,19 +244,17 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
         </div>
         <div class="vcard-bottom">
           <div class="clients"><b>Serves:</b> <span id="vClients">—</span></div>
-          <!-- CTA: WhatsApp / Call / Email / Website / Catalogue — FA icons, NO emojis, NO number as text -->
-          <div class="cta-grid" id="ctaGrid">
-            <a class="cta-btn cta-wa" id="ctaWhatsApp" href="#" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
-            <a class="cta-btn cta-call" id="ctaCall" href="#"><i class="fa-solid fa-phone"></i> Call</a>
-            <a class="cta-btn cta-email" id="ctaEmail" href="#"><i class="fa-solid fa-envelope"></i> Email</a>
-            <a class="cta-btn cta-web" id="ctaWebsite" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i> Website</a>
-            <button class="cta-btn cta-cat" id="ctaCatalogueBtn" onclick="handleCtaCatalogue()"><i class="fa-solid fa-file-pdf"></i> Catalogue</button>
+          <!-- SIMPLE SQUARE CTA — uniform 38px squares, very small icon, NOT bulky -->
+          <div class="mini-squares" id="ctaGrid">
+            <a class="sq-btn wa" id="ctaWhatsApp" href="#" target="_blank" rel="noopener" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a class="sq-btn call" id="ctaCall" href="#" title="Call"><i class="fa-solid fa-phone"></i></a>
+            <a class="sq-btn email" id="ctaEmail" href="#" title="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a class="sq-btn web" id="ctaWebsite" href="#" target="_blank" rel="noopener" title="Website"><i class="fa-solid fa-globe"></i></a>
+            <button class="sq-btn cat" id="ctaCatalogueBtn" onclick="handleCtaCatalogue()" title="Catalogue"><i class="fa-solid fa-file-pdf"></i></button>
+            <button class="sq-btn share" onclick="shareProfile()" title="Share Profile"><i class="fa-solid fa-share-nodes"></i></button>
+            <button class="btn-quote-slim" onclick="openQuoteModal()"><i class="fa-solid fa-paper-plane"></i> Request Quote</button>
           </div>
           <div class="cta-note" id="ctaNote" style="display:none">Direct contact on request for this listing — please send enquiry, vendor will share details.</div>
-          <div class="actions">
-            <button class="btn-share" onclick="shareProfile()"><i class="fa-solid fa-share-nodes"></i> Share Profile</button>
-            <button class="btn-quote" onclick="openQuoteModal()"><i class="fa-solid fa-paper-plane"></i> Request Quote</button>
-          </div>
         </div>
       </div>
     </article>
@@ -265,8 +262,8 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
     <!-- CATALOGUE BAR — uses vendor.catalogueLinks -->
     <div class="catalogue-bar" id="catalogueBar">
       <div><b><i class="fa-solid fa-file-pdf"></i> Vendor Catalogue</b><span id="catalogueText">Catalogue available on request — send enquiry and vendor will share full catalogue.</span></div>
-      <div style="display:flex;gap:10px;flex-wrap:wrap" id="catalogueBtns">
-        <button class="btn-catalogue-outline" onclick="openQuoteModal()">Request Catalogue via Enquiry <i class="fa-solid fa-arrow-right"></i></button>
+      <div class="mini-squares" id="catalogueBtns">
+        <button class="sq-btn cat" onclick="openQuoteModal()" title="Request Catalogue"><i class="fa-solid fa-file-pdf"></i></button>
       </div>
     </div>
 
@@ -298,11 +295,11 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
         <div class="card" style="margin-top:18px" id="contactSquare">
           <h2><i class="fa-solid fa-address-book" style="color:#0D9BF0"></i> &nbsp;Contact Vendor</h2>
           <table class="info-table contact-table">
-            <tr id="rowWhatsApp"><td><i class="fa-brands fa-whatsapp"></i> WhatsApp</td><td><a class="mini-cta wa" id="contactWhatsApp" href="#" target="_blank" rel="noopener">Chat on WhatsApp <i class="fa-solid fa-arrow-right"></i></a></td></tr>
-            <tr id="rowCall"><td><i class="fa-solid fa-phone"></i> Call</td><td><a class="mini-cta call" id="contactCall" href="#">Call Now <i class="fa-solid fa-arrow-right"></i></a></td></tr>
-            <tr id="rowEmail"><td><i class="fa-solid fa-envelope"></i> Email</td><td><a class="mini-cta email" id="contactEmail" href="#">Send Email <i class="fa-solid fa-arrow-right"></i></a></td></tr>
-            <tr id="rowWebsite"><td><i class="fa-solid fa-globe"></i> Website</td><td><a class="mini-cta web" id="contactWebsite" href="#" target="_blank" rel="noopener">Visit Website <i class="fa-solid fa-arrow-right"></i></a></td></tr>
-            <tr id="rowCatalogue"><td><i class="fa-solid fa-file-pdf"></i> Catalogue</td><td><a class="mini-cta cat" id="contactCatalogue" href="#" target="_blank" rel="noopener">Download Catalogue <i class="fa-solid fa-arrow-right"></i></a></td></tr>
+            <tr id="rowWhatsApp"><td><i class="fa-brands fa-whatsapp"></i> WhatsApp</td><td><a class="mini-cta wa" id="contactWhatsApp" href="#" target="_blank" rel="noopener" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></td></tr>
+            <tr id="rowCall"><td><i class="fa-solid fa-phone"></i> Call</td><td><a class="mini-cta call" id="contactCall" href="#" title="Call"><i class="fa-solid fa-phone"></i></a></td></tr>
+            <tr id="rowEmail"><td><i class="fa-solid fa-envelope"></i> Email</td><td><a class="mini-cta email" id="contactEmail" href="#" title="Email"><i class="fa-solid fa-envelope"></i></a></td></tr>
+            <tr id="rowWebsite"><td><i class="fa-solid fa-globe"></i> Website</td><td><a class="mini-cta web" id="contactWebsite" href="#" target="_blank" rel="noopener" title="Website"><i class="fa-solid fa-globe"></i></a></td></tr>
+            <tr id="rowCatalogue"><td><i class="fa-solid fa-file-pdf"></i> Catalogue</td><td><a class="mini-cta cat" id="contactCatalogue" href="#" target="_blank" rel="noopener" title="Catalogue"><i class="fa-solid fa-file-pdf"></i></a></td></tr>
           </table>
           <p id="contactNote" style="display:none;font-size:13px;color:#64748B;line-height:1.6;margin:12px 0 0">Direct contact on request for this listing — please send enquiry below, vendor will share details.</p>
         </div>
@@ -495,21 +492,21 @@ function renderCatalogue(v){
   const txt = document.getElementById('catalogueText');
   const dCat = document.getElementById('dCatalogue');
   const ctaBtn = document.getElementById('ctaCatalogueBtn');
-  if(ctaBtn){ ctaBtn.innerHTML = links.length ? '<i class="fa-solid fa-file-pdf"></i> Catalogue' : '<i class="fa-solid fa-file-pdf"></i> Catalogue on Request'; }
+  if(ctaBtn){ ctaBtn.innerHTML = '<i class="fa-solid fa-file-pdf"></i>'; ctaBtn.title = links.length ? 'Download Catalogue' : 'Catalogue on Request'; }
   if(!btns) return;
   if(links.length){
     txt.textContent = 'Vendor has shared ' + links.length + ' catalogue file(s). Download below.';
     btns.innerHTML = '';
     links.forEach((u,i)=>{
-      const a=document.createElement('a'); a.className='btn-catalogue'; a.href=u; a.target='_blank'; a.rel='noopener';
-      a.innerHTML = '<i class="fa-solid fa-file-pdf"></i> ' + (links.length>1 ? 'Download Catalogue '+(i+1) : 'Download Catalogue');
+      const a=document.createElement('a'); a.className='sq-btn cat'; a.href=u; a.target='_blank'; a.rel='noopener'; a.title='Download Catalogue'+(links.length>1?' '+(i+1):'');
+      a.innerHTML = '<i class="fa-solid fa-file-pdf"></i>';
       btns.appendChild(a);
     });
-    const req=document.createElement('button'); req.className='btn-catalogue-outline'; req.innerHTML='Request Latest Catalogue <i class="fa-solid fa-arrow-right"></i>'; req.onclick=()=>openQuoteModal(); btns.appendChild(req);
+    const req=document.createElement('button'); req.className='sq-btn share'; req.title='Request Latest Catalogue'; req.innerHTML='<i class="fa-solid fa-share-nodes"></i>'; req.onclick=()=>openQuoteModal(); btns.appendChild(req);
     if(dCat) dCat.innerHTML = links.map((u,i)=>'<a href="'+u+'" target="_blank" rel="noopener" style="color:#0D9BF0;font-weight:700">Download Catalogue '+(links.length>1?(i+1):'')+' <i class="fa-solid fa-arrow-right"></i></a>').join(' &nbsp; ');
   } else {
     txt.textContent = 'Catalogue available on request — send enquiry and vendor will share full catalogue.';
-    btns.innerHTML = '<button class="btn-catalogue-outline" onclick="openQuoteModal()">Request Catalogue via Enquiry <i class="fa-solid fa-arrow-right"></i></button>';
+    btns.innerHTML = '<button class="sq-btn cat" onclick="openQuoteModal()" title="Request Catalogue"><i class="fa-solid fa-file-pdf"></i></button>';
     if(dCat) dCat.textContent = 'On Request';
   }
 }
@@ -546,7 +543,7 @@ function renderCTA(v){
   if(rCall) rCall.style.display = ph ? '' : 'none'; if(cCall && ph){ cCall.href='tel:'+String(ph).replace(/[^0-9+]/g,''); }
   if(rEm) rEm.style.display = em ? '' : 'none'; if(cEm && em){ cEm.href='mailto:'+em+'?subject='+encodeURIComponent('Enquiry via CSVN.in - '+(v.name||'')); }
   if(rWeb) rWeb.style.display = web ? '' : 'none'; if(cWeb && web){ let u=web; if(!/^https?:/i.test(u)) u='https://'+u; cWeb.href=u; }
-  if(rCat) rCat.style.display=''; if(cCat){ const clinks=Array.isArray(v.catalogueLinks)?v.catalogueLinks.filter(Boolean):[]; if(clinks.length){ cCat.href=clinks[0]; cCat.innerHTML='Download Catalogue <i class="fa-solid fa-arrow-right"></i>'; cCat.onclick=null; } else { cCat.href='javascript:void(0)'; cCat.innerHTML='Catalogue on Request <i class="fa-solid fa-arrow-right"></i>'; cCat.onclick=()=>openQuoteModal(); } }
+  if(rCat) rCat.style.display=''; if(cCat){ const clinks=Array.isArray(v.catalogueLinks)?v.catalogueLinks.filter(Boolean):[]; if(clinks.length){ cCat.href=clinks[0]; cCat.innerHTML='<i class="fa-solid fa-file-pdf"></i>'; cCat.onclick=null; } else { cCat.href='javascript:void(0)'; cCat.innerHTML='<i class="fa-solid fa-file-pdf"></i>'; cCat.onclick=()=>openQuoteModal(); } }
 }
 
 function toggleBookmark(){
