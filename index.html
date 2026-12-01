@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B2B Connect - Corporate Services Vendor Network | CSVN.in</title>
+<meta name="description" content="Find GST verified vendors for facility management, IT, security, HR, food, transport and more. 12 verticals, 61 facility services.">
+<link rel="canonical" href="https://csvn.in/">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:'Plus Jakarta Sans','Inter',system-ui,sans-serif;background:#F8FAFC;color:#0F172A}
+a{text-decoration:none;color:inherit}
+/* === TOP NAV - CSVN.in - Same on ALL pages === */
+.csvn-nav{background:#0F172A;position:sticky;top:0;z-index:1000;border-bottom:1px solid #1E293B}
+.csvn-nav-inner{max-width:1360px;margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;gap:24px}
+.csvn-logo{font-size:28px;font-weight:800;letter-spacing:-.02em;color:#fff;line-height:1}
+.csvn-logo span{color:#38B6FF}
+.csvn-links{display:flex;gap:6px;margin-left:auto;align-items:center}
+.csvn-links a{color:#CBD5E1;font-size:14px;font-weight:600;padding:9px 14px;border-radius:999px;white-space:nowrap}
+.csvn-links a:hover{color:#fff;background:#1E293B}
+.csvn-links a.active{color:#fff;background:#1E293B}
+.csvn-links a.cta{background:#0D9BF0;color:#fff;font-weight:800}
+.csvn-links a.cta:hover{background:#0284C7}
+.csvn-burger{display:none;margin-left:auto;background:#1E293B;border:1px solid #334155;color:#fff;width:44px;height:44px;border-radius:10px;cursor:pointer;align-items:center;justify-content:center}
+.csvn-mobile{display:none;border-top:1px solid #1E293B;padding:10px 20px 16px;background:#0F172A}
+.csvn-mobile a{display:block;color:#E2E8F0;padding:12px 10px;border-radius:10px;font-weight:600;font-size:15px}
+.csvn-mobile a:hover{background:#1E293B}
+.csvn-mobile a.cta{background:#0D9BF0;color:#fff;text-align:center;margin-top:8px;font-weight:800}
+@media(max-width:900px){.csvn-links{display:none}.csvn-burger{display:flex}.csvn-nav-inner{padding:0 12px;height:60px}.csvn-logo{font-size:24px}}
+.csvn-mobile.open{display:block}
+/* === Homepage - Same v15 design === */
+.wrap{max-width:1360px;margin:0 auto;padding:0 20px}
+@media(max-width:767px){.wrap{padding:0 12px}}
+.hero{background:linear-gradient(180deg,#fff 0%,#EFF6FF 100%);border-bottom:1px solid #E2E8F0;padding:52px 0 44px;text-align:center}
+@media(max-width:767px){.hero{padding:36px 0 32px}}
+.badge{display:inline-flex;align-items:center;gap:8px;background:#0F172A;color:#93C5FD;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:999px;margin-bottom:20px}
+.badge i{width:8px;height:8px;background:#38B6FF;border-radius:50%;display:inline-block}
+.hero h1{font-size:52px;line-height:1.05;letter-spacing:-.02em;font-weight:800;margin:0}
+@media(max-width:767px){.hero h1{font-size:32px}}
+.hero h1 span{background:linear-gradient(90deg,#0D9BF0,#38B6FF);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p.sub{color:#64748B;font-size:16px;line-height:1.7;max-width:680px;margin:16px auto 28px}
+.search{background:#fff;border:1px solid #E2E8F0;border-radius:16px;box-shadow:0 20px 40px -15px rgba(15,23,42,.12);display:flex;gap:10px;padding:10px;max-width:1120px;margin:0 auto;text-align:left}
+@media(max-width:820px){.search{flex-direction:column}}
+.sf{flex:1;display:flex;align-items:center;gap:10px;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:14px 16px}
+.sf:focus-within{border-color:#0D9BF0;box-shadow:0 0 0 3px rgba(13,155,240,.15);background:#fff}
+.sf input,.sf select{border:0;outline:none;background:transparent;font-size:15px;width:100%;color:#0F172A}
+.ss{width:340px;display:flex;align-items:center;gap:10px;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:14px 16px}
+@media(max-width:820px){.ss{width:100%}}
+.search button{background:#0D9BF0;color:#fff;border:0;border-radius:12px;padding:14px 26px;font-weight:800;font-size:15px;cursor:pointer;white-space:nowrap}
+@media(max-width:820px){.search button{width:100%}}
+.popular{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px;font-size:12px;color:#64748B}
+.popular a{background:#fff;border:1px solid #E2E8F0;padding:7px 12px;border-radius:999px;color:#334155;font-weight:600}
+.trust{background:#fff;border-bottom:1px solid #E2E8F0;padding:20px 0}
+.trust-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media(min-width:900px){.trust-grid{grid-template-columns:repeat(4,1fr)}}
+.trust-item{display:flex;gap:12px;align-items:center}
+.trust-ic{width:40px;height:40px;border-radius:10px;background:#EFF6FF;color:#0D9BF0;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.trust-item b{font-size:14px;display:block}
+.trust-item span{font-size:12px;color:#64748B}
+.section{padding:56px 0 8px}
+@media(max-width:767px){.section{padding:36px 0 4px}}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 28px}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#0D9BF0}
+.sec-head h2{font-size:32px;line-height:1.15;font-weight:800;margin:10px 0 0}
+@media(max-width:767px){.sec-head h2{font-size:24px}}
+.sec-head p{color:#64748B;font-size:15px;line-height:1.7;margin:12px 0 0}
+.az-filter{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:22px}
+.az-filter button{width:36px;height:36px;border-radius:999px;border:1px solid #E2E8F0;background:#fff;font-weight:700;font-size:13px;cursor:pointer;color:#334155}
+@media(max-width:767px){.az-filter button{width:44px;height:44px}}
+.az-filter button.active{background:#0D9BF0;color:#fff;border-color:#0D9BF0}
+.az-filter button.all{width:auto;padding:0 14px}
+.az-grid{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:560px){.az-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.az-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1280px){.az-grid{grid-template-columns:repeat(4,1fr)}}
+.az-box{background:#fff;border:1px solid #D6EAF8;border-radius:12px;padding:12px;display:flex;gap:10px;align-items:center}
+.az-box:hover{border-color:#0D9BF0;background:#F0F9FF;transform:translateY(-1px);box-shadow:0 8px 20px rgba(13,155,240,.12)}
+.az-icon{width:38px;height:38px;border-radius:9px;background:#EFF6FF;color:#0D9BF0;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.az-text{flex:1;min-width:0}
+.az-name{display:block;font-size:13px;font-weight:700;line-height:1.3}
+.az-head{display:block;font-size:11px;color:#94A3B8;margin-top:2px}
+.az-arrow{color:#CBD5E1;font-weight:700}
+.az-hidden{display:none!important}
+.head-grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:900px){.head-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1280px){.head-grid{grid-template-columns:repeat(3,1fr)}}
+.head-card{background:#fff;border:1px solid #E2E8F0;border-radius:20px;padding:24px;box-shadow:0 4px 20px rgba(15,23,42,.05)}
+.head-top{display:flex;gap:14px;align-items:center;padding-bottom:16px;border-bottom:1px solid #F1F5F9;margin-bottom:14px}
+.head-icon{width:48px;height:48px;border-radius:14px;background:#EFF6FF;color:#0D9BF0;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.head-meta{flex:1}
+.head-meta h3{font-size:16px;font-weight:800;margin:0}
+.head-meta h3 a:hover{color:#0D9BF0}
+.head-meta p{font-size:12px;color:#94A3B8;margin:3px 0 0}
+.head-num{background:#EFF6FF;color:#0D9BF0;font-size:11px;font-weight:800;padding:6px 10px;border-radius:999px}
+.head-desc{font-size:13px;color:#64748B;margin-bottom:14px}
+.chip-wrap{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:999px;padding:7px 10px;font-size:12px;font-weight:600;color:#334155}
+.chip:hover{background:#EFF6FF;border-color:#0D9BF0;color:#0D9BF0}
+.head-foot{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:16px;border-top:1px solid #F1F5F9;font-size:13px;flex-wrap:wrap;gap:8px}
+.head-foot a{color:#0D9BF0;font-weight:800}
+.sector-grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:600px){.sector-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.sector-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1280px){.sector-grid{grid-template-columns:repeat(4,1fr)}}
+.sector-card{background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:20px;display:flex;gap:14px;align-items:flex-start}
+.sector-card:hover{border-color:#0D9BF0;box-shadow:0 12px 30px rgba(13,155,240,.10)}
+.sector-icon{width:44px;height:44px;border-radius:12px;background:#EFF6FF;color:#0D9BF0;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.sector-card h3{font-size:15px;font-weight:800;margin:0}
+.sector-card p{font-size:12px;color:#64748B;margin:4px 0 0}
+.cta{background:#0F172A;border-radius:24px;color:#fff;padding:36px;display:flex;gap:24px;justify-content:space-between;align-items:center;margin:48px 0 0}
+@media(max-width:800px){.cta{flex-direction:column;text-align:center}}
+.cta h2{font-size:26px;line-height:1.25;margin:0;color:#fff}
+.cta p{color:#CBD5E1;font-size:14px;line-height:1.7;margin-top:10px;max-width:620px}
+.cta a{background:#0D9BF0;color:#fff;padding:14px 22px;border-radius:12px;font-weight:800;font-size:14px;white-space:nowrap}
+.cta-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.cta-tags span{background:#1E293B;border:1px solid #334155;padding:6px 10px;border-radius:999px;font-size:11px;font-weight:700;color:#CBD5E1}
+.vendor-strip{background:#060E18;color:#fff;padding:22px 0 26px;margin-top:48px}
+.vendor-strip-head{display:flex;justify-content:space-between;align-items:center;max-width:1360px;margin:0 auto 14px;padding:0 20px}
+.vendor-strip-head b{font-size:14px;display:flex;gap:8px;align-items:center}
+.vendor-strip-head b i{width:8px;height:8px;background:#38B6FF;border-radius:50%;display:inline-block}
+.vendor-strip-head span{color:#94A3B8;font-size:12px}
+.marquee{overflow:hidden;white-space:nowrap;position:relative;width:100%}
+.marquee-content{display:inline-flex;animation:scroll 55s linear infinite;padding:6px 0}
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.vendor-item{display:inline-flex;align-items:center;gap:8px;margin-right:12px;background:#0F172A;border:1px solid #1E293B;color:#E2E8F0;border-radius:999px;padding:10px 18px;font-size:13px;font-weight:600;white-space:nowrap}
+.vendor-item::before{content:'';width:6px;height:6px;border-radius:999px;background:#38B6FF;display:inline-block}
+.note{text-align:center;color:#94A3B8;font-size:12px;margin-top:14px}
+/* Footer - Same on ALL pages */
+.footer{background:#0F172A;color:#CBD5E1;padding:44px 0 20px;margin-top:0}
+.footer-grid{max-width:1360px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+@media(max-width:800px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:500px){.footer-grid{grid-template-columns:1fr}}
+.footer h4{color:#fff;margin:0 0 14px;font-size:14px}
+.footer a{display:block;color:#94A3B8;font-size:13px;padding:5px 0}
+.footer a:hover{color:#fff}
+.footer p{font-size:13px;line-height:1.7;color:#94A3B8;margin:0}
+.footer-logo{font-size:26px;font-weight:800;color:#fff}
+.footer-logo span{color:#38B6FF}
+.footer-bottom{max-width:1360px;margin:28px auto 0;padding:18px 20px 0;border-top:1px solid #1E293B;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#64748B}
+</style>
+</head>
+<body>
+<!-- TOP NAV - CSVN.in -->
+<header class="csvn-nav">
+  <div class="csvn-nav-inner">
+    <a href="/" class="csvn-logo">CSV<span>N</span></a>
+    <nav class="csvn-links">
+      <a href="/" class="active">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/list-your-business.html">List Your Business</a>
+      <a href="/payment.html">Payment</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/contact.html">Contact</a>
+      <a href="/list-your-business.html" class="cta">List Your Business - Rs 3,999/yr</a>
+    </nav>
+    <button class="csvn-burger" onclick="document.getElementById('csvnMobile').classList.toggle('open')" aria-label="Menu">☰</button>
+  </div>
+  <div class="csvn-mobile" id="csvnMobile">
+    <a href="/">Home</a>
+    <a href="/about.html">About</a>
+    <a href="/list-your-business.html">List Your Business</a>
+    <a href="/payment.html">Payment</a>
+    <a href="/pricing.html">Pricing</a>
+    <a href="/contact.html">Contact</a>
+    <a href="/list-your-business.html" class="cta">List Your Business - Rs 3,999/yr</a>
+  </div>
+</header>
+
+<section class="hero"><div class="wrap">
+<div class="badge"><i></i> Enterprise Procurement Directory</div>
+<h1>Corporate Services<br><span>Vendor Network</span></h1>
+<p class="sub">Find GST verified vendors for facility management, IT, security, HR, food, transport and more. One directory, 12 verticals, 61 facility services.</p>
+<form id="searchForm" class="search">
+<div class="sf"><i data-lucide="search"></i><input id="kw" type="text" placeholder="Search company name, ISO, or service..."></div>
+<div class="ss"><i data-lucide="layers"></i><select id="cat"><option value="">Select Service Category...</option><optgroup label="Facility Management - 10 Heads"><option value="/facility-management.html">All Facility Management</option><option value="/facility-management.html?category=housekeeping-cleaning">Housekeeping & Cleaning</option><option value="/facility-management.html?category=pest-control-hygiene">Pest Control & Hygiene</option><option value="/facility-management.html?category=landscaping-horticulture">Landscaping & Horticulture</option><option value="/facility-management.html?category=waste-management">Waste Management</option><option value="/facility-management.html?category=front-office-support">Front Office, Food & Support</option><option value="/facility-management.html?category=security-safety">Security & Safety Systems</option><option value="/facility-management.html?category=electrical-power">Electrical & Power Systems</option><option value="/facility-management.html?category=hvac-cooling">HVAC & Cooling Systems</option><option value="/facility-management.html?category=plumbing-water">Plumbing & Water Treatment</option><option value="/facility-management.html?category=civil-lifts-bms">Civil, Lifts & Building Automation</option></optgroup><optgroup label="Other Verticals"><option value="/technical-services.html">Technical Services</option><option value="/security-safety.html">Security & Safety</option><option value="/it-technology.html">IT & Technology</option><option value="/office-setup.html">Office Setup</option><option value="/food-hospitality.html">Food & Hospitality</option><option value="/transport-logistics.html">Transport & Logistics</option><option value="/marketing-branding.html">Marketing & Branding</option><option value="/hr-people.html">HR & People</option><option value="/finance-legal.html">Finance & Legal</option><option value="/travel-events.html">Travel & Events</option><option value="/other-services.html">Other Services</option></optgroup></select></div>
+<button type="submit">Find Partners →</button>
+</form>
+<p id="searchErr" style="display:none;color:#DC2626;font-size:13px;font-weight:600;margin-top:10px">Please select a service category to search.</p>
+<div class="popular"><span>Popular:</span><a href="/facility-management.html?category=housekeeping-cleaning">Housekeeping AMC</a><a href="/it-technology.html?category=it-services">IT Support</a><a href="/security-safety.html?category=security-guards">Security Guards</a><a href="/hr-people.html?category=staffing">Manpower Staffing</a></div>
+<p style="margin-top:16px;font-size:12px;color:#64748B">For vendors: <a href="/list-your-business.html" style="color:#0D9BF0;font-weight:800">One flat plan — Rs.3,999/year. List your business →</a></p>
+</div></section>
+
+<div class="trust"><div class="wrap"><div class="trust-grid">
+<div class="trust-item"><div class="trust-ic"><i data-lucide="badge-check"></i></div><div><b>GST & KYC Verified</b><span>Screened business profiles</span></div></div>
+<div class="trust-item"><div class="trust-ic"><i data-lucide="building-2"></i></div><div><b>12 Core Verticals</b><span>End-to-end corporate needs</span></div></div>
+<div class="trust-item"><div class="trust-ic"><i data-lucide="zap"></i></div><div><b>Direct Vendor Access</b><span>Zero commission or markups</span></div></div>
+<div class="trust-item"><div class="trust-ic"><i data-lucide="file-check-2"></i></div><div><b>RFP & AMC Ready</b><span>Enterprise-grade suppliers</span></div></div>
+</div></div></div>
+
+<section class="section"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Facility Management • A to Z</div><h2>Find Any Service A to Z</h2><p>Tap any box. Every A to Z box lands on its Head page. Example: Carpet Shampooing, Deep Cleaning, Facade Cleaning all open Housekeeping & Cleaning page.</p></div>
+<div class="az-filter" id="azFilter"></div>
+<div class="az-grid" id="azGrid"></div>
+<p class="note" id="azCount">Showing 61 services • Filter by letter above</p>
+</div></section>
+
+<section class="section"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Facility Management • Head Wise</div><h2>10 Heads, 61 Services</h2><p>Each Head is ONE page. Every service under it opens that Head page with its service pre-selected.</p></div>
+<div class="head-grid" id="headGrid"></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Procurement Catalog</div><h2>Browse Services by Sector</h2><p>12 verticals for all corporate needs. Facility Management is detailed above in A to Z + Head Wise.</p></div>
+<div class="sector-grid" id="sectorGrid"></div>
+</div></section>
+
+<div class="wrap"><div class="cta"><div><span style="font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#38B6FF">For Service Providers • Rs.3,999/Year</span><h2>Get Discovered by Corporate Procurement Teams</h2><p>Join our verified B2B vendor network to receive direct RFQ inquiries, showcase compliance credentials, and win recurring AMC contracts. One flat plan — Rs.3,999/year, everything included. Zero commission on closed deals.</p><div class="cta-tags"><span>No tiers</span><span>No upsells</span><span>Homepage rotation included</span></div></div><a href="/list-your-business.html">Register for Rs.3,999/yr →</a></div></div>
+
+<section class="vendor-strip"><div class="vendor-strip-head"><b><i></i> Our Trusted Vendors</b><span><span id="vendorCount">0</span> verified partners</span></div><div class="marquee"><div class="marquee-content" id="vendorTrack"><div style="color:#94A3B8;font-size:13px;padding:10px">Loading vendors…</div></div></div><p class="note">Tap any vendor name to open its Head page.</p></section>
+
+<footer class="footer">
+<div class="footer-grid">
+<div><div class="footer-logo">CSV<span>N</span></div><p style="margin-top:12px">Corporate Services Vendor Network. GST verified vendors for facility management, IT, security, HR, food, transport and more.</p><p style="margin-top:12px">Email: support@csvn.in<br>Pan India</p></div>
+<div><h4>Categories</h4><a href="/facility-management.html">Facility Management</a><a href="/technical-services.html">Technical Services</a><a href="/security-safety.html">Security & Safety</a><a href="/it-technology.html">IT & Technology</a><a href="/hr-people.html">HR & People</a></div>
+<div><h4>Company</h4><a href="/about.html">About Us</a><a href="/list-your-business.html">List Your Business</a><a href="/pricing.html">Pricing</a><a href="/payment.html">Payment</a><a href="/contact.html">Contact Us</a></div>
+<div><h4>Legal</h4><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/refund-policy.html">Refund Policy</a></div>
+</div>
+<div class="footer-bottom"><span>© 2026 CSVN.in - All rights reserved.</span><span>Made in India • Pan India Directory</span></div>
+</footer>
+
+<script>
+var AZ_DATA = [{n:"AC & Chiller Maintenance",h:"HVAC & Cooling Systems",hs:"hvac-cooling",s:"ac-chiller-maintenance",ic:"snowflake"},
+{n:"Access Control & Biometric",h:"Security & Safety Systems",hs:"security-safety",s:"access-control",ic:"fingerprint"},
+{n:"Air Duct Cleaning",h:"HVAC & Cooling Systems",hs:"hvac-cooling",s:"air-duct-cleaning",ic:"wind"},
+{n:"Bio-Medical & Hazardous Waste",h:"Waste Management",hs:"waste-management",s:"biomedical-waste",ic:"biohazard"},
+{n:"Bird Netting & Spiking",h:"Pest Control & Hygiene",hs:"pest-control-hygiene",s:"bird-netting",ic:"bird"},
+{n:"BMS Operations",h:"Civil, Lifts & Building Automation",hs:"civil-lifts-bms",s:"bms-operations",ic:"cpu"},
+{n:"Cafeteria & Canteen",h:"Front Office, Food & Support",hs:"front-office-support",s:"cafeteria-management",ic:"utensils"},
+{n:"Carpentry & Civil Repairs",h:"Civil, Lifts & Building Automation",hs:"civil-lifts-bms",s:"carpentry-civil",ic:"hammer"},
+{n:"Carpet & Upholstery Shampooing",h:"Housekeeping & Cleaning",hs:"housekeeping-cleaning",s:"carpet-shampooing",ic:"sofa"},
+{n:"CCTV Surveillance",h:"Security & Safety Systems",hs:"security-safety",s:"cctv",ic:"cctv"},
+{n:"Cleanroom & Hospital Sanitization",h:"Housekeeping & Cleaning",hs:"housekeeping-cleaning",s:"cleanroom-sanitization",ic:"flask-conical"},
+{n:"Commercial & Corporate Housekeeping",h:"Housekeeping & Cleaning",hs:"housekeeping-cleaning",s:"commercial-housekeeping",ic:"sparkles"},
+{n:"Concierge & Front Desk",h:"Front Office, Food & Support",hs:"front-office-support",s:"concierge",ic:"bell-ring"},
+{n:"Deep Cleaning",h:"Housekeeping & Cleaning",hs:"housekeeping-cleaning",s:"deep-cleaning",ic:"spray-can"},
+{n:"DG Operations & AMC",h:"Electrical & Power Systems",hs:"electrical-power",s:"dg-operations",ic:"fuel"},
+{n:"Disinfection & Fogging",h:"Pest Control & Hygiene",hs:"pest-control-hygiene",s:"disinfection-fogging",ic:"syringe"},
+{n:"E-Waste Collection & Recycling",h:"Waste Management",hs:"waste-management",s:"e-waste",ic:"cpu"},
+{n:"Electrical & Substation",h:"Electrical & Power Systems",hs:"electrical-power",s:"electrical-maintenance",ic:"zap"},
+{n:"Elevator & Escalator AMC",h:"Civil, Lifts & Building Automation",hs:"civil-lifts-bms",s:"elevator-amc",ic:"arrow-up-down"},
+{n:"Energy Audits",h:"Electrical & Power Systems",hs:"electrical-power",s:"energy-audit",ic:"gauge"},
+{n:"ETP Operations",h:"Plumbing & Water Treatment",hs:"plumbing-water",s:"etp-operations",ic:"droplets"},
+{n:"Facade & Glass Cleaning",h:"Housekeeping & Cleaning",hs:"housekeeping-cleaning",s:"facade-cleaning",ic:"building-2"},
+{n:"Fire Fighting & Alarm AMC",h:"Security & Safety Systems",hs:"security-safety",s:"fire-safety",ic:"flame"},
+{n:"Floor Polishing & Marble",h:"Housekeeping & Cleaning",hs:"housekeeping-cleaning",s:"floor-polishing",ic:"layers"},
+{n:"Fumigation & Quarantine",h:"Pest Control & Hygiene",hs:"pest-control-hygiene",s:"fumigation",ic:"spray-can"},
+{n:"Garbage & Solid Waste",h:"Waste Management",hs:"waste-management",s:"garbage-collection",ic:"trash-2"},
+{n:"Garden & Grounds Maintenance",h:"Landscaping & Horticulture",hs:"landscaping-horticulture",s:"garden-maintenance",ic:"leaf"},
+{n:"Helpdesk & Admin Support",h:"Front Office, Food & Support",hs:"front-office-support",s:"helpdesk",ic:"headset"},
+{n:"Horticulture & Lawn Care",h:"Landscaping & Horticulture",hs:"landscaping-horticulture",s:"horticulture",ic:"sprout"},
+{n:"Indoor Air Quality (IAQ)",h:"HVAC & Cooling Systems",hs:"hvac-cooling",s:"iaq-monitoring",ic:"activity"},
+{n:"Indoor Plants & Vertical Gardens",h:"Landscaping & Horticulture",hs:"landscaping-horticulture",s:"indoor-plants",ic:"flower-2"},
+{n:"Industrial Degreasing & Scrubbing",h:"Housekeeping & Cleaning",hs:"housekeeping-cleaning",s:"industrial-degreasing",ic:"factory"},
+{n:"Irrigation Maintenance",h:"Landscaping & Horticulture",hs:"landscaping-horticulture",s:"irrigation",ic:"droplets"},
+{n:"Janitorial & Restroom Hygiene",h:"Housekeeping & Cleaning",hs:"housekeeping-cleaning",s:"janitorial",ic:"brush"},
+{n:"Landscaping & Hardscaping",h:"Landscaping & Horticulture",hs:"landscaping-horticulture",s:"landscaping",ic:"trees"},
+{n:"Lift Rescue & Safety",h:"Civil, Lifts & Building Automation",hs:"civil-lifts-bms",s:"lift-rescue",ic:"life-buoy"},
+{n:"Mailroom & Courier",h:"Front Office, Food & Support",hs:"front-office-support",s:"mailroom",ic:"mail"},
+{n:"Manned Guarding",h:"Security & Safety Systems",hs:"security-safety",s:"manned-guarding",ic:"shield"},
+{n:"Mosquito & Vector Control",h:"Pest Control & Hygiene",hs:"pest-control-hygiene",s:"mosquito-control",ic:"cloud-fog"},
+{n:"Office Boy & Pantry Staffing",h:"Front Office, Food & Support",hs:"front-office-support",s:"office-boy",ic:"coffee"},
+{n:"Organic Waste Composting",h:"Waste Management",hs:"waste-management",s:"organic-composting",ic:"leaf"},
+{n:"Painting & Waterproofing",h:"Civil, Lifts & Building Automation",hs:"civil-lifts-bms",s:"painting-waterproofing",ic:"paint-roller"},
+{n:"Parking & Valet",h:"Front Office, Food & Support",hs:"front-office-support",s:"parking-management",ic:"car"},
+{n:"Pest Control (General)",h:"Pest Control & Hygiene",hs:"pest-control-hygiene",s:"pest-control",ic:"bug"},
+{n:"Plumbing & Drainage",h:"Plumbing & Water Treatment",hs:"plumbing-water",s:"plumbing-maintenance",ic:"wrench"},
+{n:"Post-Construction Cleaning",h:"Housekeeping & Cleaning",hs:"housekeeping-cleaning",s:"post-construction-cleaning",ic:"hard-hat"},
+{n:"Pump Room Operations",h:"Plumbing & Water Treatment",hs:"plumbing-water",s:"pump-room",ic:"settings"},
+{n:"Reception & Visitor Management",h:"Front Office, Food & Support",hs:"front-office-support",s:"reception-management",ic:"door-open"},
+{n:"Rodent Control & Proofing",h:"Pest Control & Hygiene",hs:"pest-control-hygiene",s:"rodent-control",ic:"paw-print"},
+{n:"Roofing & Structural",h:"Civil, Lifts & Building Automation",hs:"civil-lifts-bms",s:"roofing-repairs",ic:"home"},
+{n:"Scrap & Salvage Disposal",h:"Waste Management",hs:"waste-management",s:"scrap-disposal",ic:"package"},
+{n:"Solar Panel Cleaning",h:"Housekeeping & Cleaning",hs:"housekeeping-cleaning",s:"solar-panel-cleaning",ic:"sun"},
+{n:"Space & Workplace Management",h:"Front Office, Food & Support",hs:"front-office-support",s:"space-management",ic:"layout-grid"},
+{n:"STP Operations",h:"Plumbing & Water Treatment",hs:"plumbing-water",s:"stp-operations",ic:"waves"},
+{n:"Termite Control",h:"Pest Control & Hygiene",hs:"pest-control-hygiene",s:"termite-control",ic:"shield"},
+{n:"Tree Pruning & Arboriculture",h:"Landscaping & Horticulture",hs:"landscaping-horticulture",s:"tree-pruning",ic:"axe"},
+{n:"UPS & Power Backup",h:"Electrical & Power Systems",hs:"electrical-power",s:"ups-maintenance",ic:"battery-charging"},
+{n:"Ventilation & Exhaust",h:"HVAC & Cooling Systems",hs:"hvac-cooling",s:"ventilation",ic:"fan"},
+{n:"Warehouse Racking & Floor Cleaning",h:"Housekeeping & Cleaning",hs:"housekeeping-cleaning",s:"warehouse-cleaning",ic:"warehouse"},
+{n:"Water Tank Cleaning",h:"Housekeeping & Cleaning",hs:"housekeeping-cleaning",s:"water-tank-cleaning",ic:"droplets"},
+{n:"Wood Borer & Bed Bug",h:"Pest Control & Hygiene",hs:"pest-control-hygiene",s:"wood-borer-treatment",ic:"hammer"}];
+var HEAD_DATA = [{t:"Housekeeping & Cleaning",slug:"housekeeping-cleaning",ic:"sparkles",meta:"Soft FM \u2022 12 Services",desc:"Offices, hospitals, industrial & residential cleaning",num:"01"},
+{t:"Pest Control & Hygiene",slug:"pest-control-hygiene",ic:"bug",meta:"Soft FM \u2022 8 Services",desc:"AMC, one-time & quarantine grade treatments",num:"02"},
+{t:"Landscaping & Horticulture",slug:"landscaping-horticulture",ic:"sprout",meta:"Soft FM \u2022 6 Services",desc:"Design, maintenance & green spaces",num:"03"},
+{t:"Waste Management",slug:"waste-management",ic:"recycle",meta:"Soft FM \u2022 5 Services",desc:"Collection, recycling & compliant disposal",num:"04"},
+{t:"Front Office, Food & Support",slug:"front-office-support",ic:"bell-ring",meta:"Soft FM \u2022 8 Services",desc:"Reception, pantry, mailroom & workplace",num:"05"},
+{t:"Security & Safety Systems",slug:"security-safety",ic:"shield-check",meta:"Soft + Hard FM \u2022 4 Services",desc:"Manned guarding, CCTV & fire safety",num:"06"},
+{t:"Electrical & Power Systems",slug:"electrical-power",ic:"plug-zap",meta:"Hard FM \u2022 4 Services",desc:"Substation, DG, UPS & energy audits",num:"07"},
+{t:"HVAC & Cooling Systems",slug:"hvac-cooling",ic:"wind",meta:"Hard FM \u2022 4 Services",desc:"Chillers, ducting & indoor air quality",num:"08"},
+{t:"Plumbing & Water Treatment",slug:"plumbing-water",ic:"droplets",meta:"Hard FM \u2022 4 Services",desc:"Drainage, pumps, STP & ETP",num:"09"},
+{t:"Civil, Lifts & Building Automation",slug:"civil-lifts-bms",ic:"hard-hat",meta:"Hard FM \u2022 6 Services",desc:"Civil repairs, lifts & BMS",num:"10"}];
+var SECTOR_DATA = [{t:"Facility Management",slug:"facility-management",ic:"sparkles",d:"Cleaning, pest, waste, landscaping"},
+{t:"Technical Services",slug:"technical-services",ic:"wrench",d:"AC, electrical, plumbing, solar"},
+{t:"Security & Safety",slug:"security-safety",ic:"shield-check",d:"Guards, CCTV, fire, access"},
+{t:"IT & Technology",slug:"it-technology",ic:"laptop",d:"Software, cloud, AMC"},
+{t:"Office Setup",slug:"office-setup",ic:"armchair",d:"Furniture, interiors, stationery"},
+{t:"Food & Hospitality",slug:"food-hospitality",ic:"utensils",d:"Catering, canteen, pantry"},
+{t:"Transport & Logistics",slug:"transport-logistics",ic:"truck",d:"Cabs, courier, warehousing"},
+{t:"Marketing & Branding",slug:"marketing-branding",ic:"megaphone",d:"Digital, gifting, events"},
+{t:"HR & People",slug:"hr-people",ic:"users",d:"Staffing, payroll, training"},
+{t:"Finance & Legal",slug:"finance-legal",ic:"scale",d:"CA, tax, legal, insurance"},
+{t:"Travel & Events",slug:"travel-events",ic:"plane",d:"Travel desk, visa, MICE"},
+{t:"Other Services",slug:"other-services",ic:"briefcase",d:"Industrial, coworking"}];
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function letterOf(n){return n.trim().charAt(0).toUpperCase()}
+function renderAZ(filter){
+  var grid=document.getElementById('azGrid');
+  var list=AZ_DATA.filter(function(x){return filter==='ALL'||letterOf(x.n)===filter});
+  grid.innerHTML=list.map(function(x){return '<a href="/facility-management.html?category='+x.hs+'&service='+x.s+'" class="az-box"><span class="az-icon"><i data-lucide="'+x.ic+'"></i></span><span class="az-text"><span class="az-name">'+esc(x.n)+'</span><span class="az-head">'+esc(x.h)+'</span></span><span class="az-arrow">→</span></a>'}).join('');
+  document.getElementById('azCount').textContent='Showing '+list.length+' services'+(filter==='ALL'?' • Filter by letter above':' • Letter '+filter);
+  initIcons();
+}
+function renderAZFilter(){
+  var letters=['ALL','A','B','C','D','E','F','G','H','I','J','L','M','O','P','R','S','T','U','V','W'];
+  document.getElementById('azFilter').innerHTML=letters.map(function(l){return '<button type="button" data-az="'+l+'" class="'+(l==='ALL'?'all active':'')+'">'+(l==='ALL'?'All • 61':l)+'</button>'}).join('');
+  document.getElementById('azFilter').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;document.querySelectorAll('#azFilter button').forEach(function(x){x.classList.remove('active')});b.classList.add('active');renderAZ(b.dataset.az)});
+}
+function renderHeads(){
+  document.getElementById('headGrid').innerHTML=HEAD_DATA.map(function(h){
+    var chips=AZ_DATA.filter(function(x){return x.hs===h.slug}).map(function(x){return '<a href="/facility-management.html?category='+x.hs+'&service='+x.s+'" class="chip">'+esc(x.n)+'</a>'}).join('');
+    return '<article class="head-card"><div class="head-top"><div class="head-icon"><i data-lucide="'+h.ic+'"></i></div><div class="head-meta"><h3><a href="/facility-management.html?category='+h.slug+'">'+esc(h.t)+'</a></h3><p>'+esc(h.meta)+'</p></div><span class="head-num">'+h.num+'</span></div><p class="head-desc">'+esc(h.desc)+'</p><div class="chip-wrap">'+chips+'</div><div class="head-foot"><a href="/facility-management.html?category='+h.slug+'">View all '+esc(h.t)+' vendors →</a></div></article>';
+  }).join('');
+}
+function renderSectors(){
+  document.getElementById('sectorGrid').innerHTML=SECTOR_DATA.map(function(s){return '<a href="/'+s.slug+'.html" class="sector-card"><div class="sector-icon"><i data-lucide="'+s.ic+'"></i></div><div><h3>'+esc(s.t)+'</h3><p>'+esc(s.d)+'</p></div><span style="margin-left:auto;color:#CBD5E1">↗</span></a>'}).join('');
+}
+function initIcons(){
+  if(!window.lucide) return;
+  document.querySelectorAll('[data-lucide]').forEach(function(node){
+    try{var name=node.getAttribute('data-lucide')||'';var pascal=name.split('-').map(function(p){return p.charAt(0).toUpperCase()+p.slice(1)}).join('');var Icon=window.lucide.icons&&window.lucide.icons[pascal];if(window.lucide.createElement&&Icon){var svg=window.lucide.createElement(Icon);svg.setAttribute('width','20');svg.setAttribute('height','20');node.parentNode.replaceChild(svg,node)}}catch(e){}
+  });
+}
+async function loadVendors(){
+  try{
+    var res=await fetch('https://cdn.jsdelivr.net/gh/iicpindia/b2bCSVN@main/data/facility-management.json');
+    var vendors=await res.json();
+    for(var i=vendors.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=vendors[i];vendors[i]=vendors[j];vendors[j]=t}
+    document.getElementById('vendorCount').textContent=vendors.length;
+    var html=vendors.map(function(v){
+      var headSlug='facility-management';
+      // Map subcategory to head - simple: use facility page with search
+      return '<a href="/facility-management.html?search='+encodeURIComponent(v.name||'')+'" class="vendor-item">'+esc(v.name)+'</a>';
+    }).join('');
+    document.getElementById('vendorTrack').innerHTML=html+html;
+  }catch(e){document.getElementById('vendorTrack').innerHTML='<div style="color:#94A3B8;font-size:13px;padding:10px">Vendors loading — please refresh</div>'}
+}
+document.getElementById('searchForm').addEventListener('submit',function(e){e.preventDefault();var sel=document.getElementById('cat');var err=document.getElementById('searchErr');var url=sel.value;var kw=document.getElementById('kw').value.trim();if(!url){err.style.display='block';return}err.style.display='none';if(kw){url+=(url.indexOf('?')!==-1?'&':'?')+'search='+encodeURIComponent(kw)}window.location.href=url});
+renderAZFilter();renderAZ('ALL');renderHeads();renderSectors();initIcons();loadVendors();
+</script>
+</body>
+</html>
