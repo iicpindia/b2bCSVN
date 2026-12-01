@@ -80,25 +80,17 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
 /* SMALL SQUARE CTA — very simple, uniform, NOT bulky — 38px squares, 13px icon */
 .cta-note{font-size:12px;color:#64748B;margin-top:2px}
 .mini-squares{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+/* ALL CTA — SAME COLOR, Black & White, professional — like Email/Website square */
 .sq-btn{width:38px;height:38px;min-width:38px;display:inline-flex;align-items:center;justify-content:center;border-radius:10px;font-size:13px;border:1px solid #E2E8F0;background:#fff;color:#0F172A;cursor:pointer;box-sizing:border-box;text-decoration:none;transition:all .15s}
-.sq-btn i{font-size:13px;line-height:1}
-.sq-btn:hover{transform:translateY(-1px);box-shadow:0 4px 10px -4px rgba(15,23,42,.25)}
-.sq-btn.wa{background:#25D366;border-color:#25D366;color:#fff}
-.sq-btn.wa:hover{background:#1FB857}
-.sq-btn.call{background:#0D9BF0;border-color:#0D9BF0;color:#fff}
-.sq-btn.call:hover{background:#0284C7}
-.sq-btn.email{background:#fff;color:#475569}
-.sq-btn.email:hover{background:#F8FAFC;border-color:#94A3B8}
-.sq-btn.web{background:#fff;color:#0F172A}
-.sq-btn.web:hover{background:#F8FAFC;border-color:#94A3B8}
-.sq-btn.cat{background:#0F172A;border-color:#0F172A;color:#fff}
-.sq-btn.cat:hover{background:#1E293B}
-.sq-btn.share{background:#F8FAFC;color:#334155}
-.sq-btn.share:hover{background:#EFF6FF;border-color:#BFDBFE}
-/* Request Quote — slim, same height as squares, NOT bulky */
-.btn-quote-slim{height:38px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 14px;border-radius:10px;font-size:13px;font-weight:700;color:#fff;background:#0D9BF0;border:1px solid #0D9BF0;cursor:pointer;box-sizing:border-box;white-space:nowrap}
-.btn-quote-slim i{font-size:12px}
-.btn-quote-slim:hover{background:#0284C7}
+.sq-btn i{font-size:13px;line-height:1;color:#0F172A}
+.sq-btn:hover{background:#F8FAFC;border-color:#0F172A;transform:translateY(-1px);box-shadow:0 4px 10px -4px rgba(15,23,42,.25)}
+.sq-btn.wa,.sq-btn.call,.sq-btn.email,.sq-btn.web,.sq-btn.cat,.sq-btn.share{background:#fff;border-color:#E2E8F0;color:#0F172A}
+.sq-btn.wa:hover,.sq-btn.call:hover,.sq-btn.email:hover,.sq-btn.web:hover,.sq-btn.cat:hover,.sq-btn.share:hover{background:#F8FAFC;border-color:#0F172A}
+/* Request Quote — same Black & White, slim, same height, NOT bulky */
+.btn-quote-slim{height:38px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 14px;border-radius:10px;font-size:13px;font-weight:700;color:#0F172A;background:#fff;border:1px solid #0F172A;cursor:pointer;box-sizing:border-box;white-space:nowrap}
+.btn-quote-slim i{font-size:12px;color:#0F172A}
+.btn-quote-slim:hover{background:#0F172A;color:#fff}
+.btn-quote-slim:hover i{color:#fff}
 /* CATALOGUE BAR */
 .catalogue-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:14px;padding:14px 16px}
 .catalogue-bar b{font-size:14px}
@@ -292,17 +284,7 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
           </table>
         </div>
 
-        <div class="card" style="margin-top:18px" id="contactSquare">
-          <h2><i class="fa-solid fa-address-book" style="color:#0D9BF0"></i> &nbsp;Contact Vendor</h2>
-          <table class="info-table contact-table">
-            <tr id="rowWhatsApp"><td><i class="fa-brands fa-whatsapp"></i> WhatsApp</td><td><a class="mini-cta wa" id="contactWhatsApp" href="#" target="_blank" rel="noopener" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></td></tr>
-            <tr id="rowCall"><td><i class="fa-solid fa-phone"></i> Call</td><td><a class="mini-cta call" id="contactCall" href="#" title="Call"><i class="fa-solid fa-phone"></i></a></td></tr>
-            <tr id="rowEmail"><td><i class="fa-solid fa-envelope"></i> Email</td><td><a class="mini-cta email" id="contactEmail" href="#" title="Email"><i class="fa-solid fa-envelope"></i></a></td></tr>
-            <tr id="rowWebsite"><td><i class="fa-solid fa-globe"></i> Website</td><td><a class="mini-cta web" id="contactWebsite" href="#" target="_blank" rel="noopener" title="Website"><i class="fa-solid fa-globe"></i></a></td></tr>
-            <tr id="rowCatalogue"><td><i class="fa-solid fa-file-pdf"></i> Catalogue</td><td><a class="mini-cta cat" id="contactCatalogue" href="#" target="_blank" rel="noopener" title="Catalogue"><i class="fa-solid fa-file-pdf"></i></a></td></tr>
-          </table>
-          <p id="contactNote" style="display:none;font-size:13px;color:#64748B;line-height:1.6;margin:12px 0 0">Direct contact on request for this listing — please send enquiry below, vendor will share details.</p>
-        </div>
+        
 
         <div class="similar" id="similarWrap" style="display:none">
           <h2>Other vendors in this category</h2>
@@ -503,7 +485,7 @@ function renderCatalogue(v){
       btns.appendChild(a);
     });
     const req=document.createElement('button'); req.className='sq-btn share'; req.title='Request Latest Catalogue'; req.innerHTML='<i class="fa-solid fa-share-nodes"></i>'; req.onclick=()=>openQuoteModal(); btns.appendChild(req);
-    if(dCat) dCat.innerHTML = links.map((u,i)=>'<a href="'+u+'" target="_blank" rel="noopener" style="color:#0D9BF0;font-weight:700">Download Catalogue '+(links.length>1?(i+1):'')+' <i class="fa-solid fa-arrow-right"></i></a>').join(' &nbsp; ');
+    if(dCat) dCat.innerHTML = links.map((u,i)=>'<a href="'+u+'" target="_blank" rel="noopener" style="color:#0F172A;font-weight:700">Download Catalogue '+(links.length>1?(i+1):'')+' <i class="fa-solid fa-arrow-right"></i></a>').join(' &nbsp; ');
   } else {
     txt.textContent = 'Catalogue available on request — send enquiry and vendor will share full catalogue.';
     btns.innerHTML = '<button class="sq-btn cat" onclick="openQuoteModal()" title="Request Catalogue"><i class="fa-solid fa-file-pdf"></i></button>';
