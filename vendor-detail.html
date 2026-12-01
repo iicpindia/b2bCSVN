@@ -150,6 +150,21 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
 .btn-catalogue{display:inline-flex;align-items:center;gap:7px;background:#0F172A;color:#fff;font-weight:800;font-size:13.5px;padding:11px 16px;border-radius:11px;white-space:nowrap}
 .btn-catalogue:hover{background:#1E293B}
 .btn-catalogue-outline{display:inline-flex;align-items:center;gap:7px;background:#fff;color:#0F172A;font-weight:700;font-size:13.5px;padding:11px 16px;border-radius:11px;border:1px solid #CBD5E1;white-space:nowrap;cursor:pointer}
+
+/* CTA BUTTONS — WhatsApp / Call / Email / Website / Catalogue — number NOT shown as text, only button */
+.cta-grid{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.cta-btn{flex:1 1 120px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:12px 10px;border-radius:12px;font-size:13.5px;font-weight:800;white-space:nowrap;border:1px solid transparent}
+.cta-wa{background:#25D366;color:#fff}
+.cta-wa:hover{background:#1FB857}
+.cta-call{background:#0D9BF0;color:#fff}
+.cta-call:hover{background:#0284C7}
+.cta-email{background:#fff;color:#0F172A;border-color:#CBD5E1}
+.cta-email:hover{background:#F8FAFC}
+.cta-web{background:#fff;color:#0F172A;border-color:#CBD5E1}
+.cta-web:hover{background:#F8FAFC}
+.cta-cat{background:#0F172A;color:#fff}
+.cta-cat:hover{background:#1E293B}
+.cta-note{font-size:12px;color:#64748B;margin-top:8px}
 </style>
 </head>
 <body>
@@ -210,12 +225,19 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
             <div><label>Established</label><b id="vEst">—</b></div>
           </div>
         </div>
-        <div class="vcard-bottom">
+                <div class="vcard-bottom">
           <div class="clients"><b>Serves:</b> <span id="vClients">—</span></div>
-          <!-- CTA: NO WhatsApp, NO Email, NO Website, NO Phone Number — ONLY Catalogue + Share + Request Quote -->
-          <div class="actions">
-            <button class="btn-catalogue-cta" id="ctaCatalogueBtn" onclick="handleCtaCatalogue()">📄 Catalogue</button>
-            <button class="btn-share" onclick="shareProfile()">↗ Share</button>
+          <!-- CTA BUTTONS: WhatsApp / Call / Email / Website / Catalogue — NO number shown as text, only button -->
+          <div class="cta-grid" id="ctaGrid">
+            <a class="cta-btn cta-wa" id="ctaWhatsApp" href="#" target="_blank" rel="noopener">💬 WhatsApp</a>
+            <a class="cta-btn cta-call" id="ctaCall" href="#">📞 Call</a>
+            <a class="cta-btn cta-email" id="ctaEmail" href="#">✉️ Email</a>
+            <a class="cta-btn cta-web" id="ctaWebsite" href="#" target="_blank" rel="noopener">🌐 Website</a>
+            <button class="cta-btn cta-cat" id="ctaCatalogueBtn" onclick="handleCtaCatalogue()">📄 Catalogue</button>
+          </div>
+          <div class="cta-note" id="ctaNote" style="display:none">Direct contact on request for this listing — please send enquiry, vendor will share details.</div>
+          <div class="actions" style="margin-top:12px">
+            <button class="btn-share" onclick="shareProfile()">↗ Share Profile</button>
             <button class="btn-quote" onclick="openQuoteModal()">💬 Request Quote</button>
           </div>
         </div>
@@ -417,6 +439,7 @@ function renderVendor(v, file, similar){
   // Bookmark state
   updateBookmarkUI();
   renderCatalogue(v);
+  renderCTA(v);
   // Similar
   if(similar && similar.length){
     document.getElementById('similarWrap').style.display='block';
@@ -452,6 +475,48 @@ function renderCatalogue(v){
     txt.textContent = 'Catalogue available on request — send enquiry and vendor will share full catalogue.';
     btns.innerHTML = '<button class="btn-catalogue-outline" onclick="openQuoteModal()">Request Catalogue via Enquiry →</button>';
     if(dCat) dCat.textContent = 'On Request';
+  }
+}
+
+
+function renderCTA(v){
+  const isSample = v.isSample || String(v.name||'').trim().startsWith('Sample -') || String(v.slug||'').includes('sample-');
+  const wa = v.whatsapp || v.phone || v.mobile || '';
+  const ph = v.phone || v.whatsapp || v.mobile || '';
+  const em = v.email || '';
+  const web = v.website || v.url || '';
+  const grid = document.getElementById('ctaGrid');
+  const note = document.getElementById('ctaNote');
+  const waBtn = document.getElementById('ctaWhatsApp');
+  const callBtn = document.getElementById('ctaCall');
+  const emailBtn = document.getElementById('ctaEmail');
+  const webBtn = document.getElementById('ctaWebsite');
+  if(isSample){
+    // Sample vendor: NO real WhatsApp/Call/Email/Website — hide direct buttons, only Catalogue on Request + Request Quote
+    if(waBtn) waBtn.style.display='none';
+    if(callBtn) callBtn.style.display='none';
+    if(emailBtn) emailBtn.style.display='none';
+    if(webBtn) webBtn.style.display='none';
+    if(note) note.style.display='block';
+    return;
+  }
+  if(note) note.style.display='none';
+  // WhatsApp — number is in link only, NOT shown as text
+  if(waBtn){
+    if(wa){ const clean=String(wa).replace(/[^0-9]/g,''); waBtn.style.display='inline-flex'; waBtn.href='https://wa.me/'+clean+'?text='+encodeURIComponent('Hi, I found your profile on CSVN.in. I want to enquire about '+ (v.service||v.subcategory||v.name)); }
+    else { waBtn.style.display='none'; }
+  }
+  if(callBtn){
+    if(ph){ const clean=String(ph).replace(/[^0-9+]/g,''); callBtn.style.display='inline-flex'; callBtn.href='tel:'+clean; }
+    else { callBtn.style.display='none'; }
+  }
+  if(emailBtn){
+    if(em){ emailBtn.style.display='inline-flex'; emailBtn.href='mailto:'+em+'?subject='+encodeURIComponent('Enquiry via CSVN.in - '+(v.name||''))+'&body='+encodeURIComponent('Hi, I found your profile on CSVN.in. Please share details / quote.'); }
+    else { emailBtn.style.display='none'; }
+  }
+  if(webBtn){
+    if(web){ let u=web; if(!/^https?:/i.test(u)) u='https://'+u; webBtn.style.display='inline-flex'; webBtn.href=u; }
+    else { webBtn.style.display='none'; }
   }
 }
 
