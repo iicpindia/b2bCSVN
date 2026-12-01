@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1501,
+    "slug": "sample-catering-pune-411038",
+    "name": "Sample - TasteBuds Catering",
+    "category": "food-hospitality",
+    "subcategory": "catering",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "area": "Kothrud, Pune",
+    "pincode": "411038",
+    "servicePincodes": [
+      "411038"
+    ],
+    "serviceCities": [
+      "Pune"
+    ],
+    "offerings": [
+      "Corporate Lunch",
+      "Event Catering",
+      "Bulk Tiffin"
+    ],
+    "description": "Sample listing for demo. Corporate lunch, event catering and bulk tiffin with FSSAI kitchen. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 7,
+    "rating": 4.7,
+    "reviews": 78,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1502,
+    "slug": "sample-canteen-mumbai-400053",
+    "name": "Sample - DailyMeal Canteen Services",
+    "category": "food-hospitality",
+    "subcategory": "canteen",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "area": "Andheri West, Mumbai",
+    "pincode": "400053",
+    "servicePincodes": [
+      "400053"
+    ],
+    "serviceCities": [
+      "Mumbai"
+    ],
+    "offerings": [
+      "Office Canteen",
+      "Industrial Canteen",
+      "Meal Plans"
+    ],
+    "description": "Sample listing for demo. Office and industrial canteen setup and daily meal plans. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 8,
+    "rating": 4.6,
+    "reviews": 55,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1503,
+    "slug": "sample-pantry-bengaluru-560103",
+    "name": "Sample - PantryPlus Pantry Services",
+    "category": "food-hospitality",
+    "subcategory": "pantry",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "area": "Bellandur, Bengaluru",
+    "pincode": "560103",
+    "servicePincodes": [
+      "560103"
+    ],
+    "serviceCities": [
+      "Bengaluru"
+    ],
+    "offerings": [
+      "Pantry Setup",
+      "Pantry Staff",
+      "Snacks Supply"
+    ],
+    "description": "Sample listing for demo. Pantry setup, pantry staff and snacks supply for offices. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 6,
+    "rating": 4.5,
+    "reviews": 33,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1504,
+    "slug": "sample-coffee-vending-delhi-ncr-122002",
+    "name": "Sample - BrewBox Coffee Vending",
+    "category": "food-hospitality",
+    "subcategory": "coffee-vending",
+    "city": "Delhi NCR",
+    "state": "Delhi",
+    "area": "Gurugram, Delhi NCR",
+    "pincode": "122002",
+    "servicePincodes": [
+      "122002"
+    ],
+    "serviceCities": [
+      "Delhi NCR"
+    ],
+    "offerings": [
+      "Coffee Machines",
+      "Tea Vending",
+      "Coffee Beans"
+    ],
+    "description": "Sample listing for demo. Coffee and tea vending machines on rent with beans and maintenance. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 5,
+    "rating": 4.6,
+    "reviews": 29,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1505,
+    "slug": "sample-hotels-hyderabad-500032",
+    "name": "Sample - StayWell Corporate Hotels",
+    "category": "food-hospitality",
+    "subcategory": "hotels",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "area": "Gachibowli, Hyderabad",
+    "pincode": "500032",
+    "servicePincodes": [
+      "500032"
+    ],
+    "serviceCities": [
+      "Hyderabad"
+    ],
+    "offerings": [
+      "Corporate Stay",
+      "Guest House",
+      "Hotel Booking"
+    ],
+    "description": "Sample listing for demo. Corporate stay, guest house and hotel booking for business travellers. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 9,
+    "rating": 4.7,
+    "reviews": 61,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  }
+]

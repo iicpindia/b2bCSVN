@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1601,
+    "slug": "sample-employee-transport-pune-411057",
+    "name": "Sample - MoveSafe Employee Transport",
+    "category": "transport-logistics",
+    "subcategory": "employee-transport",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "area": "Hinjewadi, Pune",
+    "pincode": "411057",
+    "servicePincodes": [
+      "411057"
+    ],
+    "serviceCities": [
+      "Pune"
+    ],
+    "offerings": [
+      "Employee Cabs",
+      "Shift Transport",
+      "Night Drop"
+    ],
+    "description": "Sample listing for demo. Employee cabs, shift transport and night drop with GPS tracking. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 8,
+    "rating": 4.7,
+    "reviews": 71,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1602,
+    "slug": "sample-corporate-cabs-mumbai-400050",
+    "name": "Sample - CityRide Corporate Cabs",
+    "category": "transport-logistics",
+    "subcategory": "corporate-cabs",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "area": "Bandra, Mumbai",
+    "pincode": "400050",
+    "servicePincodes": [
+      "400050"
+    ],
+    "serviceCities": [
+      "Mumbai"
+    ],
+    "offerings": [
+      "Corporate Cabs",
+      "Airport Cabs",
+      "Outstation Cabs"
+    ],
+    "description": "Sample listing for demo. Corporate, airport and outstation cabs on monthly and on-call basis. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 7,
+    "rating": 4.6,
+    "reviews": 48,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1603,
+    "slug": "sample-bus-shuttle-bengaluru-560045",
+    "name": "Sample - ShuttlePro Bus Shuttle",
+    "category": "transport-logistics",
+    "subcategory": "bus-shuttle",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "area": "Manyata Tech Park, Bengaluru",
+    "pincode": "560045",
+    "servicePincodes": [
+      "560045"
+    ],
+    "serviceCities": [
+      "Bengaluru"
+    ],
+    "offerings": [
+      "Staff Bus",
+      "Shuttle Service",
+      "Bus on Hire"
+    ],
+    "description": "Sample listing for demo. Staff bus and shuttle service for IT parks and factories. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 9,
+    "rating": 4.6,
+    "reviews": 52,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1604,
+    "slug": "sample-courier-delhi-ncr-110024",
+    "name": "Sample - SwiftCourier Courier",
+    "category": "transport-logistics",
+    "subcategory": "courier",
+    "city": "Delhi NCR",
+    "state": "Delhi",
+    "area": "Lajpat Nagar, Delhi",
+    "pincode": "110024",
+    "servicePincodes": [
+      "110024"
+    ],
+    "serviceCities": [
+      "Delhi NCR"
+    ],
+    "offerings": [
+      "Same Day Courier",
+      "Document Courier",
+      "Parcel Delivery"
+    ],
+    "description": "Sample listing for demo. Same day courier, document and parcel delivery across India. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 6,
+    "rating": 4.5,
+    "reviews": 44,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1605,
+    "slug": "sample-warehousing-hyderabad-501401",
+    "name": "Sample - StoreWell Warehousing",
+    "category": "transport-logistics",
+    "subcategory": "warehousing",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "area": "Medchal, Hyderabad",
+    "pincode": "501401",
+    "servicePincodes": [
+      "501401"
+    ],
+    "serviceCities": [
+      "Hyderabad"
+    ],
+    "offerings": [
+      "Warehousing",
+      "3PL",
+      "Inventory Storage"
+    ],
+    "description": "Sample listing for demo. Warehousing, 3PL and inventory storage with dispatch support. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 7,
+    "rating": 4.7,
+    "reviews": 36,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  }
+]

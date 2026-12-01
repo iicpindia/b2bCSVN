@@ -1,0 +1,177 @@
+[
+  {
+    "id": 2101,
+    "slug": "sample-industrial-supplies-pune-411019",
+    "name": "Sample - Shree Industrial Supplies",
+    "category": "other-services",
+    "subcategory": "industrial-supplies",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "area": "Pimpri, Pune",
+    "pincode": "411019",
+    "servicePincodes": [
+      "411019"
+    ],
+    "serviceCities": [
+      "Pune"
+    ],
+    "offerings": [
+      "Safety Helmets",
+      "Industrial Gloves",
+      "Power Tools"
+    ],
+    "description": "Sample listing for demo. Industrial supplies, safety gear and power tools with same-day dispatch. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 8,
+    "rating": 4.7,
+    "reviews": 42,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 2102,
+    "slug": "sample-safety-equipment-mumbai-400069",
+    "name": "Sample - SafePro Safety Equipment",
+    "category": "other-services",
+    "subcategory": "safety-equipment",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "area": "Andheri East, Mumbai",
+    "pincode": "400069",
+    "servicePincodes": [
+      "400069"
+    ],
+    "serviceCities": [
+      "Mumbai"
+    ],
+    "offerings": [
+      "PPE Kits",
+      "Fire Extinguishers",
+      "Safety Shoes"
+    ],
+    "description": "Sample listing for demo. ISI-marked safety equipment, PPE kits and fire safety products. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 6,
+    "rating": 4.6,
+    "reviews": 35,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 2103,
+    "slug": "sample-manufacturing-bengaluru-560058",
+    "name": "Sample - Precision Manufacturing Works",
+    "category": "other-services",
+    "subcategory": "manufacturing",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "area": "Peenya, Bengaluru",
+    "pincode": "560058",
+    "servicePincodes": [
+      "560058"
+    ],
+    "serviceCities": [
+      "Bengaluru"
+    ],
+    "offerings": [
+      "CNC Machining",
+      "Sheet Metal Fabrication",
+      "Contract Manufacturing"
+    ],
+    "description": "Sample listing for demo. Contract manufacturing, CNC machining and sheet metal fabrication. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 10,
+    "rating": 4.8,
+    "reviews": 58,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 2104,
+    "slug": "sample-translation-delhi-ncr-110001",
+    "name": "Sample - Lingua Translation Services",
+    "category": "other-services",
+    "subcategory": "translation",
+    "city": "Delhi NCR",
+    "state": "Delhi",
+    "area": "Connaught Place, Delhi",
+    "pincode": "110001",
+    "servicePincodes": [
+      "110001"
+    ],
+    "serviceCities": [
+      "Delhi NCR"
+    ],
+    "offerings": [
+      "Document Translation",
+      "Localization",
+      "Interpretation"
+    ],
+    "description": "Sample listing for demo. Certified translation and localization in 20+ languages. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 7,
+    "rating": 4.7,
+    "reviews": 64,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 2105,
+    "slug": "sample-coworking-hyderabad-500034",
+    "name": "Sample - WorkHub Coworking",
+    "category": "other-services",
+    "subcategory": "coworking",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "area": "Banjara Hills, Hyderabad",
+    "pincode": "500034",
+    "servicePincodes": [
+      "500034"
+    ],
+    "serviceCities": [
+      "Hyderabad"
+    ],
+    "offerings": [
+      "Hot Desks",
+      "Dedicated Desks",
+      "Private Cabins"
+    ],
+    "description": "Sample listing for demo. Coworking with high-speed WiFi, meeting rooms and 24x7 access. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 3,
+    "rating": 4.8,
+    "reviews": 92,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  }
+]

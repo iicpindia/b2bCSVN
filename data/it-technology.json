@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1301,
+    "slug": "sample-it-services-pune-411014",
+    "name": "Sample - TechServe IT Services",
+    "category": "it-technology",
+    "subcategory": "it-services",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "area": "Viman Nagar, Pune",
+    "pincode": "411014",
+    "servicePincodes": [
+      "411014"
+    ],
+    "serviceCities": [
+      "Pune"
+    ],
+    "offerings": [
+      "IT AMC",
+      "Laptop Repair",
+      "IT Support"
+    ],
+    "description": "Sample listing for demo. IT AMC, laptop repair and on-call IT support for offices. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 7,
+    "rating": 4.6,
+    "reviews": 45,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1302,
+    "slug": "sample-software-development-mumbai-400076",
+    "name": "Sample - CodeCraft Software",
+    "category": "it-technology",
+    "subcategory": "software-development",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "area": "Powai, Mumbai",
+    "pincode": "400076",
+    "servicePincodes": [
+      "400076"
+    ],
+    "serviceCities": [
+      "Mumbai"
+    ],
+    "offerings": [
+      "Custom Software",
+      "ERP Development",
+      "CRM Development"
+    ],
+    "description": "Sample listing for demo. Custom software, ERP and CRM development for growing businesses. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 8,
+    "rating": 4.8,
+    "reviews": 62,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1303,
+    "slug": "sample-website-development-bengaluru-560038",
+    "name": "Sample - WebNest Websites",
+    "category": "it-technology",
+    "subcategory": "website-development",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "area": "Indiranagar, Bengaluru",
+    "pincode": "560038",
+    "servicePincodes": [
+      "560038"
+    ],
+    "serviceCities": [
+      "Bengaluru"
+    ],
+    "offerings": [
+      "Business Website",
+      "E-commerce Website",
+      "Landing Pages"
+    ],
+    "description": "Sample listing for demo. Business websites, e-commerce and landing pages with SEO setup. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 6,
+    "rating": 4.7,
+    "reviews": 58,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1304,
+    "slug": "sample-app-development-delhi-ncr-110001",
+    "name": "Sample - AppForge Apps",
+    "category": "it-technology",
+    "subcategory": "app-development",
+    "city": "Delhi NCR",
+    "state": "Delhi",
+    "area": "Connaught Place, Delhi",
+    "pincode": "110001",
+    "servicePincodes": [
+      "110001"
+    ],
+    "serviceCities": [
+      "Delhi NCR"
+    ],
+    "offerings": [
+      "Android App",
+      "iOS App",
+      "Flutter App"
+    ],
+    "description": "Sample listing for demo. Android, iOS and Flutter app development for startups and enterprises. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 5,
+    "rating": 4.6,
+    "reviews": 39,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1305,
+    "slug": "sample-cloud-hosting-hyderabad-500034",
+    "name": "Sample - CloudNest Hosting",
+    "category": "it-technology",
+    "subcategory": "cloud-hosting",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "area": "Banjara Hills, Hyderabad",
+    "pincode": "500034",
+    "servicePincodes": [
+      "500034"
+    ],
+    "serviceCities": [
+      "Hyderabad"
+    ],
+    "offerings": [
+      "Cloud Hosting",
+      "Server Setup",
+      "Cloud Migration"
+    ],
+    "description": "Sample listing for demo. Cloud hosting, server setup and cloud migration on AWS and Azure. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 6,
+    "rating": 4.7,
+    "reviews": 34,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  }
+]

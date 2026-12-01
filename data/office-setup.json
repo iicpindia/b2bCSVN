@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1401,
+    "slug": "sample-office-furniture-pune-411019",
+    "name": "Sample - FurniWork Office Furniture",
+    "category": "office-setup",
+    "subcategory": "office-furniture",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "area": "Pimpri, Pune",
+    "pincode": "411019",
+    "servicePincodes": [
+      "411019"
+    ],
+    "serviceCities": [
+      "Pune"
+    ],
+    "offerings": [
+      "Workstations",
+      "Office Chairs",
+      "Conference Tables"
+    ],
+    "description": "Sample listing for demo. Workstations, ergonomic chairs and conference tables for offices. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 8,
+    "rating": 4.6,
+    "reviews": 40,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1402,
+    "slug": "sample-office-interiors-mumbai-400013",
+    "name": "Sample - SpaceDesign Interiors",
+    "category": "office-setup",
+    "subcategory": "office-interiors",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "area": "Lower Parel, Mumbai",
+    "pincode": "400013",
+    "servicePincodes": [
+      "400013"
+    ],
+    "serviceCities": [
+      "Mumbai"
+    ],
+    "offerings": [
+      "Office Interiors",
+      "Space Planning",
+      "Turnkey Interiors"
+    ],
+    "description": "Sample listing for demo. Turnkey office interiors, space planning and fit-out for SMEs. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 9,
+    "rating": 4.8,
+    "reviews": 67,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1403,
+    "slug": "sample-office-renovation-bengaluru-560095",
+    "name": "Sample - Renova Office Renovation",
+    "category": "office-setup",
+    "subcategory": "office-renovation",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "area": "Koramangala, Bengaluru",
+    "pincode": "560095",
+    "servicePincodes": [
+      "560095"
+    ],
+    "serviceCities": [
+      "Bengaluru"
+    ],
+    "offerings": [
+      "Office Renovation",
+      "Civil Work",
+      "Painting"
+    ],
+    "description": "Sample listing for demo. Office renovation, civil work and painting with minimal downtime. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 7,
+    "rating": 4.5,
+    "reviews": 30,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1404,
+    "slug": "sample-stationery-delhi-ncr-110005",
+    "name": "Sample - OfficeKart Stationery",
+    "category": "office-setup",
+    "subcategory": "stationery",
+    "city": "Delhi NCR",
+    "state": "Delhi",
+    "area": "Karol Bagh, Delhi",
+    "pincode": "110005",
+    "servicePincodes": [
+      "110005"
+    ],
+    "serviceCities": [
+      "Delhi NCR"
+    ],
+    "offerings": [
+      "Office Stationery",
+      "Printer Cartridges",
+      "Bulk Supply"
+    ],
+    "description": "Sample listing for demo. Bulk office stationery, printer cartridges and pantry supplies. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 6,
+    "rating": 4.5,
+    "reviews": 42,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1405,
+    "slug": "sample-printing-signage-hyderabad-500016",
+    "name": "Sample - PrintPro Signage",
+    "category": "office-setup",
+    "subcategory": "printing-signage",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "area": "Ameerpet, Hyderabad",
+    "pincode": "500016",
+    "servicePincodes": [
+      "500016"
+    ],
+    "serviceCities": [
+      "Hyderabad"
+    ],
+    "offerings": [
+      "Flex Printing",
+      "Sign Boards",
+      "Vinyl Printing"
+    ],
+    "description": "Sample listing for demo. Flex printing, sign boards and vinyl printing for offices and retail. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 5,
+    "rating": 4.6,
+    "reviews": 26,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  }
+]

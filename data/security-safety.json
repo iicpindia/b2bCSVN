@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1201,
+    "slug": "sample-security-guards-pune-411057",
+    "name": "Sample - SecureGuard Security",
+    "category": "security-safety",
+    "subcategory": "security-guards",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "area": "Hinjewadi, Pune",
+    "pincode": "411057",
+    "servicePincodes": [
+      "411057"
+    ],
+    "serviceCities": [
+      "Pune"
+    ],
+    "offerings": [
+      "Security Guards",
+      "Gate Security",
+      "Night Patrolling"
+    ],
+    "description": "Sample listing for demo. Trained security guards, gate security and night patrolling for offices and sites. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 9,
+    "rating": 4.7,
+    "reviews": 63,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1202,
+    "slug": "sample-cctv-mumbai-400092",
+    "name": "Sample - WatchEye CCTV Systems",
+    "category": "security-safety",
+    "subcategory": "cctv",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "area": "Borivali, Mumbai",
+    "pincode": "400092",
+    "servicePincodes": [
+      "400092"
+    ],
+    "serviceCities": [
+      "Mumbai"
+    ],
+    "offerings": [
+      "CCTV Installation",
+      "CCTV AMC",
+      "IP Cameras"
+    ],
+    "description": "Sample listing for demo. CCTV installation, IP cameras and AMC for offices, warehouses and retail. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 7,
+    "rating": 4.6,
+    "reviews": 44,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1203,
+    "slug": "sample-fire-safety-bengaluru-560100",
+    "name": "Sample - FireSafe Fire Safety",
+    "category": "security-safety",
+    "subcategory": "fire-safety",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "area": "Electronic City, Bengaluru",
+    "pincode": "560100",
+    "servicePincodes": [
+      "560100"
+    ],
+    "serviceCities": [
+      "Bengaluru"
+    ],
+    "offerings": [
+      "Fire Audit",
+      "Fire Extinguishers",
+      "Fire Alarm Systems"
+    ],
+    "description": "Sample listing for demo. Fire audit, extinguishers and fire alarm systems with compliance support. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 8,
+    "rating": 4.8,
+    "reviews": 51,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1204,
+    "slug": "sample-access-control-delhi-ncr-110020",
+    "name": "Sample - AccessPro Access Control",
+    "category": "security-safety",
+    "subcategory": "access-control",
+    "city": "Delhi NCR",
+    "state": "Delhi",
+    "area": "Okhla, Delhi",
+    "pincode": "110020",
+    "servicePincodes": [
+      "110020"
+    ],
+    "serviceCities": [
+      "Delhi NCR"
+    ],
+    "offerings": [
+      "Biometric Attendance",
+      "Access Control",
+      "Turnstiles"
+    ],
+    "description": "Sample listing for demo. Biometric attendance, access control and turnstiles for offices. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 6,
+    "rating": 4.5,
+    "reviews": 33,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1205,
+    "slug": "sample-cybersecurity-hyderabad-500081",
+    "name": "Sample - CyberShield Security",
+    "category": "security-safety",
+    "subcategory": "cybersecurity",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "area": "Madhapur, Hyderabad",
+    "pincode": "500081",
+    "servicePincodes": [
+      "500081"
+    ],
+    "serviceCities": [
+      "Hyderabad"
+    ],
+    "offerings": [
+      "VAPT",
+      "Security Audit",
+      "Firewall Setup"
+    ],
+    "description": "Sample listing for demo. VAPT, security audit and firewall setup for SMEs and enterprises. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 5,
+    "rating": 4.7,
+    "reviews": 27,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  }
+]

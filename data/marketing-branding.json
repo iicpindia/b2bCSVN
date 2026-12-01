@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1701,
+    "slug": "sample-digital-marketing-pune-411005",
+    "name": "Sample - GrowthLab Digital Marketing",
+    "category": "marketing-branding",
+    "subcategory": "digital-marketing",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "area": "FC Road, Pune",
+    "pincode": "411005",
+    "servicePincodes": [
+      "411005"
+    ],
+    "serviceCities": [
+      "Pune"
+    ],
+    "offerings": [
+      "Google Ads",
+      "Meta Ads",
+      "Lead Generation"
+    ],
+    "description": "Sample listing for demo. Google Ads, Meta Ads and lead generation for B2B companies. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 6,
+    "rating": 4.7,
+    "reviews": 59,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1702,
+    "slug": "sample-seo-services-mumbai-400028",
+    "name": "Sample - RankUp SEO Services",
+    "category": "marketing-branding",
+    "subcategory": "seo-services",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "area": "Dadar, Mumbai",
+    "pincode": "400028",
+    "servicePincodes": [
+      "400028"
+    ],
+    "serviceCities": [
+      "Mumbai"
+    ],
+    "offerings": [
+      "SEO",
+      "Local SEO",
+      "Technical SEO"
+    ],
+    "description": "Sample listing for demo. SEO, local SEO and technical SEO for websites and directories. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 7,
+    "rating": 4.6,
+    "reviews": 47,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1703,
+    "slug": "sample-social-media-bengaluru-560078",
+    "name": "Sample - SocialNest Social Media",
+    "category": "marketing-branding",
+    "subcategory": "social-media",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "area": "JP Nagar, Bengaluru",
+    "pincode": "560078",
+    "servicePincodes": [
+      "560078"
+    ],
+    "serviceCities": [
+      "Bengaluru"
+    ],
+    "offerings": [
+      "Social Media Management",
+      "Reels",
+      "Content Creation"
+    ],
+    "description": "Sample listing for demo. Social media management, reels and content creation for brands. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 5,
+    "rating": 4.6,
+    "reviews": 38,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1704,
+    "slug": "sample-advertising-delhi-ncr-110049",
+    "name": "Sample - AdCraft Advertising",
+    "category": "marketing-branding",
+    "subcategory": "advertising",
+    "city": "Delhi NCR",
+    "state": "Delhi",
+    "area": "South Extension, Delhi",
+    "pincode": "110049",
+    "servicePincodes": [
+      "110049"
+    ],
+    "serviceCities": [
+      "Delhi NCR"
+    ],
+    "offerings": [
+      "Print Ads",
+      "Outdoor Hoarding",
+      "Radio Ads"
+    ],
+    "description": "Sample listing for demo. Print, outdoor hoarding and radio advertising for local and pan-India campaigns. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 8,
+    "rating": 4.5,
+    "reviews": 31,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1705,
+    "slug": "sample-branding-hyderabad-500033",
+    "name": "Sample - BrandStudio Branding",
+    "category": "marketing-branding",
+    "subcategory": "branding",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "area": "Jubilee Hills, Hyderabad",
+    "pincode": "500033",
+    "servicePincodes": [
+      "500033"
+    ],
+    "serviceCities": [
+      "Hyderabad"
+    ],
+    "offerings": [
+      "Logo Design",
+      "Brand Identity",
+      "Brand Guidelines"
+    ],
+    "description": "Sample listing for demo. Logo design, brand identity and brand guidelines for new and growing businesses. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 6,
+    "rating": 4.8,
+    "reviews": 43,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  }
+]

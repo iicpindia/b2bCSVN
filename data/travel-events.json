@@ -1,0 +1,177 @@
+[
+  {
+    "id": 2001,
+    "slug": "sample-corporate-travel-pune-411001",
+    "name": "Sample - TravelNest Corporate Travel",
+    "category": "travel-events",
+    "subcategory": "corporate-travel",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "area": "Camp, Pune",
+    "pincode": "411001",
+    "servicePincodes": [
+      "411001"
+    ],
+    "serviceCities": [
+      "Pune"
+    ],
+    "offerings": [
+      "Business Travel",
+      "Flight Booking",
+      "Hotel Booking"
+    ],
+    "description": "Sample listing for demo. Business travel, flight and hotel booking with GST invoice. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 9,
+    "rating": 4.7,
+    "reviews": 68,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 2002,
+    "slug": "sample-visa-services-mumbai-400020",
+    "name": "Sample - VisaEase Visa Services",
+    "category": "travel-events",
+    "subcategory": "visa-services",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "area": "Churchgate, Mumbai",
+    "pincode": "400020",
+    "servicePincodes": [
+      "400020"
+    ],
+    "serviceCities": [
+      "Mumbai"
+    ],
+    "offerings": [
+      "Business Visa",
+      "Tourist Visa",
+      "Visa Assistance"
+    ],
+    "description": "Sample listing for demo. Business and tourist visa assistance for 40+ countries. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 7,
+    "rating": 4.6,
+    "reviews": 44,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 2003,
+    "slug": "sample-mice-bengaluru-560001",
+    "name": "Sample - MICEPro MICE Events",
+    "category": "travel-events",
+    "subcategory": "mice",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "area": "MG Road, Bengaluru",
+    "pincode": "560001",
+    "servicePincodes": [
+      "560001"
+    ],
+    "serviceCities": [
+      "Bengaluru"
+    ],
+    "offerings": [
+      "MICE",
+      "Conferences",
+      "Incentive Tours"
+    ],
+    "description": "Sample listing for demo. MICE, conferences and incentive tours in India and abroad. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 8,
+    "rating": 4.8,
+    "reviews": 51,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 2004,
+    "slug": "sample-corporate-events-delhi-ncr-122003",
+    "name": "Sample - EventNest Corporate Events",
+    "category": "travel-events",
+    "subcategory": "corporate-events",
+    "city": "Delhi NCR",
+    "state": "Delhi",
+    "area": "Gurugram, Delhi NCR",
+    "pincode": "122003",
+    "servicePincodes": [
+      "122003"
+    ],
+    "serviceCities": [
+      "Delhi NCR"
+    ],
+    "offerings": [
+      "Corporate Events",
+      "Product Launch",
+      "Annual Day"
+    ],
+    "description": "Sample listing for demo. Corporate events, product launch and annual day planning. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 7,
+    "rating": 4.7,
+    "reviews": 46,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 2005,
+    "slug": "sample-team-offsites-hyderabad-500089",
+    "name": "Sample - OffsitePro Team Offsites",
+    "category": "travel-events",
+    "subcategory": "team-offsites",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "area": "Manikonda, Hyderabad",
+    "pincode": "500089",
+    "servicePincodes": [
+      "500089"
+    ],
+    "serviceCities": [
+      "Hyderabad"
+    ],
+    "offerings": [
+      "Team Offsites",
+      "Team Building",
+      "Resort Booking"
+    ],
+    "description": "Sample listing for demo. Team offsites, team building activities and resort booking. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 6,
+    "rating": 4.6,
+    "reviews": 37,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  }
+]

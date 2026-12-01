@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1901,
+    "slug": "sample-chartered-accountants-pune-411004",
+    "name": "Sample - TrustCA Chartered Accountants",
+    "category": "finance-legal",
+    "subcategory": "chartered-accountants",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "area": "Deccan, Pune",
+    "pincode": "411004",
+    "servicePincodes": [
+      "411004"
+    ],
+    "serviceCities": [
+      "Pune"
+    ],
+    "offerings": [
+      "Accounting",
+      "Audit",
+      "Income Tax"
+    ],
+    "description": "Sample listing for demo. Accounting, audit and income tax filing for companies and firms. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 10,
+    "rating": 4.8,
+    "reviews": 66,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1902,
+    "slug": "sample-tax-consultants-mumbai-400066",
+    "name": "Sample - TaxCare Consultants",
+    "category": "finance-legal",
+    "subcategory": "tax-consultants",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "area": "Borivali, Mumbai",
+    "pincode": "400066",
+    "servicePincodes": [
+      "400066"
+    ],
+    "serviceCities": [
+      "Mumbai"
+    ],
+    "offerings": [
+      "Income Tax Filing",
+      "TDS Filing",
+      "Tax Planning"
+    ],
+    "description": "Sample listing for demo. Income tax filing, TDS filing and tax planning for businesses. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 8,
+    "rating": 4.7,
+    "reviews": 54,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1903,
+    "slug": "sample-gst-filing-bengaluru-560011",
+    "name": "Sample - GSTSeva GST Filing",
+    "category": "finance-legal",
+    "subcategory": "gst-filing",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "area": "Jayanagar, Bengaluru",
+    "pincode": "560011",
+    "servicePincodes": [
+      "560011"
+    ],
+    "serviceCities": [
+      "Bengaluru"
+    ],
+    "offerings": [
+      "GST Registration",
+      "GST Filing",
+      "GST Notice Reply"
+    ],
+    "description": "Sample listing for demo. GST registration, monthly filing and notice reply support. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 7,
+    "rating": 4.6,
+    "reviews": 58,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1904,
+    "slug": "sample-legal-advisors-delhi-ncr-110001",
+    "name": "Sample - LegalDesk Legal Advisors",
+    "category": "finance-legal",
+    "subcategory": "legal-advisors",
+    "city": "Delhi NCR",
+    "state": "Delhi",
+    "area": "Barakhamba Road, Delhi",
+    "pincode": "110001",
+    "servicePincodes": [
+      "110001"
+    ],
+    "serviceCities": [
+      "Delhi NCR"
+    ],
+    "offerings": [
+      "Legal Advice",
+      "Contract Drafting",
+      "Company Law"
+    ],
+    "description": "Sample listing for demo. Legal advice, contract drafting and company law matters. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 9,
+    "rating": 4.7,
+    "reviews": 39,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1905,
+    "slug": "sample-company-secretary-hyderabad-500016",
+    "name": "Sample - ComplyCS Company Secretary",
+    "category": "finance-legal",
+    "subcategory": "company-secretary",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "area": "Begumpet, Hyderabad",
+    "pincode": "500016",
+    "servicePincodes": [
+      "500016"
+    ],
+    "serviceCities": [
+      "Hyderabad"
+    ],
+    "offerings": [
+      "Company Registration",
+      "ROC Filing",
+      "Annual Compliance"
+    ],
+    "description": "Sample listing for demo. Company registration, ROC filing and annual compliance. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 8,
+    "rating": 4.6,
+    "reviews": 35,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  }
+]

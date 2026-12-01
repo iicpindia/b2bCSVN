@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1801,
+    "slug": "sample-staffing-pune-411005",
+    "name": "Sample - HireNest Staffing",
+    "category": "hr-people",
+    "subcategory": "staffing",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "area": "Shivaji Nagar, Pune",
+    "pincode": "411005",
+    "servicePincodes": [
+      "411005"
+    ],
+    "serviceCities": [
+      "Pune"
+    ],
+    "offerings": [
+      "Bulk Hiring",
+      "Contract Staffing",
+      "Blue Collar Hiring"
+    ],
+    "description": "Sample listing for demo. Bulk hiring, contract staffing and blue collar hiring for factories and offices. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 7,
+    "rating": 4.6,
+    "reviews": 52,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1802,
+    "slug": "sample-executive-search-mumbai-400001",
+    "name": "Sample - TalentFind Executive Search",
+    "category": "hr-people",
+    "subcategory": "executive-search",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "area": "Fort, Mumbai",
+    "pincode": "400001",
+    "servicePincodes": [
+      "400001"
+    ],
+    "serviceCities": [
+      "Mumbai"
+    ],
+    "offerings": [
+      "CXO Hiring",
+      "Manager Hiring",
+      "Headhunting"
+    ],
+    "description": "Sample listing for demo. CXO, manager and specialist headhunting with verified profiles. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 9,
+    "rating": 4.8,
+    "reviews": 41,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1803,
+    "slug": "sample-payroll-bengaluru-560003",
+    "name": "Sample - PayrollPro Payroll",
+    "category": "hr-people",
+    "subcategory": "payroll",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "area": "Malleshwaram, Bengaluru",
+    "pincode": "560003",
+    "servicePincodes": [
+      "560003"
+    ],
+    "serviceCities": [
+      "Bengaluru"
+    ],
+    "offerings": [
+      "Payroll Processing",
+      "Statutory Compliance",
+      "PF ESI"
+    ],
+    "description": "Sample listing for demo. Payroll processing, PF ESI and statutory compliance for SMEs. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 8,
+    "rating": 4.7,
+    "reviews": 49,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1804,
+    "slug": "sample-training-delhi-ncr-110017",
+    "name": "Sample - SkillUp Corporate Training",
+    "category": "hr-people",
+    "subcategory": "training",
+    "city": "Delhi NCR",
+    "state": "Delhi",
+    "area": "Saket, Delhi",
+    "pincode": "110017",
+    "servicePincodes": [
+      "110017"
+    ],
+    "serviceCities": [
+      "Delhi NCR"
+    ],
+    "offerings": [
+      "Soft Skills Training",
+      "Leadership Training",
+      "POSH Training"
+    ],
+    "description": "Sample listing for demo. Soft skills, leadership and POSH training for teams. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 6,
+    "rating": 4.6,
+    "reviews": 28,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1805,
+    "slug": "sample-wellness-hyderabad-500072",
+    "name": "Sample - WellMind Corporate Wellness",
+    "category": "hr-people",
+    "subcategory": "wellness",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "area": "Kukatpally, Hyderabad",
+    "pincode": "500072",
+    "servicePincodes": [
+      "500072"
+    ],
+    "serviceCities": [
+      "Hyderabad"
+    ],
+    "offerings": [
+      "Employee Wellness",
+      "Yoga Sessions",
+      "Health Checkups"
+    ],
+    "description": "Sample listing for demo. Employee wellness, yoga sessions and health checkup camps. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 5,
+    "rating": 4.7,
+    "reviews": 24,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  }
+]

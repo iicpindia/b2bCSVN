@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1101,
+    "slug": "sample-ac-hvac-pune-411045",
+    "name": "Sample - CoolAir AC & HVAC",
+    "category": "technical-services",
+    "subcategory": "ac-hvac",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "area": "Baner, Pune",
+    "pincode": "411045",
+    "servicePincodes": [
+      "411045"
+    ],
+    "serviceCities": [
+      "Pune"
+    ],
+    "offerings": [
+      "AC Installation",
+      "AC AMC",
+      "HVAC Maintenance"
+    ],
+    "description": "Sample listing for demo. AC installation, AMC and HVAC maintenance for offices and factories. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 8,
+    "rating": 4.7,
+    "reviews": 48,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1102,
+    "slug": "sample-electrical-mumbai-400602",
+    "name": "Sample - VoltSafe Electricals",
+    "category": "technical-services",
+    "subcategory": "electrical",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "area": "Thane, Mumbai",
+    "pincode": "400602",
+    "servicePincodes": [
+      "400602"
+    ],
+    "serviceCities": [
+      "Mumbai"
+    ],
+    "offerings": [
+      "Electrical Wiring",
+      "Panel Installation",
+      "Electrical AMC"
+    ],
+    "description": "Sample listing for demo. Industrial and commercial electrical wiring, panels and AMC. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 9,
+    "rating": 4.6,
+    "reviews": 41,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1103,
+    "slug": "sample-plumbing-bengaluru-560066",
+    "name": "Sample - FlowFix Plumbing",
+    "category": "technical-services",
+    "subcategory": "plumbing",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "area": "Whitefield, Bengaluru",
+    "pincode": "560066",
+    "servicePincodes": [
+      "560066"
+    ],
+    "serviceCities": [
+      "Bengaluru"
+    ],
+    "offerings": [
+      "Plumbing Repair",
+      "Bathroom Fitting",
+      "Leak Detection"
+    ],
+    "description": "Sample listing for demo. Commercial plumbing, bathroom fitting and leak detection. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 6,
+    "rating": 4.5,
+    "reviews": 29,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1104,
+    "slug": "sample-elevator-delhi-ncr-201301",
+    "name": "Sample - LiftCare Elevators",
+    "category": "technical-services",
+    "subcategory": "elevator",
+    "city": "Delhi NCR",
+    "state": "Delhi",
+    "area": "Noida, Delhi NCR",
+    "pincode": "201301",
+    "servicePincodes": [
+      "201301"
+    ],
+    "serviceCities": [
+      "Delhi NCR"
+    ],
+    "offerings": [
+      "Elevator AMC",
+      "Lift Installation",
+      "Lift Modernization"
+    ],
+    "description": "Sample listing for demo. Elevator AMC, installation and modernization for commercial buildings. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 10,
+    "rating": 4.8,
+    "reviews": 57,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  },
+  {
+    "id": 1105,
+    "slug": "sample-solar-hyderabad-500084",
+    "name": "Sample - SunPower Solar Solutions",
+    "category": "technical-services",
+    "subcategory": "solar",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "area": "Kondapur, Hyderabad",
+    "pincode": "500084",
+    "servicePincodes": [
+      "500084"
+    ],
+    "serviceCities": [
+      "Hyderabad"
+    ],
+    "offerings": [
+      "Rooftop Solar",
+      "Solar AMC",
+      "Solar Installation"
+    ],
+    "description": "Sample listing for demo. Rooftop solar installation and AMC for offices and factories. This is a placeholder listing. It will be removed when real vendors register.",
+    "minOrder": "On Quote",
+    "years": 5,
+    "rating": 4.7,
+    "reviews": 38,
+    "certifications": [
+      "ISO 9001:2015"
+    ],
+    "paymentTerms": "On Quote",
+    "workingHours": "Mon-Sat, 10 AM to 6 PM",
+    "companyType": "Sample Listing",
+    "responseTime": "Under 2 hrs",
+    "isSample": true
+  }
+]
