@@ -12,26 +12,24 @@
 *{box-sizing:border-box} body{margin:0;font-family:'Plus Jakarta Sans','Inter',system-ui,sans-serif;background:#F8FAFC;color:#0F172A}
 a{text-decoration:none;color:inherit}
 /* === TOP NAV - CSVN.in - Same on ALL pages === */
-/* === TOP NAV - FIXED: No overflow, CTA stays inside bar === */
-.csvn-nav{background:#0F172A;position:sticky;top:0;z-index:1000;border-bottom:1px solid #1E293B;overflow:hidden}
-.csvn-nav-inner{max-width:1360px;margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;gap:16px;flex-wrap:nowrap;overflow:hidden}
-.csvn-logo{font-size:28px;font-weight:800;letter-spacing:-.02em;color:#fff;line-height:1;flex-shrink:0;white-space:nowrap}
+/* === TOP NAV v4 - ONE LINE ONLY, NEVER WRAPS === */
+.csvn-nav{background:#0F172A;position:sticky;top:0;z-index:1000;border-bottom:1px solid #1E293B}
+.csvn-nav-inner{max-width:1360px;margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;gap:16px;flex-wrap:nowrap;white-space:nowrap;box-sizing:border-box}
+.csvn-logo{font-size:28px;font-weight:800;letter-spacing:-.02em;color:#fff;line-height:1;flex-shrink:0}
 .csvn-logo span{color:#38B6FF}
-.csvn-links{display:flex;gap:4px;margin-left:auto;align-items:center;flex-wrap:nowrap;flex-shrink:1;min-width:0;overflow:hidden}
-.csvn-links a{color:#CBD5E1;font-size:14px;font-weight:600;padding:9px 12px;border-radius:999px;white-space:nowrap;flex-shrink:0}
+.csvn-links{display:flex;gap:2px;margin-left:auto;align-items:center;flex-wrap:nowrap;flex-shrink:0}
+.csvn-links a{color:#CBD5E1;font-size:14px;font-weight:600;padding:9px 11px;border-radius:999px;white-space:nowrap}
 .csvn-links a:hover{color:#fff;background:#1E293B}
 .csvn-links a.active{color:#fff;background:#1E293B}
-.csvn-links a.cta{background:#0D9BF0;color:#fff;font-weight:800;padding:10px 16px;margin-left:6px;flex-shrink:0;white-space:nowrap}
-.csvn-links a.cta:hover{background:#0284C7}
-/* Medium screens: shrink CTA so it never drops below bar */
-@media(max-width:1120px){.csvn-links a{padding:9px 10px;font-size:13px}.csvn-links a.cta{padding:9px 12px;font-size:13px}}
-@media(max-width:1020px){.csvn-links a.cta{font-size:0;line-height:0;padding:10px 14px}.csvn-links a.cta::after{content:"List Your Business";font-size:13px;line-height:1;font-weight:800}}
-.csvn-burger{display:none;margin-left:auto;background:#1E293B;border:1px solid #334155;color:#fff;width:44px;height:44px;border-radius:10px;cursor:pointer;align-items:center;justify-content:center;flex-shrink:0}
+.csvn-cta{background:#0D9BF0;color:#fff;font-weight:800;font-size:14px;padding:11px 18px;border-radius:999px;white-space:nowrap;flex-shrink:0;text-decoration:none}
+.csvn-cta:hover{background:#0284C7}
+.csvn-burger{display:none;margin-left:auto;background:#1E293B;border:1px solid #334155;color:#fff;width:44px;height:44px;border-radius:10px;cursor:pointer;align-items:center;justify-content:center;flex-shrink:0;font-size:20px}
 .csvn-mobile{display:none;border-top:1px solid #1E293B;padding:10px 20px 16px;background:#0F172A}
 .csvn-mobile a{display:block;color:#E2E8F0;padding:12px 10px;border-radius:10px;font-weight:600;font-size:15px}
 .csvn-mobile a:hover{background:#1E293B}
 .csvn-mobile a.cta{background:#0D9BF0;color:#fff;text-align:center;margin-top:8px;font-weight:800}
-@media(max-width:900px){.csvn-links{display:none}.csvn-burger{display:flex}.csvn-nav-inner{padding:0 12px;height:60px}.csvn-logo{font-size:24px}}
+/* At 1080px and below, show hamburger INSTEAD of squeezing / wrapping - nav stays one line */
+@media(max-width:1080px){.csvn-links,.csvn-cta{display:none}.csvn-burger{display:flex}.csvn-nav-inner{padding:0 12px;height:60px;gap:12px}.csvn-logo{font-size:24px}}
 .csvn-mobile.open{display:block}
 /* === Homepage - Same v15 design === */
 .wrap{max-width:1360px;margin:0 auto;padding:0 20px}
@@ -167,8 +165,8 @@ a{text-decoration:none;color:inherit}
       <a href="/payment.html">Payment</a>
       <a href="/pricing.html">Pricing</a>
       <a href="/contact.html">Contact</a>
-      <a href="/list-your-business.html" class="cta">List Your Business - Rs 3,999/yr</a>
     </nav>
+    <a href="/list-your-business.html" class="csvn-cta">List Your Business</a>
     <button class="csvn-burger" onclick="document.getElementById('csvnMobile').classList.toggle('open')" aria-label="Menu">☰</button>
   </div>
   <div class="csvn-mobile" id="csvnMobile">
