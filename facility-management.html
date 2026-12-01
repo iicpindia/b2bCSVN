@@ -44,7 +44,6 @@ a{text-decoration:none;color:inherit}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:22px 2px 18px}
 .tabs button{padding:7px 14px;border-radius:999px;border:1px solid #E2E8F0;background:#fff;color:#334155;font-weight:700;font-size:13px;cursor:pointer}
 .tabs button.active{background:#0D9BF0;color:#fff;border-color:#0D9BF0}
-.debug{margin:0 0 12px;font-size:12px;font-weight:600;background:#FFFBEB;border:1px solid #FDE68A;color:#92400E;border-radius:12px;padding:12px 14px}
 .service-banner{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px;background:#EFF6FF;border:1px solid #D6EAF8;border-radius:12px;padding:10px 12px;font-size:13px;color:#0284C7}
 .service-banner b{color:#0F172A}
 .service-banner button{margin-left:auto;background:#fff;border:1px solid #D6EAF8;color:#0284C7;padding:6px 10px;border-radius:8px;font-size:12px;font-weight:700;cursor:pointer}
@@ -161,7 +160,6 @@ a{text-decoration:none;color:inherit}
 
 <div class="wrap">
   <div id="category-tabs" class="tabs"></div>
-  <div id="b2b-debug" class="debug hidden"></div>
   <div id="service-banner" class="service-banner hidden"></div>
   <section class="filters">
     <div class="row">
@@ -421,11 +419,6 @@ a{text-decoration:none;color:inherit}
       allVendors=shuffleArray(vendors||[]);
       if(el('hero-count')) el('hero-count').textContent=allVendors.length;
       buildTabs(); buildCityOptions();
-      var dbg=el('b2b-debug');
-      if(dbg){
-        if(!allVendors.length){ dbg.classList.remove('hidden'); dbg.innerHTML='Found 0 vendors. Check: 1) GitHub file is Public at data/facility-management.json 2) jsDelivr URL is correct 3) JSON is valid array.'; }
-        else { dbg.classList.remove('hidden'); dbg.innerHTML='Loaded '+allVendors.length+' vendor(s) from GitHub JSON. Showing 20 per page.'; }
-      }
       el('vendor-loading').classList.add('hidden'); el('vendor-grid').classList.remove('hidden');
       filterVendors();
     }).catch(function(err){
