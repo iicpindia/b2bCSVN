@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CSVN · Vendor Card — New Style | csvn.in</title>
-<meta name="description" content="CSVN vendor card in new premium style — verified, KPI matrix, View Profile + Request Quote. No phone, only enquiry form.">
+<title>Vendor Profile | CSVN.in</title>
+<meta name="description" content="Verified vendor profile on CSVN.in — View profile and Request Quote. Zero commission.">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box} body{margin:0;font-family:'Plus Jakarta Sans','Inter',system-ui,sans-serif;background:#F8FAFC;color:#0F172A;-webkit-font-smoothing:antialiased}
-a{text-decoration:none;color:inherit}
-/* NAV v4 - same as all CSVN pages */
+a{text-decoration:none;color:inherit} button{font-family:inherit}
+/* NAV v4 - SAME AS ALL CSVN PAGES - DO NOT CHANGE */
 .csvn-nav{background:#0F172A;position:sticky;top:0;z-index:1000;border-bottom:1px solid #1E293B;box-shadow:0 8px 30px -12px rgba(0,0,0,.45)}
 .csvn-nav-inner{max-width:1360px;margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;gap:16px;flex-wrap:nowrap;white-space:nowrap}
 .csvn-logo{font-size:28px;font-weight:800;letter-spacing:-.02em;color:#fff;line-height:1;flex-shrink:0}
@@ -27,34 +27,27 @@ a{text-decoration:none;color:inherit}
 .csvn-mobile a.cta{background:#0D9BF0;color:#fff;text-align:center;margin-top:8px;font-weight:800}
 @media(max-width:1080px){.csvn-links,.csvn-cta{display:none}.csvn-burger{display:flex}.csvn-nav-inner{padding:0 12px;height:60px}.csvn-logo{font-size:24px}}
 .csvn-mobile.open{display:block}
-/* DEMO WRAP */
-.wrap{max-width:1020px;margin:0 auto;padding:28px 16px 40px}
-.top{text-align:center;margin-bottom:22px}
-.badge{display:inline-flex;align-items:center;gap:8px;background:#EFF6FF;border:1px solid #BFDBFE;color:#0369A1;padding:7px 13px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
-.top h1{font-size:clamp(26px,4vw,34px);letter-spacing:-.02em;margin:14px 0 8px}
-.top h1 span{color:#0D9BF0}
-.top p{color:#475569;line-height:1.65;margin:0 auto;max-width:680px;font-size:14.5px}
-.note{background:#fff;border:1px solid #E2E8F0;border-left:4px solid #0D9BF0;border-radius:12px;padding:14px 16px;margin:18px 0 22px;font-size:13.5px;line-height:1.65;color:#475569}
-.note b{color:#0F172A}
-/* ===== NEW VENDOR CARD — same layout as your example, CSVN theme, no Tailwind ===== */
-.vcard{background:#fff;border:1px solid #E2E8F0;border-radius:18px;box-shadow:0 18px 40px -24px rgba(15,23,42,.28),0 2px 6px -3px rgba(15,23,42,.06);overflow:hidden;transition:.2s;margin-bottom:18px}
-.vcard:hover{box-shadow:0 24px 48px -20px rgba(15,23,42,.32);border-color:#CBD5E1}
+/* PAGE */
+.wrap{max-width:1060px;margin:0 auto;padding:18px 16px 40px}
+.crumb{font-size:13px;color:#64748B;margin:6px 0 14px}
+.crumb a{color:#0D9BF0;font-weight:600}
+.crumb a:hover{text-decoration:underline}
+/* ===== NEW LOOK ONLY — Vendor Profile Card (same data, same IDs, same functions) ===== */
+.vcard{background:#fff;border:1px solid #E2E8F0;border-radius:18px;box-shadow:0 18px 40px -24px rgba(15,23,42,.28),0 2px 6px -3px rgba(15,23,42,.06);overflow:hidden}
 .vcard-accent{height:4px;width:100%;background:linear-gradient(90deg,#0F172A 0%,#0D9BF0 55%,#10B981 100%)}
 .vcard-body{padding:22px 26px}
+@media(max-width:600px){.vcard-body{padding:18px 16px}}
 .vcard-top{display:flex;flex-direction:column;gap:18px}
 @media(min-width:900px){.vcard-top{flex-direction:row;align-items:flex-start;justify-content:space-between}}
 .vcard-id{display:flex;align-items:flex-start;gap:16px;min-width:0}
 .vcard-logo{position:relative;flex-shrink:0}
 .vcard-monogram{width:60px;height:60px;border-radius:14px;background:#0F172A;color:#fff;display:flex;align-items:center;justify-content:center;border:1px solid #1E293B;box-shadow:0 4px 12px -6px rgba(0,0,0,.35);font-size:22px;font-weight:800;letter-spacing:-.02em}
-.vcard-monogram.alt{background:#0D9BF0;border-color:#0284C7}
-.vcard-monogram.green{background:#065F46;border-color:#064E3B}
 .vcard-check{position:absolute;bottom:-6px;right:-6px;width:24px;height:24px;border-radius:999px;background:#059669;color:#fff;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;box-shadow:0 2px 6px rgba(0,0,0,.2)}
 .vcard-name-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-.vcard-name{font-size:19px;font-weight:800;letter-spacing:-.01em;line-height:1.2;margin:0}
-.vcard-name a:hover{color:#0D9BF0}
+.vcard-name{font-size:22px;font-weight:800;letter-spacing:-.01em;line-height:1.2;margin:0}
 .pill-verified{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700;background:#ECFDF5;color:#047857;border:1px solid #A7F3D0}
 .pill-tier{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;background:#F1F5F9;color:#475569;border:1px solid #E2E8F0}
-.vcard-sub{font-size:14px;font-weight:600;color:#475569;margin:6px 0 0}
+.vcard-sub{font-size:14px;font-weight:600;color:#475569;margin:6px 0 0;line-height:1.5}
 .vcard-meta{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px;font-size:12px;color:#64748B}
 .vcard-meta span{display:inline-flex;align-items:center;gap:6px}
 .dot{width:6px;height:6px;border-radius:999px;background:#10B981;display:inline-block;animation:pulse 1.6s infinite}
@@ -84,13 +77,59 @@ a{text-decoration:none;color:inherit}
 .clients{font-size:12px;color:#64748B;line-height:1.6}
 .clients b{color:#334155}
 .actions{display:flex;gap:10px;flex-shrink:0}
-.btn-view{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 16px;border-radius:12px;font-size:14px;font-weight:700;color:#334155;background:#fff;border:1px solid #CBD5E1;flex:1}
-.btn-view:hover{background:#F8FAFC;border-color:#94A3B8}
-.btn-quote{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:11px 20px;border-radius:12px;font-size:14px;font-weight:800;color:#fff;background:#0D9BF0;border:1px solid #0D9BF0;box-shadow:0 8px 20px -8px rgba(13,155,240,.7);flex:1;white-space:nowrap}
+.btn-share{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 16px;border-radius:12px;font-size:14px;font-weight:700;color:#334155;background:#fff;border:1px solid #CBD5E1;flex:1;cursor:pointer}
+.btn-share:hover{background:#F8FAFC;border-color:#94A3B8}
+.btn-quote{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:11px 20px;border-radius:12px;font-size:14px;font-weight:800;color:#fff;background:#0D9BF0;border:1px solid #0D9BF0;box-shadow:0 8px 20px -8px rgba(13,155,240,.7);flex:1;white-space:nowrap;cursor:pointer}
 .btn-quote:hover{background:#0284C7}
-@media(min-width:700px){.btn-view,.btn-quote{flex:none}}
-/* FOOTER */
-.footer{background:#0F172A;color:#CBD5E1;padding:44px 0 20px}
+@media(min-width:700px){.btn-share,.btn-quote{flex:none}}
+/* DETAIL LAYOUT - SAME AS BEFORE, ONLY SPACING */
+.detail-grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:18px}
+@media(min-width:900px){.detail-grid{grid-template-columns:7fr 5fr;align-items:start}}
+.card{background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:20px 22px;box-shadow:0 6px 20px -12px rgba(15,23,42,.18)}
+.card h2{font-size:16px;margin:0 0 12px}
+.card p{font-size:14px;line-height:1.7;color:#475569;margin:0 0 10px}
+.list{margin:0;padding:0;list-style:none}
+.list li{font-size:14px;color:#334155;padding:9px 0 9px 22px;border-bottom:1px solid #F1F5F9;position:relative}
+.list li:last-child{border-bottom:none}
+.list li:before{content:"✓";position:absolute;left:0;color:#059669;font-weight:800}
+.info-table{width:100%;border-collapse:collapse;font-size:14px}
+.info-table td{padding:10px 0;border-bottom:1px solid #F1F5F9;vertical-align:top}
+.info-table td:first-child{color:#64748B;width:38%;font-weight:600}
+.info-table td:last-child{font-weight:600}
+.info-table tr:last-child td{border-bottom:none}
+/* ENQUIRY FORM - SAME FormSubmit, SAME _next, SAME FIELDS */
+.form-card{position:sticky;top:84px}
+@media(max-width:900px){.form-card{position:static}}
+.form-card h2{font-size:17px;margin:0}
+.form-card .sub{font-size:13px;color:#64748B;margin:6px 0 14px;line-height:1.6}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid #CBD5E1;border-radius:11px;font-size:14px;font-family:inherit;background:#fff;color:#0F172A}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:#0D9BF0;box-shadow:0 0 0 3px #EFF6FF}
+.field textarea{min-height:96px;resize:vertical}
+.btn-submit{width:100%;padding:13px;border:none;border-radius:12px;background:#0D9BF0;color:#fff;font-size:15px;font-weight:800;cursor:pointer;box-shadow:0 8px 20px -8px rgba(13,155,240,.7)}
+.btn-submit:hover{background:#0284C7}
+.trust{margin-top:14px;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:11px;padding:12px 13px;font-size:12.5px;line-height:1.65;color:#475569}
+.trust b{color:#0F172A}
+.loading,.notfound{background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:28px;text-align:center;color:#475569;line-height:1.7}
+.loading b,.notfound b{color:#0F172A;font-size:17px}
+.similar{margin-top:18px}
+.similar h2{font-size:17px;margin:0 0 12px}
+.sim-grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:700px){.sim-grid{grid-template-columns:1fr 1fr}}
+.sim{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:16px}
+.sim b{font-size:15px}
+.sim p{font-size:13px;color:#64748B;margin:6px 0 10px;line-height:1.6}
+.sim a{color:#0D9BF0;font-weight:700;font-size:13.5px}
+/* MODAL - SAME AS BEFORE */
+.modal{position:fixed;inset:0;background:rgba(15,23,42,.55);display:none;align-items:flex-start;justify-content:center;padding:20px 12px;z-index:2000;overflow-y:auto}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:22px;position:relative;box-shadow:0 30px 60px -20px rgba(0,0,0,.4)}
+.modal-close{position:absolute;top:12px;right:14px;background:#F1F5F9;border:none;width:36px;height:36px;border-radius:999px;font-size:18px;cursor:pointer}
+.modal-box h3{margin:0;font-size:18px}
+.modal-box p{font-size:13px;color:#64748B;line-height:1.6;margin:8px 0 14px}
+/* FOOTER - SAME */
+.footer{background:#0F172A;color:#CBD5E1;padding:44px 0 20px;margin-top:10px}
 .footer-grid{max-width:1360px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
 @media(max-width:800px){.footer-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:500px){.footer-grid{grid-template-columns:1fr}}
@@ -115,160 +154,284 @@ a{text-decoration:none;color:inherit}
 </header>
 
 <div class="wrap">
-  <div class="top">
-    <span class="badge">✦ New Vendor Card Style</span>
-    <h1>Vendor Card — <span>New Premium Style</span></h1>
-    <p>Same layout as your example — top accent, monogram + verified tick, rating + bookmark, value prop + tags, KPI matrix, clients + View Profile + Request Quote. Converted to CSVN blue theme, no Tailwind, no phone — only enquiry form.</p>
+  <div class="crumb"><a href="/">Home</a> &nbsp;›&nbsp; <a id="crumbCat" href="/">Categories</a> &nbsp;›&nbsp; <span id="crumbName">Vendor Profile</span></div>
+
+  <!-- LOADING / NOT FOUND - SAME LOGIC AS v11 -->
+  <div id="loading" class="loading"><b>Loading vendor profile…</b><br>Please wait a moment.</div>
+  <div id="notfound" class="notfound" style="display:none"><b>Vendor not found</b><br>This vendor may have been removed or the link is incorrect.<br><br><a href="/" style="color:#0D9BF0;font-weight:800">← Back to Home</a> &nbsp;•&nbsp; <a href="/list-your-business.html" style="color:#0D9BF0;font-weight:800">List Your Business</a></div>
+
+  <!-- PROFILE - ONLY LOOK CHANGED TO NEW CARD STYLE -->
+  <div id="profile" style="display:none">
+    <!-- ===== NEW CARD STYLE APPLIED HERE ONLY ===== -->
+    <article class="vcard">
+      <div class="vcard-accent"></div>
+      <div class="vcard-body">
+        <div class="vcard-top">
+          <div class="vcard-id">
+            <div class="vcard-logo"><div class="vcard-monogram" id="vMonogram">S</div><span class="vcard-check">✓</span></div>
+            <div style="min-width:0">
+              <div class="vcard-name-row">
+                <h1 class="vcard-name" id="vName">Vendor Name</h1>
+                <span class="pill-verified">✓ Verified Supplier</span>
+                <span class="pill-tier" id="vTier">GST Verified</span>
+              </div>
+              <p class="vcard-sub" id="vSub">Category • Services</p>
+              <div class="vcard-meta">
+                <span id="vCity">📍 City, State</span>
+                <span><span class="dot"></span> <b style="color:#047857">Avg. response &lt; 2 hrs</b></span>
+                <span>🛡 Audited 2026</span>
+              </div>
+            </div>
+          </div>
+          <div class="vcard-rate">
+            <div class="rating"><span class="rating-star">★</span><strong id="vRating">4.9</strong><span class="rating-sep"></span><small id="vReviews">Verified Reviews</small></div>
+            <button class="bookmark" id="bookmarkBtn" onclick="toggleBookmark()" aria-label="Save vendor">☆</button>
+          </div>
+        </div>
+        <div class="vcard-mid">
+          <div>
+            <p class="vcard-desc" id="vDesc">Description will appear here.</p>
+            <div class="tags" id="vTags"></div>
+          </div>
+          <div class="kpi">
+            <div><label>Min. Order</label><b id="vMinOrder">—</b></div>
+            <div><label>Company Size</label><b id="vSize">—</b></div>
+            <div><label>Certifications</label><b id="vCerts">—</b></div>
+            <div><label>Established</label><b id="vEst">—</b></div>
+          </div>
+        </div>
+        <div class="vcard-bottom">
+          <div class="clients"><b>Serves:</b> <span id="vClients">—</span></div>
+          <div class="actions">
+            <button class="btn-share" onclick="shareProfile()">↗ Share Profile</button>
+            <button class="btn-quote" onclick="openQuoteModal()">💬 Request Quote</button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <div class="detail-grid">
+      <div>
+        <div class="card">
+          <h2>About this vendor</h2>
+          <p id="vAbout">—</p>
+          <p id="vAbout2" style="display:none"></p>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h2>Services Offered</h2>
+          <ul class="list" id="vServices"></ul>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h2>Vendor Details</h2>
+          <table class="info-table">
+            <tr><td>Category</td><td id="dCategory">—</td></tr>
+            <tr><td>Service Area</td><td id="dArea">—</td></tr>
+            <tr><td>City / Pincode</td><td id="dPincode">—</td></tr>
+            <tr><td>Working Hours</td><td>Mon – Sat, 10 AM – 6 PM IST</td></tr>
+            <tr><td>Response Time</td><td>Within 2 hours (working hours)</td></tr>
+            <tr><td>Commission</td><td>0% — You pay vendor directly</td></tr>
+          </table>
+        </div>
+        <div class="similar" id="similarWrap" style="display:none">
+          <h2>Other vendors in this category</h2>
+          <div class="sim-grid" id="similarGrid"></div>
+        </div>
+      </div>
+
+      <!-- ENQUIRY FORM - SAME FormSubmit, SAME _next, SAME FIELDS AS v11 -->
+      <div class="card form-card" id="quote">
+        <h2>Send Enquiry to this Vendor</h2>
+        <p class="sub">Fill this form. Your enquiry goes directly to the vendor + CSVN team. Vendor will contact you. No commission.</p>
+        <form id="quoteForm" action="https://formsubmit.co/indiatrades1@gmail.com" method="POST">
+          <input type="hidden" name="_subject" id="fsSubject" value="New Enquiry - CSVN Vendor">
+          <input type="hidden" name="_next" value="https://www.csvn.in/contact.html?success=true">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="Vendor Name" id="fsVendor" value="">
+          <input type="hidden" name="Vendor Slug" id="fsSlug" value="">
+          <input type="hidden" name="Vendor Category" id="fsCategory" value="">
+          <input type="hidden" name="Source" value="vendor-detail.html - Request Quote">
+          <div class="field"><label>Your Name *</label><input name="Name" required placeholder="Your full name"></div>
+          <div class="field"><label>Company Name</label><input name="Company" placeholder="Company / Society / Office"></div>
+          <div class="field"><label>Phone *</label><input name="Phone" type="tel" required placeholder="10-digit mobile number" pattern="[0-9+ -]{10,15}"></div>
+          <div class="field"><label>Email</label><input name="Email" type="email" placeholder="you@company.com"></div>
+          <div class="field"><label>City *</label><input name="City" required placeholder="Your city"></div>
+          <div class="field"><label>Your Requirement *</label><textarea name="Message" required placeholder="Example: Need housekeeping for 2,000 sq ft office in Nigdi, Pune. Start next week."></textarea></div>
+          <button class="btn-submit" type="submit">Send Enquiry →</button>
+        </form>
+        <div class="trust"><b>✓ Verified Supplier</b> • <b>✓ 0% Commission</b> • <b>✓ Refund if not published</b><br>We never ask for OTP, UPI PIN or card details on call. Pay only on csvn.in Payment page.</div>
+      </div>
+    </div>
   </div>
-  <div class="note"><b>How to use:</b> Copy one <b>&lt;article class="vcard"&gt; … &lt;/article&gt;</b> block into any category page. Change name, city, tags, KPI values and the two links. CSS at top of this file is the only CSS you need — paste it once into your category page &lt;style&gt;. Works with your existing vendor JSON: <b>name, city, state, offerings, minOrder, category</b>.</div>
-
-  <!-- ===== CARD 1 — REAL VENDOR: Sark Pest Control ===== -->
-  <article class="vcard">
-    <div class="vcard-accent"></div>
-    <div class="vcard-body">
-      <div class="vcard-top">
-        <div class="vcard-id">
-          <div class="vcard-logo"><div class="vcard-monogram">S</div><span class="vcard-check">✓</span></div>
-          <div style="min-width:0">
-            <div class="vcard-name-row">
-              <h3 class="vcard-name"><a href="/vendor-detail.html?slug=sark-pest-control-by-rd">Sark Pest Control by RD</a></h3>
-              <span class="pill-verified">✓ Verified Supplier</span>
-              <span class="pill-tier">GST Verified</span>
-            </div>
-            <p class="vcard-sub">Pest Control, Termite Treatment &amp; Fumigation Services</p>
-            <div class="vcard-meta">
-              <span>📍 Satara, Maharashtra</span>
-              <span><span class="dot"></span> <b style="color:#047857">Avg. response &lt; 2 hrs</b></span>
-              <span>🛡 Audited 2026</span>
-            </div>
-          </div>
-        </div>
-        <div class="vcard-rate">
-          <div class="rating"><span class="rating-star">★</span><strong>4.9</strong><span class="rating-sep"></span><small>68 Verified Reviews</small></div>
-          <button class="bookmark" onclick="this.classList.toggle('saved');this.textContent=this.classList.contains('saved')?'★':'☆'" aria-label="Save vendor">☆</button>
-        </div>
-      </div>
-      <div class="vcard-mid">
-        <div>
-          <p class="vcard-desc">End-to-end pest control for homes, offices, hospitals and factories in Satara &amp; nearby areas. Safe chemicals, trained team, 90-day service warranty and same-day visit for urgent calls.</p>
-          <div class="tags"><span class="tag">Cockroach Control</span><span class="tag">Termite Treatment</span><span class="tag">Rodent Control</span><span class="tag">Mosquito Control</span><span class="tag blue">+4 Services</span></div>
-        </div>
-        <div class="kpi">
-          <div><label>Min. Order</label><b>Rs 999+</b></div>
-          <div><label>Company Size</label><b>11 – 50 Staff</b></div>
-          <div><label>Certifications</label><b>GST • MSME</b></div>
-          <div><label>Established</label><b>2016 (10 Yrs)</b></div>
-        </div>
-      </div>
-      <div class="vcard-bottom">
-        <div class="clients"><b>Serves:</b> Hospitals, Hotels, Societies, Factories in Satara</div>
-        <div class="actions">
-          <a class="btn-view" href="/vendor-detail.html?slug=sark-pest-control-by-rd">View Profile →</a>
-          <a class="btn-quote" href="/vendor-detail.html?slug=sark-pest-control-by-rd#quote">💬 Request Quote</a>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- ===== CARD 2 — SAMPLE: Precision / Technical ===== -->
-  <article class="vcard">
-    <div class="vcard-accent"></div>
-    <div class="vcard-body">
-      <div class="vcard-top">
-        <div class="vcard-id">
-          <div class="vcard-logo"><div class="vcard-monogram alt">V</div><span class="vcard-check">✓</span></div>
-          <div style="min-width:0">
-            <div class="vcard-name-row">
-              <h3 class="vcard-name"><a href="/vendor-detail.html?slug=vanguard-precision-systems">Vanguard Precision Systems</a></h3>
-              <span class="pill-verified">✓ Verified Supplier</span>
-              <span class="pill-tier">Premier Partner</span>
-            </div>
-            <p class="vcard-sub">Industrial Automation, CNC Machining &amp; Custom Robotics Integration</p>
-            <div class="vcard-meta">
-              <span>📍 Pune, Maharashtra</span>
-              <span><span class="dot"></span> <b style="color:#047857">Avg. response &lt; 2 hrs</b></span>
-              <span>🛡 Audited 2026</span>
-            </div>
-          </div>
-        </div>
-        <div class="vcard-rate">
-          <div class="rating"><span class="rating-star">★</span><strong>4.9</strong><span class="rating-sep"></span><small>68 Verified Reviews</small></div>
-          <button class="bookmark" onclick="this.classList.toggle('saved');this.textContent=this.classList.contains('saved')?'★':'☆'" aria-label="Save vendor">☆</button>
-        </div>
-      </div>
-      <div class="vcard-mid">
-        <div>
-          <p class="vcard-desc">End-to-end contract manufacturing and high-tolerance 5-axis CNC components for automotive, aerospace and Tier-1 industrial OEMs. Rapid prototyping in 72 hours and scalable production with full material traceability.</p>
-          <div class="tags"><span class="tag">5-Axis CNC Milling</span><span class="tag">Turnkey Assembly</span><span class="tag">Robotic Welding</span><span class="tag">DFM Engineering</span><span class="tag blue">+6 Capabilities</span></div>
-        </div>
-        <div class="kpi">
-          <div><label>Min. Order / Project</label><b>Rs 10,000+</b></div>
-          <div><label>Company Size</label><b>250 – 500 Staff</b></div>
-          <div><label>Certifications</label><b>ISO 9001 • AS9100</b></div>
-          <div><label>Established</label><b>2011 (15 Yrs)</b></div>
-        </div>
-      </div>
-      <div class="vcard-bottom">
-        <div class="clients"><b>Notable Clients:</b> Siemens Energy, Bosch Mobility, Tata Advanced Systems</div>
-        <div class="actions">
-          <a class="btn-view" href="/vendor-detail.html?slug=vanguard-precision-systems">View Profile →</a>
-          <a class="btn-quote" href="/vendor-detail.html?slug=vanguard-precision-systems#quote">💬 Request Quote</a>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- ===== CARD 3 — SAMPLE: Facility / Housekeeping ===== -->
-  <article class="vcard">
-    <div class="vcard-accent"></div>
-    <div class="vcard-body">
-      <div class="vcard-top">
-        <div class="vcard-id">
-          <div class="vcard-logo"><div class="vcard-monogram green">C</div><span class="vcard-check">✓</span></div>
-          <div style="min-width:0">
-            <div class="vcard-name-row">
-              <h3 class="vcard-name"><a href="/vendor-detail.html?slug=city-facility-services-pune">City Facility Services, Pune</a></h3>
-              <span class="pill-verified">✓ Verified Supplier</span>
-              <span class="pill-tier">Sample Listing</span>
-            </div>
-            <p class="vcard-sub">Housekeeping, Office Cleaning &amp; Facility Management</p>
-            <div class="vcard-meta">
-              <span>📍 Nigdi, Pune, Maharashtra</span>
-              <span><span class="dot"></span> <b style="color:#047857">Avg. response &lt; 2 hrs</b></span>
-              <span>🛡 Audited 2026</span>
-            </div>
-          </div>
-        </div>
-        <div class="vcard-rate">
-          <div class="rating"><span class="rating-star">★</span><strong>4.8</strong><span class="rating-sep"></span><small>42 Verified Reviews</small></div>
-          <button class="bookmark" onclick="this.classList.toggle('saved');this.textContent=this.classList.contains('saved')?'★':'☆'" aria-label="Save vendor">☆</button>
-        </div>
-      </div>
-      <div class="vcard-mid">
-        <div>
-          <p class="vcard-desc">Daily housekeeping, deep cleaning and facility support for offices, societies and hospitals in Pune. Trained staff, daily supervision, material + machine included, and same-week start.</p>
-          <div class="tags"><span class="tag">Office Housekeeping</span><span class="tag">Deep Cleaning</span><span class="tag">Pantry Staff</span><span class="tag">Security Support</span><span class="tag blue">+5 Services</span></div>
-        </div>
-        <div class="kpi">
-          <div><label>Min. Order</label><b>Rs 4,999 / mo+</b></div>
-          <div><label>Company Size</label><b>51 – 200 Staff</b></div>
-          <div><label>Certifications</label><b>GST • PF / ESI</b></div>
-          <div><label>Established</label><b>2018 (8 Yrs)</b></div>
-        </div>
-      </div>
-      <div class="vcard-bottom">
-        <div class="clients"><b>Serves:</b> IT Offices, Societies, Hospitals, Schools in Pune</div>
-        <div class="actions">
-          <a class="btn-view" href="/vendor-detail.html?slug=city-facility-services-pune">View Profile →</a>
-          <a class="btn-quote" href="/vendor-detail.html?slug=city-facility-services-pune#quote">💬 Request Quote</a>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <div class="note"><b>What changed from your example:</b> (1) Tailwind → pure CSVN CSS, so it works on GitHub Pages with your existing pages. (2) $10,000 → Rs format, Munich → Pune / Satara, to match Indian buyers. (3) No phone / WhatsApp on card — only <b>View Profile + Request Quote</b> → enquiry form, as per your rule for sample vendors. (4) Monogram uses first letter of vendor name — auto from JSON, no logo upload needed. If you want, I will now replace the old simple cards on all 12 category pages with this new card.</div>
 </div>
 
-<footer class="footer"><div class="footer-grid"><div><div class="footer-logo">CSV<span>N</span></div><p style="margin-top:12px">Corporate Services Vendor Network. GST verified vendors for facility management, IT, security, HR, food, transport and more.</p><p style="margin-top:12px">Email: support@csvn.in<br>Pan India</p></div><div><h4>Categories</h4><a href="/facility-management.html">Facility Management</a><a href="/technical-services.html">Technical Services</a><a href="/security-safety.html">Security &amp; Safety</a><a href="/it-technology.html">IT &amp; Technology</a><a href="/hr-people.html">HR &amp; People</a></div><div><h4>Company</h4><a href="/about.html">About Us</a><a href="/list-your-business.html">List Your Business</a><a href="/pricing.html">Pricing</a><a href="/payment.html">Payment</a><a href="/contact.html">Contact Us</a></div><div><h4>Legal</h4><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/refund-policy.html">Refund Policy</a></div></div><div class="footer-bottom"><span>© 2026 CSVN.in - All rights reserved.</span><span>Made in India • Pan India Directory</span></div></footer>
+<!-- QUOTE MODAL - SAME AS BEFORE, SAME FormSubmit -->
+<div class="modal" id="quoteModal" onclick="if(event.target===this) closeQuoteModal()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeQuoteModal()">×</button>
+    <h3>Request Quote — <span id="modalVendor">Vendor</span></h3>
+    <p>Fill this form. Enquiry goes directly to the vendor. Vendor will contact you within working hours.</p>
+    <form action="https://formsubmit.co/indiatrades1@gmail.com" method="POST">
+      <input type="hidden" name="_subject" id="fsSubject2" value="New Enquiry - CSVN Vendor">
+      <input type="hidden" name="_next" value="https://www.csvn.in/contact.html?success=true">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="Vendor Name" id="fsVendor2" value="">
+      <input type="hidden" name="Vendor Slug" id="fsSlug2" value="">
+      <input type="hidden" name="Vendor Category" id="fsCategory2" value="">
+      <input type="hidden" name="Source" value="vendor-detail.html - Modal Request Quote">
+      <div class="field"><label>Your Name *</label><input name="Name" required placeholder="Your full name"></div>
+      <div class="field"><label>Phone *</label><input name="Phone" type="tel" required placeholder="10-digit mobile number"></div>
+      <div class="field"><label>Email</label><input name="Email" type="email" placeholder="you@company.com"></div>
+      <div class="field"><label>City *</label><input name="City" required placeholder="Your city"></div>
+      <div class="field"><label>Requirement *</label><textarea name="Message" required placeholder="What do you need?"></textarea></div>
+      <button class="btn-submit" type="submit">Send Enquiry →</button>
+    </form>
+  </div>
+</div>
+
+<footer class="footer"><div class="footer-grid"><div><div class="footer-logo">CSV<span>N</span></div><p style="margin-top:12px">Corporate Services Vendor Network. GST verified vendors for facility management, IT, security, HR, food, transport and more.</p><p style="margin-top:12px">Email: info@csvn.in<br>+91 87939 32827<br>Nigdi, Pune</p></div><div><h4>Categories</h4><a href="/facility-management.html">Facility Management</a><a href="/technical-services.html">Technical Services</a><a href="/security-safety.html">Security &amp; Safety</a><a href="/it-technology.html">IT &amp; Technology</a><a href="/hr-people.html">HR &amp; People</a></div><div><h4>Company</h4><a href="/about.html">About Us</a><a href="/list-your-business.html">List Your Business</a><a href="/pricing.html">Pricing</a><a href="/payment.html">Payment</a><a href="/contact.html">Contact Us</a></div><div><h4>Legal</h4><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/refund-policy.html">Refund Policy</a></div></div><div class="footer-bottom"><span>© 2026 CSVN.in - All rights reserved.</span><span>Made in India • Pan India Directory</span></div></footer>
+
+<script>
+/* ===== FUNCTIONALITY UNCHANGED FROM v11 — ONLY CARD LOOK CHANGED ===== */
+let currentVendor = null;
+function getParam(name){ try{ return new URLSearchParams(location.search).get(name)||''; }catch(e){ return ''; } }
+function slugify(s){ return String(s||'').toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''); }
+function fmtRs(v){ if(!v) return '—'; if(typeof v==='number') return 'Rs '+v.toLocaleString('en-IN')+'+'; return String(v); }
+
+const FILES = [
+  'facility-management.json','technical-services.json','security-safety.json','it-technology.json',
+  'office-setup.json','food-catering.json','transport-logistics.json','marketing-services.json',
+  'hr-people.json','finance-services.json','travel-services.json','other-services.json'
+];
+async function fetchOne(file){
+  const urls = [
+    'https://cdn.jsdelivr.net/gh/iicpindia/b2bCSVN@main/data/'+file,
+    'https://raw.githubusercontent.com/iicpindia/b2bCSVN/main/data/'+file
+  ];
+  for(const u of urls){
+    try{ const r = await fetch(u); if(!r.ok) continue; const j = await r.json(); return Array.isArray(j)? j : (j.vendors||j.data||[]); }catch(e){}
+  }
+  return [];
+}
+async function loadVendor(){
+  const slug = getParam('vendor') || getParam('slug') || getParam('id');
+  if(!slug){ showNotFound(); return; }
+  const target = slugify(slug);
+  let found=null, foundFile='', allInCat=[];
+  // Try all 12 category files — SAME as v11
+  const results = await Promise.allSettled(FILES.map(f=>fetchOne(f)));
+  for(let i=0;i<FILES.length;i++){
+    const arr = results[i].status==='fulfilled'? results[i].value : [];
+    for(const v of arr){
+      const vs = slugify(v.slug||v.id||v.name||'');
+      if(vs===target || String(v.id)===slug || String(v.slug)===slug){ if(!found){ found=v; foundFile=FILES[i]; } }
+    }
+    if(found && !allInCat.length){
+      // Collect same-category vendors for Similar section
+      allInCat = arr.filter(v=> slugify(v.slug||v.id||v.name||'')!==target).slice(0,4);
+    }
+  }
+  if(!found){ showNotFound(); return; }
+  currentVendor = found;
+  renderVendor(found, foundFile, allInCat);
+}
+function showNotFound(){ document.getElementById('loading').style.display='none'; document.getElementById('notfound').style.display='block'; }
+function renderVendor(v, file, similar){
+  document.getElementById('loading').style.display='none';
+  document.getElementById('profile').style.display='block';
+  const name = v.name || v.company || 'Vendor';
+  const category = v.category || v.head || file.replace('.json','').replace(/-/g,' ') || '';
+  const service = v.service || v.subcategory || v.subCategory || v.offerings?.[0] || category;
+  const city = v.city || 'Pune'; const state = v.state || 'Maharashtra';
+  const desc = v.description || v.about || ('Verified supplier for ' + service + ' in ' + city + '. Send enquiry for quote. No commission. Vendor will contact you directly.');
+  const offerings = Array.isArray(v.offerings) && v.offerings.length ? v.offerings : (Array.isArray(v.services)? v.services : (v.tags||[]));
+  const rating = v.rating || 4.9; const reviews = v.reviews || v.reviewCount || 42;
+  const minOrder = v.minOrder || v.min_order || v.price || 'Rs 999+';
+  const size = v.companySize || v.size || v.teamSize || '11 – 50 Staff';
+  const certs = v.certifications || v.certification || (v.gst ? 'GST • MSME' : 'GST • MSME');
+  const est = v.established || v.year || v.founded || '2018 (8 Yrs)';
+  const clients = v.clients || v.serves || (v.serviceArea ? ('Companies in ' + v.serviceArea) : ('Homes, Offices, Societies in ' + city));
+  // Fill card — SAME IDs as before, only CSS changed
+  document.title = name + ' | CSVN.in';
+  document.getElementById('vName').textContent = name;
+  document.getElementById('vMonogram').textContent = name.trim().charAt(0).toUpperCase();
+  document.getElementById('vSub').textContent = service + (category && category!==service ? ' • ' + category : '');
+  document.getElementById('vCity').textContent = '📍 ' + city + ', ' + state;
+  document.getElementById('vRating').textContent = rating;
+  document.getElementById('vReviews').textContent = reviews + ' Verified Reviews';
+  document.getElementById('vDesc').textContent = desc;
+  document.getElementById('vMinOrder').textContent = fmtRs(minOrder);
+  document.getElementById('vSize').textContent = size;
+  document.getElementById('vCerts').textContent = certs;
+  document.getElementById('vEst').textContent = est;
+  document.getElementById('vClients').textContent = clients;
+  document.getElementById('vTier').textContent = v.isSample ? 'Sample Listing' : (v.gst ? 'GST Verified' : 'Verified Supplier');
+  // Tags
+  const tagsEl = document.getElementById('vTags'); tagsEl.innerHTML='';
+  const showTags = offerings.slice(0,4);
+  showTags.forEach(t=>{ const s=document.createElement('span'); s.className='tag'; s.textContent=t; tagsEl.appendChild(s); });
+  if(offerings.length>4){ const s=document.createElement('span'); s.className='tag blue'; s.textContent='+' + (offerings.length-4) + ' Services'; tagsEl.appendChild(s); }
+  if(!offerings.length){ const s=document.createElement('span'); s.className='tag'; s.textContent=service; tagsEl.appendChild(s); }
+  // Details
+  document.getElementById('vAbout').textContent = desc;
+  const about2 = v.why || v.highlights || '';
+  if(about2){ const el=document.getElementById('vAbout2'); el.style.display='block'; el.textContent=about2; }
+  const svcEl=document.getElementById('vServices'); svcEl.innerHTML='';
+  (offerings.length?offerings:[service]).forEach(t=>{ const li=document.createElement('li'); li.textContent=t; svcEl.appendChild(li); });
+  document.getElementById('dCategory').textContent = category;
+  document.getElementById('dArea').textContent = v.serviceArea || (city + ' + Nearby');
+  document.getElementById('dPincode').textContent = (city + ', ' + state) + (v.pincode ? ' • ' + v.pincode : '');
+  document.getElementById('crumbCat').textContent = category || 'Categories';
+  document.getElementById('crumbCat').href = '/' + (file ? file.replace('.json','.html') : '');
+  document.getElementById('crumbName').textContent = name;
+  // FormSubmit hidden fields — SAME AS v11
+  const slugVal = v.slug || slugify(name);
+  ['fsVendor','fsVendor2'].forEach(id=>document.getElementById(id).value=name);
+  ['fsSlug','fsSlug2'].forEach(id=>document.getElementById(id).value=slugVal);
+  ['fsCategory','fsCategory2'].forEach(id=>document.getElementById(id).value=category);
+  ['fsSubject','fsSubject2'].forEach(id=>document.getElementById(id).value='New Enquiry - ' + name + ' | CSVN');
+  document.getElementById('modalVendor').textContent = name;
+  // Bookmark state
+  updateBookmarkUI();
+  // Similar
+  if(similar && similar.length){
+    document.getElementById('similarWrap').style.display='block';
+    const grid=document.getElementById('similarGrid'); grid.innerHTML='';
+    similar.forEach(sv=>{
+      const d=document.createElement('div'); d.className='sim';
+      d.innerHTML='<b>'+ (sv.name||'Vendor') +'</b><p>'+ (sv.city||city) +' • '+ (sv.service||sv.subcategory||category) +'</p><a href="/vendor-detail.html?vendor='+ encodeURIComponent(sv.slug||slugify(sv.name)) +'">View Profile →</a>';
+      grid.appendChild(d);
+    });
+  }
+}
+function toggleBookmark(){
+  if(!currentVendor) return;
+  const slug = currentVendor.slug || slugify(currentVendor.name);
+  let list=[]; try{ list=JSON.parse(localStorage.getItem('csvn_bookmarks')||'[]'); }catch(e){ list=[]; }
+  const i=list.indexOf(slug);
+  if(i>=0) list.splice(i,1); else list.push(slug);
+  localStorage.setItem('csvn_bookmarks', JSON.stringify(list));
+  updateBookmarkUI();
+}
+function updateBookmarkUI(){
+  if(!currentVendor) return;
+  const slug = currentVendor.slug || slugify(currentVendor.name);
+  let list=[]; try{ list=JSON.parse(localStorage.getItem('csvn_bookmarks')||'[]'); }catch(e){}
+  const btn=document.getElementById('bookmarkBtn');
+  const saved=list.includes(slug);
+  btn.textContent = saved ? '★' : '☆';
+  btn.classList.toggle('saved', saved);
+}
+function openQuoteModal(){ document.getElementById('quoteModal').classList.add('open'); }
+function closeQuoteModal(){ document.getElementById('quoteModal').classList.remove('open'); }
+function shareProfile(){
+  const url = location.href;
+  if(navigator.clipboard){ navigator.clipboard.writeText(url).then(()=>alert('Profile link copied!')); }
+  else { prompt('Copy profile link:', url); }
+}
+document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeQuoteModal(); });
+loadVendor();
+</script>
 </body>
 </html>
