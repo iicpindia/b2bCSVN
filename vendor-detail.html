@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vendor Profile | CSVN.in</title>
 <meta name="description" content="Verified vendor profile on CSVN.in — View profile and Request Quote. Zero commission.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box} body{margin:0;font-family:'Plus Jakarta Sans','Inter',system-ui,sans-serif;background:#F8FAFC;color:#0F172A;-webkit-font-smoothing:antialiased}
@@ -72,17 +73,39 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
 .kpi div{background:#fff;border:1px solid #F1F5F9;border-radius:10px;padding:9px 10px}
 .kpi label{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#94A3B8}
 .kpi b{display:block;font-size:14px;margin-top:3px}
+/* vcard-bottom ALWAYS column — no squeeze, perfectly aligned */
 .vcard-bottom{margin-top:22px;padding-top:16px;border-top:1px solid #F1F5F9;display:flex;flex-direction:column;gap:12px}
 .clients{font-size:12.5px;color:#64748B;line-height:1.6;width:100%}
 .clients b{color:#334155}
-.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;margin-top:2px}
-.btn-share{height:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 16px;border-radius:12px;font-size:14px;font-weight:700;color:#334155;background:#fff;border:1px solid #CBD5E1;cursor:pointer;box-sizing:border-box;line-height:1}
+/* CTA GRID — Grid, equal width, equal height 44px, FA icons, NO emojis */
+.cta-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;width:100%}
+@media(max-width:900px){.cta-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.cta-grid{grid-template-columns:repeat(2,1fr)} .cta-grid .cta-cat{grid-column:span 2}}
+.cta-btn{height:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0 10px;border-radius:12px;font-size:13.5px;font-weight:800;white-space:nowrap;border:1px solid transparent;box-sizing:border-box;line-height:1}
+.cta-btn i{font-size:14px}
+.cta-wa{background:#25D366;color:#fff}
+.cta-wa:hover{background:#1FB857}
+.cta-call{background:#0D9BF0;color:#fff}
+.cta-call:hover{background:#0284C7}
+.cta-email{background:#fff;color:#0F172A;border-color:#CBD5E1}
+.cta-email:hover{background:#F8FAFC}
+.cta-web{background:#fff;color:#0F172A;border-color:#CBD5E1}
+.cta-web:hover{background:#F8FAFC}
+.cta-cat{background:#0F172A;color:#fff}
+.cta-cat:hover{background:#1E293B}
+.cta-note{font-size:12px;color:#64748B;margin-top:2px}
+/* Share + Request Quote — equal width, same height */
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
+.btn-share{height:44px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 16px;border-radius:12px;font-size:14px;font-weight:700;color:#334155;background:#fff;border:1px solid #CBD5E1;cursor:pointer;box-sizing:border-box}
 .btn-share:hover{background:#F8FAFC;border-color:#94A3B8}
-.btn-quote{height:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0 20px;border-radius:12px;font-size:14px;font-weight:800;color:#fff;background:#0D9BF0;border:1px solid #0D9BF0;box-shadow:0 8px 20px -8px rgba(13,155,240,.7);white-space:nowrap;cursor:pointer;box-sizing:border-box;line-height:1}
+.btn-quote{height:44px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0 20px;border-radius:12px;font-size:14px;font-weight:800;color:#fff;background:#0D9BF0;border:1px solid #0D9BF0;box-shadow:0 8px 20px -8px rgba(13,155,240,.7);white-space:nowrap;cursor:pointer;box-sizing:border-box}
 .btn-quote:hover{background:#0284C7}
-.btn-catalogue-cta{height:44px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0 18px;border-radius:12px;font-size:14px;font-weight:800;color:#fff;background:#0F172A;border:1px solid #0F172A;white-space:nowrap;cursor:pointer}
-.btn-catalogue-cta:hover{background:#1E293B}
-/* Share + Quote stay equal width on all screens */
+/* CATALOGUE BAR */
+.catalogue-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:14px;padding:14px 16px}
+.catalogue-bar b{font-size:14px}
+.catalogue-bar span{font-size:12.5px;color:#475569;display:block;margin-top:2px}
+.btn-catalogue{height:42px;display:inline-flex;align-items:center;justify-content:center;gap:7px;background:#0F172A;color:#fff;font-weight:800;font-size:13.5px;padding:0 16px;border-radius:11px;white-space:nowrap;box-sizing:border-box}
+.btn-catalogue-outline{height:42px;display:inline-flex;align-items:center;justify-content:center;gap:7px;background:#fff;color:#0F172A;font-weight:700;font-size:13.5px;padding:0 16px;border-radius:11px;border:1px solid #CBD5E1;white-space:nowrap;cursor:pointer;box-sizing:border-box}
 /* DETAIL LAYOUT - SAME AS BEFORE, ONLY SPACING */
 .detail-grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:18px}
 @media(min-width:900px){.detail-grid{grid-template-columns:7fr 5fr;align-items:start}}
@@ -142,31 +165,24 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
 .footer-logo span{color:#38B6FF}
 .footer-bottom{max-width:1360px;margin:28px auto 0;padding:18px 20px 0;border-top:1px solid #1E293B;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#64748B}
 
-/* CATALOGUE BAR - NEW LOOK ONLY, uses existing catalogueLinks field from JSON */
-.catalogue-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:14px;padding:14px 16px}
-.catalogue-bar b{font-size:14px}
-.catalogue-bar span{font-size:12.5px;color:#475569;display:block;margin-top:2px}
-.btn-catalogue{height:42px;display:inline-flex;align-items:center;justify-content:center;gap:7px;background:#0F172A;color:#fff;font-weight:800;font-size:13.5px;padding:0 16px;border-radius:11px;white-space:nowrap;box-sizing:border-box}
-.btn-catalogue:hover{background:#1E293B}
-.btn-catalogue-outline{height:42px;display:inline-flex;align-items:center;justify-content:center;gap:7px;background:#fff;color:#0F172A;font-weight:700;font-size:13.5px;padding:0 16px;border-radius:11px;border:1px solid #CBD5E1;white-space:nowrap;cursor:pointer;box-sizing:border-box}
-
-/* CTA BUTTONS — WhatsApp / Call / Email / Website / Catalogue — number NOT shown as text, only button */
-/* CTA — POLISHED & ALIGNED: Grid, equal width, equal height 44px, theme matched */
-.cta-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:2px;width:100%}
-@media(max-width:900px){.cta-grid{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:560px){.cta-grid{grid-template-columns:repeat(2,1fr)} .cta-grid .cta-cat{grid-column:span 2}}
-.cta-btn{height:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0 10px;border-radius:12px;font-size:13.5px;font-weight:800;white-space:nowrap;border:1px solid transparent;box-sizing:border-box;line-height:1}
-.cta-wa{background:#25D366;color:#fff}
-.cta-wa:hover{background:#1FB857}
-.cta-call{background:#0D9BF0;color:#fff}
-.cta-call:hover{background:#0284C7}
-.cta-email{background:#fff;color:#0F172A;border-color:#CBD5E1}
-.cta-email:hover{background:#F8FAFC}
-.cta-web{background:#fff;color:#0F172A;border-color:#CBD5E1}
-.cta-web:hover{background:#F8FAFC}
-.cta-cat{background:#0F172A;color:#fff}
-.cta-cat:hover{background:#1E293B}
-.cta-note{font-size:12px;color:#64748B;margin-top:8px}
+/* CONTACT SQUARE — like Vendor Details square, FA icons, NO emojis */
+.contact-table td:first-child{width:42%}
+.contact-table td:first-child i{width:22px;text-align:center;color:#0D9BF0;font-size:14px}
+.contact-table td:first-child i.fa-whatsapp{color:#25D366}
+.contact-table td:first-child i.fa-phone{color:#0D9BF0}
+.contact-table td:first-child i.fa-envelope{color:#475569}
+.contact-table td:first-child i.fa-globe{color:#0F172A}
+.contact-table td:first-child i.fa-file-pdf{color:#DC2626}
+.mini-cta{display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:9px;font-size:13px;font-weight:700;white-space:nowrap}
+.mini-cta.wa{background:#25D366;color:#fff}
+.mini-cta.call{background:#0D9BF0;color:#fff}
+.mini-cta.email{background:#EFF6FF;color:#0369A1;border:1px solid #BFDBFE}
+.mini-cta.web{background:#F1F5F9;color:#0F172A;border:1px solid #E2E8F0}
+.mini-cta.cat{background:#0F172A;color:#fff}
+.mini-cta:hover{opacity:.92}
+.cta-btn i{font-size:14px}
+.cta-btn .fa-whatsapp{color:#fff}
+.btn-share i,.btn-quote i{font-size:14px}
 </style>
 </head>
 <body>
@@ -204,9 +220,9 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
               </div>
               <p class="vcard-sub" id="vSub">Category • Services</p>
               <div class="vcard-meta">
-                <span id="vCity">📍 City, State</span>
+                <span id="vCity"><i class="fa-solid fa-location-dot" style="color:#0D9BF0"></i> City, State</span>
                 <span><span class="dot"></span> <b style="color:#047857">Avg. response &lt; 2 hrs</b></span>
-                <span>🛡 Audited 2026</span>
+                <span><i class="fa-solid fa-shield-halved" style="color:#059669"></i> Audited 2026</span>
               </div>
             </div>
           </div>
@@ -227,30 +243,30 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
             <div><label>Established</label><b id="vEst">—</b></div>
           </div>
         </div>
-                <div class="vcard-bottom">
+        <div class="vcard-bottom">
           <div class="clients"><b>Serves:</b> <span id="vClients">—</span></div>
-          <!-- CTA BUTTONS: WhatsApp / Call / Email / Website / Catalogue — NO number shown as text, only button -->
+          <!-- CTA: WhatsApp / Call / Email / Website / Catalogue — FA icons, NO emojis, NO number as text -->
           <div class="cta-grid" id="ctaGrid">
-            <a class="cta-btn cta-wa" id="ctaWhatsApp" href="#" target="_blank" rel="noopener">💬 WhatsApp</a>
-            <a class="cta-btn cta-call" id="ctaCall" href="#">📞 Call</a>
-            <a class="cta-btn cta-email" id="ctaEmail" href="#">✉️ Email</a>
-            <a class="cta-btn cta-web" id="ctaWebsite" href="#" target="_blank" rel="noopener">🌐 Website</a>
-            <button class="cta-btn cta-cat" id="ctaCatalogueBtn" onclick="handleCtaCatalogue()">📄 Catalogue</button>
+            <a class="cta-btn cta-wa" id="ctaWhatsApp" href="#" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a class="cta-btn cta-call" id="ctaCall" href="#"><i class="fa-solid fa-phone"></i> Call</a>
+            <a class="cta-btn cta-email" id="ctaEmail" href="#"><i class="fa-solid fa-envelope"></i> Email</a>
+            <a class="cta-btn cta-web" id="ctaWebsite" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i> Website</a>
+            <button class="cta-btn cta-cat" id="ctaCatalogueBtn" onclick="handleCtaCatalogue()"><i class="fa-solid fa-file-pdf"></i> Catalogue</button>
           </div>
           <div class="cta-note" id="ctaNote" style="display:none">Direct contact on request for this listing — please send enquiry, vendor will share details.</div>
-          <div class="actions" style="margin-top:12px">
-            <button class="btn-share" onclick="shareProfile()">↗ Share Profile</button>
-            <button class="btn-quote" onclick="openQuoteModal()">💬 Request Quote</button>
+          <div class="actions">
+            <button class="btn-share" onclick="shareProfile()"><i class="fa-solid fa-share-nodes"></i> Share Profile</button>
+            <button class="btn-quote" onclick="openQuoteModal()"><i class="fa-solid fa-paper-plane"></i> Request Quote</button>
           </div>
         </div>
       </div>
     </article>
 
-    <!-- ===== CATALOGUE — uses vendor.catalogueLinks from JSON. If no catalogue, shows 'On Request' ===== -->
+    <!-- CATALOGUE BAR — uses vendor.catalogueLinks -->
     <div class="catalogue-bar" id="catalogueBar">
-      <div><b>📄 Vendor Catalogue</b><span id="catalogueText">Catalogue available on request — send enquiry and vendor will share full catalogue.</span></div>
+      <div><b><i class="fa-solid fa-file-pdf"></i> Vendor Catalogue</b><span id="catalogueText">Catalogue available on request — send enquiry and vendor will share full catalogue.</span></div>
       <div style="display:flex;gap:10px;flex-wrap:wrap" id="catalogueBtns">
-        <button class="btn-catalogue-outline" onclick="openQuoteModal()">Request Catalogue via Enquiry →</button>
+        <button class="btn-catalogue-outline" onclick="openQuoteModal()">Request Catalogue via Enquiry <i class="fa-solid fa-arrow-right"></i></button>
       </div>
     </div>
 
@@ -278,6 +294,19 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
             <tr><td>Commission</td><td>0% — You pay vendor directly</td></tr>
           </table>
         </div>
+
+        <div class="card" style="margin-top:18px" id="contactSquare">
+          <h2><i class="fa-solid fa-address-book" style="color:#0D9BF0"></i> &nbsp;Contact Vendor</h2>
+          <table class="info-table contact-table">
+            <tr id="rowWhatsApp"><td><i class="fa-brands fa-whatsapp"></i> WhatsApp</td><td><a class="mini-cta wa" id="contactWhatsApp" href="#" target="_blank" rel="noopener">Chat on WhatsApp <i class="fa-solid fa-arrow-right"></i></a></td></tr>
+            <tr id="rowCall"><td><i class="fa-solid fa-phone"></i> Call</td><td><a class="mini-cta call" id="contactCall" href="#">Call Now <i class="fa-solid fa-arrow-right"></i></a></td></tr>
+            <tr id="rowEmail"><td><i class="fa-solid fa-envelope"></i> Email</td><td><a class="mini-cta email" id="contactEmail" href="#">Send Email <i class="fa-solid fa-arrow-right"></i></a></td></tr>
+            <tr id="rowWebsite"><td><i class="fa-solid fa-globe"></i> Website</td><td><a class="mini-cta web" id="contactWebsite" href="#" target="_blank" rel="noopener">Visit Website <i class="fa-solid fa-arrow-right"></i></a></td></tr>
+            <tr id="rowCatalogue"><td><i class="fa-solid fa-file-pdf"></i> Catalogue</td><td><a class="mini-cta cat" id="contactCatalogue" href="#" target="_blank" rel="noopener">Download Catalogue <i class="fa-solid fa-arrow-right"></i></a></td></tr>
+          </table>
+          <p id="contactNote" style="display:none;font-size:13px;color:#64748B;line-height:1.6;margin:12px 0 0">Direct contact on request for this listing — please send enquiry below, vendor will share details.</p>
+        </div>
+
         <div class="similar" id="similarWrap" style="display:none">
           <h2>Other vendors in this category</h2>
           <div class="sim-grid" id="similarGrid"></div>
@@ -303,7 +332,7 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
           <div class="field"><label>Email</label><input name="Email" type="email" placeholder="you@company.com"></div>
           <div class="field"><label>City *</label><input name="City" required placeholder="Your city"></div>
           <div class="field"><label>Your Requirement *</label><textarea name="Message" required placeholder="Example: Need housekeeping for 2,000 sq ft office in Nigdi, Pune. Start next week."></textarea></div>
-          <button class="btn-submit" type="submit">Send Enquiry →</button>
+          <button class="btn-submit" type="submit">Send Enquiry <i class="fa-solid fa-arrow-right"></i></button>
         </form>
         <div class="trust"><b>✓ Verified Supplier</b> • <b>✓ 0% Commission</b> • <b>✓ Refund if not published</b><br>We never ask for OTP, UPI PIN or card details on call. Pay only on csvn.in Payment page.</div>
       </div>
@@ -331,7 +360,7 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
       <div class="field"><label>Email</label><input name="Email" type="email" placeholder="you@company.com"></div>
       <div class="field"><label>City *</label><input name="City" required placeholder="Your city"></div>
       <div class="field"><label>Requirement *</label><textarea name="Message" required placeholder="What do you need?"></textarea></div>
-      <button class="btn-submit" type="submit">Send Enquiry →</button>
+      <button class="btn-submit" type="submit">Send Enquiry <i class="fa-solid fa-arrow-right"></i></button>
     </form>
   </div>
 </div>
@@ -339,7 +368,7 @@ a{text-decoration:none;color:inherit} button{font-family:inherit}
 <footer class="footer"><div class="footer-grid"><div><div class="footer-logo">CSV<span>N</span></div><p style="margin-top:12px">Corporate Services Vendor Network. GST verified vendors for facility management, IT, security, HR, food, transport and more.</p><p style="margin-top:12px">Email: info@csvn.in<br>+91 87939 32827<br>Nigdi, Pune</p></div><div><h4>Categories</h4><a href="/facility-management.html">Facility Management</a><a href="/technical-services.html">Technical Services</a><a href="/security-safety.html">Security &amp; Safety</a><a href="/it-technology.html">IT &amp; Technology</a><a href="/hr-people.html">HR &amp; People</a></div><div><h4>Company</h4><a href="/about.html">About Us</a><a href="/list-your-business.html">List Your Business</a><a href="/pricing.html">Pricing</a><a href="/payment.html">Payment</a><a href="/contact.html">Contact Us</a></div><div><h4>Legal</h4><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/refund-policy.html">Refund Policy</a></div></div><div class="footer-bottom"><span>© 2026 CSVN.in - All rights reserved.</span><span>Made in India • Pan India Directory</span></div></footer>
 
 <script>
-/* ===== FUNCTIONALITY UNCHANGED FROM v11 — v12 adds Catalogue display only (catalogueLinks field) — ONLY CARD LOOK CHANGED ===== */
+/* ===== FUNCTIONALITY UNCHANGED FROM v11 — ONLY CARD LOOK CHANGED ===== */
 let currentVendor = null;
 function getParam(name){ try{ return new URLSearchParams(location.search).get(name)||''; }catch(e){ return ''; } }
 function slugify(s){ return String(s||'').toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''); }
@@ -448,78 +477,76 @@ function renderVendor(v, file, similar){
     const grid=document.getElementById('similarGrid'); grid.innerHTML='';
     similar.forEach(sv=>{
       const d=document.createElement('div'); d.className='sim';
-      d.innerHTML='<b>'+ (sv.name||'Vendor') +'</b><p>'+ (sv.city||city) +' • '+ (sv.service||sv.subcategory||category) +'</p><a href="/vendor-detail.html?vendor='+ encodeURIComponent(sv.slug||slugify(sv.name)) +'">View Profile →</a>';
+      d.innerHTML='<b>'+ (sv.name||'Vendor') +'</b><p>'+ (sv.city||city) +' • '+ (sv.service||sv.subcategory||category) +'</p><a href="/vendor-detail.html?vendor='+ encodeURIComponent(sv.slug||slugify(sv.name)) +'">View Profile <i class="fa-solid fa-arrow-right"></i></a>';
       grid.appendChild(d);
     });
   }
 }
 
+function handleCtaCatalogue(){
+  if(!currentVendor) return;
+  const links = Array.isArray(currentVendor.catalogueLinks) ? currentVendor.catalogueLinks.filter(Boolean) : (currentVendor.catalogueLink ? [currentVendor.catalogueLink] : []);
+  if(links.length){ window.open(links[0], '_blank', 'noopener'); }
+  else { openQuoteModal(); }
+}
 function renderCatalogue(v){
   const links = Array.isArray(v.catalogueLinks) ? v.catalogueLinks.filter(Boolean) : (v.catalogueLink ? [v.catalogueLink] : (v.catalogue ? [v.catalogue] : []));
   const btns = document.getElementById('catalogueBtns');
   const txt = document.getElementById('catalogueText');
   const dCat = document.getElementById('dCatalogue');
-  if(!btns) return;
-  // CTA Catalogue button — SAME logic as catalogue bar
   const ctaBtn = document.getElementById('ctaCatalogueBtn');
-  if(ctaBtn){ if(links.length){ ctaBtn.textContent='📄 Catalogue'; } else { ctaBtn.textContent='📄 Catalogue on Request'; } }
+  if(ctaBtn){ ctaBtn.innerHTML = links.length ? '<i class="fa-solid fa-file-pdf"></i> Catalogue' : '<i class="fa-solid fa-file-pdf"></i> Catalogue on Request'; }
+  if(!btns) return;
   if(links.length){
     txt.textContent = 'Vendor has shared ' + links.length + ' catalogue file(s). Download below.';
     btns.innerHTML = '';
     links.forEach((u,i)=>{
       const a=document.createElement('a'); a.className='btn-catalogue'; a.href=u; a.target='_blank'; a.rel='noopener';
-      a.textContent = (links.length>1 ? '📄 Download Catalogue '+(i+1) : '📄 Download Catalogue');
+      a.innerHTML = '<i class="fa-solid fa-file-pdf"></i> ' + (links.length>1 ? 'Download Catalogue '+(i+1) : 'Download Catalogue');
       btns.appendChild(a);
     });
-    const req=document.createElement('button'); req.className='btn-catalogue-outline'; req.textContent='Request Latest Catalogue →'; req.onclick=()=>openQuoteModal(); btns.appendChild(req);
-    if(dCat) dCat.innerHTML = links.map((u,i)=>'<a href="'+u+'" target="_blank" rel="noopener" style="color:#0D9BF0;font-weight:700">Download Catalogue '+(links.length>1?(i+1):'')+' →</a>').join(' &nbsp; ');
+    const req=document.createElement('button'); req.className='btn-catalogue-outline'; req.innerHTML='Request Latest Catalogue <i class="fa-solid fa-arrow-right"></i>'; req.onclick=()=>openQuoteModal(); btns.appendChild(req);
+    if(dCat) dCat.innerHTML = links.map((u,i)=>'<a href="'+u+'" target="_blank" rel="noopener" style="color:#0D9BF0;font-weight:700">Download Catalogue '+(links.length>1?(i+1):'')+' <i class="fa-solid fa-arrow-right"></i></a>').join(' &nbsp; ');
   } else {
     txt.textContent = 'Catalogue available on request — send enquiry and vendor will share full catalogue.';
-    btns.innerHTML = '<button class="btn-catalogue-outline" onclick="openQuoteModal()">Request Catalogue via Enquiry →</button>';
+    btns.innerHTML = '<button class="btn-catalogue-outline" onclick="openQuoteModal()">Request Catalogue via Enquiry <i class="fa-solid fa-arrow-right"></i></button>';
     if(dCat) dCat.textContent = 'On Request';
   }
 }
-
-
 function renderCTA(v){
   const isSample = v.isSample || String(v.name||'').trim().startsWith('Sample -') || String(v.slug||'').includes('sample-');
   const wa = v.whatsapp || v.phone || v.mobile || '';
   const ph = v.phone || v.whatsapp || v.mobile || '';
   const em = v.email || '';
   const web = v.website || v.url || '';
-  const grid = document.getElementById('ctaGrid');
   const note = document.getElementById('ctaNote');
   const waBtn = document.getElementById('ctaWhatsApp');
   const callBtn = document.getElementById('ctaCall');
   const emailBtn = document.getElementById('ctaEmail');
   const webBtn = document.getElementById('ctaWebsite');
+  const cWa=document.getElementById('contactWhatsApp'), cCall=document.getElementById('contactCall'), cEm=document.getElementById('contactEmail'), cWeb=document.getElementById('contactWebsite'), cCat=document.getElementById('contactCatalogue');
+  const rWa=document.getElementById('rowWhatsApp'), rCall=document.getElementById('rowCall'), rEm=document.getElementById('rowEmail'), rWeb=document.getElementById('rowWebsite'), rCat=document.getElementById('rowCatalogue'), cNote=document.getElementById('contactNote');
   if(isSample){
-    // Sample vendor: NO real WhatsApp/Call/Email/Website — hide direct buttons, only Catalogue on Request + Request Quote
     if(waBtn) waBtn.style.display='none';
     if(callBtn) callBtn.style.display='none';
     if(emailBtn) emailBtn.style.display='none';
     if(webBtn) webBtn.style.display='none';
     if(note) note.style.display='block';
+    if(rWa) rWa.style.display='none'; if(rCall) rCall.style.display='none'; if(rEm) rEm.style.display='none'; if(rWeb) rWeb.style.display='none'; if(rCat) rCat.style.display='none';
+    if(cNote) cNote.style.display='block';
     return;
   }
   if(note) note.style.display='none';
-  // WhatsApp — number is in link only, NOT shown as text
-  if(waBtn){
-    if(wa){ const clean=String(wa).replace(/[^0-9]/g,''); waBtn.style.display='inline-flex'; waBtn.href='https://wa.me/'+clean+'?text='+encodeURIComponent('Hi, I found your profile on CSVN.in. I want to enquire about '+ (v.service||v.subcategory||v.name)); }
-    else { waBtn.style.display='none'; }
-  }
-  if(callBtn){
-    if(ph){ const clean=String(ph).replace(/[^0-9+]/g,''); callBtn.style.display='inline-flex'; callBtn.href='tel:'+clean; }
-    else { callBtn.style.display='none'; }
-  }
-  if(emailBtn){
-    if(em){ emailBtn.style.display='inline-flex'; emailBtn.href='mailto:'+em+'?subject='+encodeURIComponent('Enquiry via CSVN.in - '+(v.name||''))+'&body='+encodeURIComponent('Hi, I found your profile on CSVN.in. Please share details / quote.'); }
-    else { emailBtn.style.display='none'; }
-  }
-  if(webBtn){
-    if(web){ let u=web; if(!/^https?:/i.test(u)) u='https://'+u; webBtn.style.display='inline-flex'; webBtn.href=u; }
-    else { webBtn.style.display='none'; }
-  }
+  if(cNote) cNote.style.display='none';
+  if(waBtn){ if(wa){ const clean=String(wa).replace(/[^0-9]/g,''); waBtn.style.display='inline-flex'; waBtn.href='https://wa.me/'+clean+'?text='+encodeURIComponent('Hi, I found your profile on CSVN.in. I want to enquire about '+(v.service||v.subcategory||v.name)); } else { waBtn.style.display='none'; } }
+  if(callBtn){ if(ph){ callBtn.style.display='inline-flex'; callBtn.href='tel:'+String(ph).replace(/[^0-9+]/g,''); } else { callBtn.style.display='none'; } }
+  if(emailBtn){ if(em){ emailBtn.style.display='inline-flex'; emailBtn.href='mailto:'+em+'?subject='+encodeURIComponent('Enquiry via CSVN.in - '+(v.name||'')); } else { emailBtn.style.display='none'; } }
+  if(webBtn){ if(web){ let u=web; if(!/^https?:/i.test(u)) u='https://'+u; webBtn.style.display='inline-flex'; webBtn.href=u; } else { webBtn.style.display='none'; } }
+  if(rWa) rWa.style.display = wa ? '' : 'none'; if(cWa && wa){ const cl=String(wa).replace(/[^0-9]/g,''); cWa.href='https://wa.me/'+cl+'?text='+encodeURIComponent('Hi, I found your profile on CSVN.in.'); }
+  if(rCall) rCall.style.display = ph ? '' : 'none'; if(cCall && ph){ cCall.href='tel:'+String(ph).replace(/[^0-9+]/g,''); }
+  if(rEm) rEm.style.display = em ? '' : 'none'; if(cEm && em){ cEm.href='mailto:'+em+'?subject='+encodeURIComponent('Enquiry via CSVN.in - '+(v.name||'')); }
+  if(rWeb) rWeb.style.display = web ? '' : 'none'; if(cWeb && web){ let u=web; if(!/^https?:/i.test(u)) u='https://'+u; cWeb.href=u; }
+  if(rCat) rCat.style.display=''; if(cCat){ const clinks=Array.isArray(v.catalogueLinks)?v.catalogueLinks.filter(Boolean):[]; if(clinks.length){ cCat.href=clinks[0]; cCat.innerHTML='Download Catalogue <i class="fa-solid fa-arrow-right"></i>'; cCat.onclick=null; } else { cCat.href='javascript:void(0)'; cCat.innerHTML='Catalogue on Request <i class="fa-solid fa-arrow-right"></i>'; cCat.onclick=()=>openQuoteModal(); } }
 }
 
 function toggleBookmark(){
