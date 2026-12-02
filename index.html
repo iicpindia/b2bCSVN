@@ -514,17 +514,189 @@ renderAZFilter();renderAZ('ALL');renderHeads();renderSectors();initIcons();loadV
     margin-top: 8px;
   }
 </style>
+<!-- ========================================== -->
+<!-- FLOATING BUTTONS & MODALS START            -->
+<!-- ========================================== -->
 
-<!-- Floating Buttons -->
+<style>
+  /* Floating Buttons Container */
+  .csvn-floating-menu {
+    position: fixed;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 9999;
+  }
+
+  /* Base Button Style */
+  .csvn-float-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 75px;
+    border-radius: 12px;
+    border: none;
+    color: white;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    font-weight: 700;
+    font-size: 11px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: all 0.2s ease-in-out;
+    text-transform: uppercase;
+    line-height: 1.2;
+    padding: 8px 4px;
+  }
+
+  /* Icons inside buttons */
+  .csvn-float-btn svg {
+    width: 22px;
+    height: 22px;
+    fill: currentColor;
+    margin-bottom: 5px;
+  }
+
+  .csvn-float-btn:hover {
+    transform: translateX(-5px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+  }
+
+  /* Specific Colors */
+  .btn-post-free { background: #0F172A; } /* Dark Navy */
+  .btn-sell { background: #DC2626; }      /* Red */
+  .btn-buy { background: #16A34A; }       /* Green */
+
+  /* WhatsApp Chat Bubble */
+  .csvn-chat-bubble {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 60px;
+    height: 60px;
+    background: #25D366; /* Official WhatsApp Green */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    cursor: pointer;
+    z-index: 9999;
+    transition: transform 0.2s;
+  }
+  .csvn-chat-bubble:hover { transform: scale(1.1); }
+  .csvn-chat-bubble svg { width: 35px; height: 35px; fill: currentColor; }
+
+  /* Mobile Responsive */
+  @media (max-width: 768px) {
+    .csvn-floating-menu { right: 10px; gap: 8px; }
+    .csvn-float-btn { width: 60px; height: 65px; font-size: 10px; }
+    .csvn-float-btn svg { width: 18px; height: 18px; margin-bottom: 3px; }
+    .csvn-chat-bubble { right: 15px; bottom: 15px; width: 50px; height: 50px; }
+    .csvn-chat-bubble svg { width: 28px; height: 28px; }
+  }
+
+  /* Modal Popup Styles (Unchanged) */
+  .csvn-modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(15, 23, 42, 0.7);
+    z-index: 10000;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .csvn-modal.active { display: flex; }
+  
+  .csvn-modal-content {
+    background: #fff;
+    width: 100%;
+    max-width: 450px;
+    border-radius: 16px;
+    padding: 24px;
+    position: relative;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    font-family: 'Inter', system-ui, sans-serif;
+    animation: slideUp 0.3s ease;
+  }
+
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .csvn-modal-close {
+    position: absolute;
+    top: 15px; right: 15px;
+    background: none; border: none;
+    font-size: 24px; color: #64748B;
+    cursor: pointer; line-height: 1;
+  }
+  .csvn-modal-close:hover { color: #0F172A; }
+
+  .csvn-modal h3 {
+    margin: 0 0 16px; font-size: 20px; color: #0F172A;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  .csvn-form-group { margin-bottom: 12px; }
+  .csvn-form-group input, .csvn-form-group textarea, .csvn-form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    background: #F8FAFC;
+  }
+  .csvn-form-group input:focus, .csvn-form-group textarea:focus, .csvn-form-group select:focus {
+    border-color: #0D9BF0;
+    background: #fff;
+  }
+  
+  .csvn-submit-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 8px;
+  }
+</style>
+
+<!-- Floating Buttons with Icons -->
 <div class="csvn-floating-menu">
-  <button class="csvn-float-btn btn-post-free" onclick="openCsvnModal('modal-post')">Post<br>Free</button>
-  <button class="csvn-float-btn btn-sell" onclick="openCsvnModal('modal-sell')">Sell</button>
-  <button class="csvn-float-btn btn-buy" onclick="openCsvnModal('modal-buy')">Buy</button>
+  <button class="csvn-float-btn btn-post-free" onclick="openCsvnModal('modal-post')">
+    <!-- Document Icon -->
+    <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+    Post<br>Free
+  </button>
+  <button class="csvn-float-btn btn-sell" onclick="openCsvnModal('modal-sell')">
+    <!-- Tag Icon -->
+    <svg viewBox="0 0 24 24"><path d="M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.41l9 9c.36.36.86.59 1.41.59s1.05-.22 1.41-.59l7-7c.36-.36.59-.86.59-1.41s-.23-1.06-.59-1.42zM5.5 7C4.67 7 4 6.33 4 5.5S4.67 4 5.5 4 7 4.67 7 5.5 6.33 7 5.5 7z"/></svg>
+    Sell
+  </button>
+  <button class="csvn-float-btn btn-buy" onclick="openCsvnModal('modal-buy')">
+    <!-- Cart Icon -->
+    <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+    Buy
+  </button>
 </div>
 
-<!-- Chat Bubble (Links to your WhatsApp) -->
+<!-- Chat Bubble (Official WhatsApp Icon) -->
 <a href="https://wa.me/918793932827" target="_blank" class="csvn-chat-bubble" aria-label="Chat on WhatsApp">
-  <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.76.46 3.42 1.26 4.88L2 22l5.12-1.26C8.58 21.54 10.24 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm5.16 14.16c-.24.66-1.38 1.26-1.92 1.32-.54.06-1.02.12-1.86-.18-.48-.18-1.02-.42-1.62-.78-1.2-.78-2.1-2.04-2.76-3.42-.3-.66-.66-1.62-.66-2.52 0-.9.42-1.38.66-1.62.24-.24.54-.3.72-.3.18 0 .36.06.54.06.18 0 .42-.06.66.48.24.54.78 1.86.84 1.98.06.12.12.3 0 .48-.12.18-.18.3-.36.48-.18.18-.36.42-.54.6-.18.18-.36.36-.18.72.18.36.78 1.26 1.68 2.04.9.78 1.68 1.02 2.04 1.2.36.18.54.12.72-.06.18-.18.78-.9.96-1.2.18-.3.42-.24.66-.18.24.06 1.56.72 1.86.9.3.18.48.24.54.36.06.12.06.72-.18 1.38z"/></svg>
+  <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.264 8.264 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 0 1 2.41 5.83c.02 4.54-3.68 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
 </a>
 
 <!-- ================= MODALS (POPUPS) ================= -->
@@ -535,7 +707,6 @@ renderAZFilter();renderAZ('ALL');renderHeads();renderSectors();initIcons();loadV
     <button class="csvn-modal-close" onclick="closeCsvnModal('modal-post')">&times;</button>
     <h3>Post Requirement (Free)</h3>
     <form action="https://formsubmit.co/indiatrades1@gmail.com" method="POST">
-      <!-- FormSubmit Settings -->
       <input type="hidden" name="_subject" value="New Post Requirement from CSVN">
       <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="_next" value="https://csvn.in/">
@@ -587,19 +758,17 @@ renderAZFilter();renderAZ('ALL');renderHeads();renderSectors();initIcons();loadV
   </div>
 </div>
 
-<!-- JavaScript to Open/Close Modals -->
 <script>
   function openCsvnModal(id) {
     document.getElementById(id).classList.add('active');
-    document.body.style.overflow = 'hidden'; // Prevent background scrolling
+    document.body.style.overflow = 'hidden'; 
   }
 
   function closeCsvnModal(id) {
     document.getElementById(id).classList.remove('active');
-    document.body.style.overflow = 'auto'; // Restore scrolling
+    document.body.style.overflow = 'auto'; 
   }
 
-  // Close modal if clicking outside the box
   window.onclick = function(event) {
     if (event.target.classList.contains('csvn-modal')) {
       event.target.classList.remove('active');
@@ -610,10 +779,6 @@ renderAZFilter();renderAZ('ALL');renderHeads();renderSectors();initIcons();loadV
 <!-- ========================================== -->
 <!-- FLOATING BUTTONS & MODALS END              -->
 <!-- ========================================== -->
-
-
-
-
 
 
 
