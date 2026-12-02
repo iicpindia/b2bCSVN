@@ -6,7 +6,82 @@
 <title>CSVN · Page Not Found (404) | csvn.in</title>
 <meta name="description" content="This page doesn't exist on CSVN. Find GST verified vendors, categories, or list your business.">
 <meta name="robots" content="noindex">
-<link rel="canonical" href="https://csvn.in/404.html">
+<link rel="canonical" id="canon" href="https://csvn.in/404.html">
+
+<!-- ===================== REDIRECT ENGINE START ===================== -->
+<script>
+(function () {
+  "use strict";
+
+  /* EXACT MAP — old path : new path */
+  var MAP = {
+    "/about/":              "/about.html",
+    "/contact/":            "/contact.html",
+    "/terms/":              "/terms.html",
+    "/grievance-officer/":  "/contact.html",
+    "/categories/":         "/",
+    "/search/":             "/"
+  };
+
+  /* PATTERN RULES — whole families of old URLs */
+  var RULES = [
+    { from: /^\/vendors(\/.*)?$/i,            to: "/" },              // all old vendor profiles -> home
+    { from: /^\/categories(\/.*)?$/i,         to: "/" },              // all old category pages -> home
+    { from: /^\/tags(\/.*)?$/i,               to: "/" },              // Hugo tag pages -> home
+    { from: /^\/search(\/.*)?$/i,             to: "/" },              // old search page -> home
+    { from: /^\/page\/\d+$/i,                 to: "/" },              // Hugo pagination -> home
+    { from: /^\/grievance-officer(\/.*)?$/i,  to: "/contact.html" }   // anything under grievance -> contact
+  ];
+
+  function strip(p) {
+    p = p.replace(/\/index\.html$/i, "/");
+    p = p.replace(/\/{2,}/g, "/");
+    if (p.length > 1) p = p.replace(/\/+$/, "");
+    if (p === "") p = "/";
+    return p;
+  }
+
+  var LOOKUP = {};
+  for (var k in MAP) {
+    if (!MAP.hasOwnProperty(k)) continue;
+    var nk = strip(k);
+    LOOKUP[nk] = MAP[k];
+    LOOKUP[nk.toLowerCase()] = MAP[k];
+  }
+
+  var here    = location.pathname;
+  var hereKey = strip(here);
+  var dest    = LOOKUP[hereKey] || LOOKUP[hereKey.toLowerCase()] || null;
+
+  if (!dest) {
+    for (var i = 0; i < RULES.length; i++) {
+      var r = RULES[i];
+      if (r.from.test(hereKey)) { dest = hereKey.replace(r.from, r.to); break; }
+      if (r.from.test(here))    { dest = here.replace(r.from, r.to);    break; }
+    }
+  }
+
+  // No match -> genuine 404, let the styled page render
+  if (!dest) return;
+
+  if (dest.charAt(0) !== "/") dest = "/" + dest;
+  if (dest.indexOf("?") === -1 && location.search) dest += location.search;
+  if (dest.indexOf("#") === -1 && location.hash)   dest += location.hash;
+
+  // Loop guard
+  var a = document.createElement("a");
+  a.href = dest;
+  if (a.pathname === location.pathname && a.search === location.search) return;
+
+  // Tell search engines the canonical is now the target
+  var canon = document.getElementById("canon");
+  if (canon) canon.href = "https://csvn.in" + dest;
+
+  window.location.replace(dest);
+})();
+</script>
+<!-- ===================== REDIRECT ENGINE END ======================= -->
+
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box} body{margin:0;font-family:'Plus Jakarta Sans','Inter',system-ui,sans-serif;background:#F8FAFC;color:#0F172A;-webkit-font-smoothing:antialiased}
