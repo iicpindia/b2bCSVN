@@ -363,5 +363,261 @@ var catSel=document.getElementById('cat');function syncCatPlaceholder(){if(catSe
 document.getElementById('searchForm').addEventListener('submit',function(e){e.preventDefault();var sel=document.getElementById('cat');var err=document.getElementById('searchErr');var url=sel.value;var kw=document.getElementById('kw').value.trim();if(!url){err.style.display='block';return}err.style.display='none';if(kw){url+=(url.indexOf('?')!==-1?'&':'?')+'search='+encodeURIComponent(kw)}window.location.href=url});
 renderAZFilter();renderAZ('ALL');renderHeads();renderSectors();initIcons();loadVendors();
 </script>
+
+
+<!-- ========================================== -->
+<!-- FLOATING BUTTONS & MODALS START            -->
+<!-- ========================================== -->
+
+<style>
+  /* Floating Buttons Container */
+  .csvn-floating-menu {
+    position: fixed;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 9999;
+  }
+
+  /* Base Button Style */
+  .csvn-float-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    border-radius: 12px;
+    border: none;
+    color: white;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    font-weight: 700;
+    font-size: 11px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-transform: uppercase;
+    line-height: 1.2;
+  }
+
+  .csvn-float-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+  }
+
+  /* Specific Colors */
+  .btn-post-free { background: #0F172A; } /* Dark Navy */
+  .btn-sell { background: #DC2626; }      /* Red */
+  .btn-buy { background: #16A34A; }       /* Green */
+
+  /* Chat Bubble */
+  .csvn-chat-bubble {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 60px;
+    height: 60px;
+    background: #E11D48;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    cursor: pointer;
+    z-index: 9999;
+    transition: transform 0.2s;
+  }
+  .csvn-chat-bubble:hover { transform: scale(1.1); }
+  .csvn-chat-bubble svg { width: 30px; height: 30px; fill: currentColor; }
+
+  /* Mobile Responsive */
+  @media (max-width: 768px) {
+    .csvn-floating-menu { right: 10px; gap: 8px; }
+    .csvn-float-btn { width: 60px; height: 60px; font-size: 10px; }
+    .csvn-chat-bubble { right: 10px; bottom: 10px; width: 50px; height: 50px; }
+  }
+
+  /* Modal Popup Styles */
+  .csvn-modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(15, 23, 42, 0.7);
+    z-index: 10000;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .csvn-modal.active { display: flex; }
+  
+  .csvn-modal-content {
+    background: #fff;
+    width: 100%;
+    max-width: 450px;
+    border-radius: 16px;
+    padding: 24px;
+    position: relative;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    font-family: 'Inter', system-ui, sans-serif;
+    animation: slideUp 0.3s ease;
+  }
+
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .csvn-modal-close {
+    position: absolute;
+    top: 15px; right: 15px;
+    background: none; border: none;
+    font-size: 24px; color: #64748B;
+    cursor: pointer; line-height: 1;
+  }
+  .csvn-modal-close:hover { color: #0F172A; }
+
+  .csvn-modal h3 {
+    margin: 0 0 16px; font-size: 20px; color: #0F172A;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  .csvn-form-group { margin-bottom: 12px; }
+  .csvn-form-group input, .csvn-form-group textarea, .csvn-form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    background: #F8FAFC;
+  }
+  .csvn-form-group input:focus, .csvn-form-group textarea:focus, .csvn-form-group select:focus {
+    border-color: #0D9BF0;
+    background: #fff;
+  }
+  
+  .csvn-submit-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 8px;
+  }
+</style>
+
+<!-- Floating Buttons -->
+<div class="csvn-floating-menu">
+  <button class="csvn-float-btn btn-post-free" onclick="openCsvnModal('modal-post')">Post<br>Free</button>
+  <button class="csvn-float-btn btn-sell" onclick="openCsvnModal('modal-sell')">Sell</button>
+  <button class="csvn-float-btn btn-buy" onclick="openCsvnModal('modal-buy')">Buy</button>
+</div>
+
+<!-- Chat Bubble (Links to your WhatsApp) -->
+<a href="https://wa.me/918793932827" target="_blank" class="csvn-chat-bubble" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.76.46 3.42 1.26 4.88L2 22l5.12-1.26C8.58 21.54 10.24 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm5.16 14.16c-.24.66-1.38 1.26-1.92 1.32-.54.06-1.02.12-1.86-.18-.48-.18-1.02-.42-1.62-.78-1.2-.78-2.1-2.04-2.76-3.42-.3-.66-.66-1.62-.66-2.52 0-.9.42-1.38.66-1.62.24-.24.54-.3.72-.3.18 0 .36.06.54.06.18 0 .42-.06.66.48.24.54.78 1.86.84 1.98.06.12.12.3 0 .48-.12.18-.18.3-.36.48-.18.18-.36.42-.54.6-.18.18-.36.36-.18.72.18.36.78 1.26 1.68 2.04.9.78 1.68 1.02 2.04 1.2.36.18.54.12.72-.06.18-.18.78-.9.96-1.2.18-.3.42-.24.66-.18.24.06 1.56.72 1.86.9.3.18.48.24.54.36.06.12.06.72-.18 1.38z"/></svg>
+</a>
+
+<!-- ================= MODALS (POPUPS) ================= -->
+
+<!-- 1. POST REQUIREMENT MODAL -->
+<div id="modal-post" class="csvn-modal">
+  <div class="csvn-modal-content">
+    <button class="csvn-modal-close" onclick="closeCsvnModal('modal-post')">&times;</button>
+    <h3>Post Requirement (Free)</h3>
+    <form action="https://formsubmit.co/indiatrades1@gmail.com" method="POST">
+      <!-- FormSubmit Settings -->
+      <input type="hidden" name="_subject" value="New Post Requirement from CSVN">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://csvn.in/">
+      
+      <div class="csvn-form-group"><input type="text" name="name" placeholder="Your Name" required></div>
+      <div class="csvn-form-group"><input type="email" name="email" placeholder="Your Email" required></div>
+      <div class="csvn-form-group"><input type="tel" name="mobile" placeholder="Mobile Number" required></div>
+      <div class="csvn-form-group"><textarea name="requirement" rows="3" placeholder="What product/service are you looking for?" required></textarea></div>
+      <button type="submit" class="csvn-submit-btn btn-post-free">Submit Requirement</button>
+    </form>
+  </div>
+</div>
+
+<!-- 2. SELL MODAL -->
+<div id="modal-sell" class="csvn-modal">
+  <div class="csvn-modal-content">
+    <button class="csvn-modal-close" onclick="closeCsvnModal('modal-sell')">&times;</button>
+    <h3>Post a Sell Offer</h3>
+    <form action="https://formsubmit.co/indiatrades1@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New Sell Offer from CSVN">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://csvn.in/">
+      
+      <div class="csvn-form-group"><input type="text" name="name" placeholder="Your Name / Company" required></div>
+      <div class="csvn-form-group"><input type="tel" name="mobile" placeholder="Mobile Number" required></div>
+      <div class="csvn-form-group"><input type="text" name="product" placeholder="Product/Service Name" required></div>
+      <div class="csvn-form-group"><textarea name="details" rows="3" placeholder="Details, quantity, pricing, etc." required></textarea></div>
+      <button type="submit" class="csvn-submit-btn btn-sell">Submit Sell Offer</button>
+    </form>
+  </div>
+</div>
+
+<!-- 3. BUY MODAL -->
+<div id="modal-buy" class="csvn-modal">
+  <div class="csvn-modal-content">
+    <button class="csvn-modal-close" onclick="closeCsvnModal('modal-buy')">&times;</button>
+    <h3>Post a Buy Requirement</h3>
+    <form action="https://formsubmit.co/indiatrades1@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New Buy Requirement from CSVN">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://csvn.in/">
+      
+      <div class="csvn-form-group"><input type="text" name="name" placeholder="Your Name / Company" required></div>
+      <div class="csvn-form-group"><input type="tel" name="mobile" placeholder="Mobile Number" required></div>
+      <div class="csvn-form-group"><input type="text" name="product" placeholder="Product/Service you want to buy" required></div>
+      <div class="csvn-form-group"><textarea name="details" rows="3" placeholder="Quantity, specifications, etc." required></textarea></div>
+      <button type="submit" class="csvn-submit-btn btn-buy">Submit Buy Requirement</button>
+    </form>
+  </div>
+</div>
+
+<!-- JavaScript to Open/Close Modals -->
+<script>
+  function openCsvnModal(id) {
+    document.getElementById(id).classList.add('active');
+    document.body.style.overflow = 'hidden'; // Prevent background scrolling
+  }
+
+  function closeCsvnModal(id) {
+    document.getElementById(id).classList.remove('active');
+    document.body.style.overflow = 'auto'; // Restore scrolling
+  }
+
+  // Close modal if clicking outside the box
+  window.onclick = function(event) {
+    if (event.target.classList.contains('csvn-modal')) {
+      event.target.classList.remove('active');
+      document.body.style.overflow = 'auto';
+    }
+  }
+</script>
+<!-- ========================================== -->
+<!-- FLOATING BUTTONS & MODALS END              -->
+<!-- ========================================== -->
+
+
+
+
+
+
+
+
+  
 </body>
 </html>
