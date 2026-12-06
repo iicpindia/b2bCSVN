@@ -730,63 +730,6 @@
     "responseTime": "Under 12 hrs",
     "lat": 12.8452,
     "lng": 77.6602
-  },
-  {
-    "id": 116,
-    "slug": "sark-pest-control-by-rd-satara-415001",
-    "name": "Sark Pest Control by RD",
-    "category": "facility-management",
-    "subcategory": "pest-control",
-    "city": "Satara",
-    "state": "Maharashtra",
-    "area": "Satara, Maharashtra",
-    "pincode": "415001",
-    "servicePincodes": [
-      "415001",
-      "415002",
-      "415004",
-      "415519",
-      "411001"
-    ],
-    "serviceCities": [
-      "Satara",
-      "Pune"
-    ],
-    "offerings": [
-      "General Pest Control (GPC)",
-      "Termite Control",
-      "Rodent Control",
-      "Cockroach Control",
-      "Bed Bug Treatment",
-      "Mosquito Control",
-      "Ant Control",
-      "Fly Control",
-      "Commercial Pest Management",
-      "Industrial Pest Control",
-      "AMC Pest Control Services"
-    ],
-    "description": "Professional pest management for residential, commercial, industrial and corporate clients across Satara and Pune, specialising in general pest control, termite treatment, rodent and bed bug control.",
-    "minOrder": "Rs 1,000",
-    "years": 14,
-    "email": "sarkpestcontrolbyrd10@gmail.com",
-    "phone": "919561173595",
-    "whatsapp": "919561173595",
-    "gst": "27ANBPD5355M1ZV",
-    "website": "http://sarkpestcontrol.in",
-    "catalogueLinks": [
-      "https://drive.google.com/file/d/1FPZrQeLqkpz1vMbTZ35hZZWomGjPrzE4/view"
-    ],
-    "certifications": [
-      "GST Verified",
-      "Shop Act",
-      "Udyam Aadhar"
-    ],
-    "verifiedOn": "2025-03-15",
-    "paymentTerms": "Payment upon service completion / as per agreement",
-    "workingHours": "9:00 AM to 9:00 PM (all days)",
-    "companyType": "Proprietorship",
-    "responseTime": "Under 24 hrs",
-    "lat": 17.6805,
-    "lng": 74.0183
   }
+
 ]
