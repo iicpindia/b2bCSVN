@@ -11,8 +11,6 @@
 <style>
 *{box-sizing:border-box} body{margin:0;font-family:'Plus Jakarta Sans','Inter',system-ui,sans-serif;background:#F8FAFC;color:#0F172A}
 a{text-decoration:none;color:inherit}
-/* === TOP NAV - CSVN.in - Same on ALL pages === */
-/* === TOP NAV v4 - ONE LINE ONLY, NEVER WRAPS === */
 .csvn-nav{background:#0F172A;position:sticky;top:0;z-index:1000;border-bottom:1px solid #1E293B}
 .csvn-nav-inner{max-width:1360px;margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;gap:16px;flex-wrap:nowrap;white-space:nowrap;box-sizing:border-box}
 .csvn-logo{font-size:28px;font-weight:800;letter-spacing:-.02em;color:#fff;line-height:1;flex-shrink:0}
@@ -28,10 +26,8 @@ a{text-decoration:none;color:inherit}
 .csvn-mobile a{display:block;color:#E2E8F0;padding:12px 10px;border-radius:10px;font-weight:600;font-size:15px}
 .csvn-mobile a:hover{background:#1E293B}
 .csvn-mobile a.cta{background:#0D9BF0;color:#fff;text-align:center;margin-top:8px;font-weight:800}
-/* At 1080px and below, show hamburger INSTEAD of squeezing / wrapping - nav stays one line */
 @media(max-width:1080px){.csvn-links,.csvn-cta{display:none}.csvn-burger{display:flex}.csvn-nav-inner{padding:0 12px;height:60px;gap:12px}.csvn-logo{font-size:24px}}
 .csvn-mobile.open{display:block}
-/* === Homepage - Same v15 design === */
 .wrap{max-width:1360px;margin:0 auto;padding:0 20px}
 @media(max-width:767px){.wrap{padding:0 12px}}
 .hero{background:linear-gradient(180deg,#fff 0%,#EFF6FF 100%);border-bottom:1px solid #E2E8F0;padding:52px 0 44px;text-align:center}
@@ -44,7 +40,6 @@ a{text-decoration:none;color:inherit}
 .hero p.sub{color:#64748B;font-size:16px;line-height:1.7;max-width:680px;margin:16px auto 28px}
 .search{background:#fff;border:1px solid #E2E8F0;border-radius:16px;box-shadow:0 20px 40px -15px rgba(15,23,42,.12);display:flex;gap:10px;padding:10px;max-width:1120px;margin:0 auto;text-align:left}
 @media(max-width:820px){.search{flex-direction:column}}
-/* === SEARCH - FIXED: No inner box around select value === */
 .sf{flex:1;display:flex;align-items:center;gap:10px;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:14px 16px;min-width:0}
 .sf:focus-within{border-color:#0D9BF0;box-shadow:0 0 0 3px rgba(13,155,240,.15);background:#fff}
 .sf input{border:0;outline:none;background:transparent;font-size:15px;width:100%;color:#0F172A;min-width:0}
@@ -52,12 +47,9 @@ a{text-decoration:none;color:inherit}
 .sf svg{flex-shrink:0;color:#64748B;width:20px;height:20px}
 .ss{width:340px;display:flex;align-items:center;gap:10px;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:0 36px 0 16px;min-width:0;position:relative}
 .ss:focus-within{border-color:#0D9BF0;box-shadow:0 0 0 3px rgba(13,155,240,.15);background:#fff}
-/* The select itself: NO border, NO outline, NO native arrow, NO inner box */
 .ss select{appearance:none;-webkit-appearance:none;-moz-appearance:none;border:0!important;outline:none!important;box-shadow:none!important;background:transparent!important;font-size:15px;width:100%;color:#0F172A;min-width:0;padding:14px 0;cursor:pointer;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
-/* Placeholder state - when value="" show grey like placeholder */
 .ss select:invalid,.ss select[data-placeholder="true"]{color:#94A3B8}
 .ss select option{color:#0F172A;background:#fff}
-/* Custom dropdown arrow - replaces native arrow, so no double arrow / box */
 .ss::after{content:"";position:absolute;right:16px;top:50%;width:8px;height:8px;border-right:2px solid #64748B;border-bottom:2px solid #64748B;transform:translateY(-70%) rotate(45deg);pointer-events:none}
 .ss svg{flex-shrink:0;color:#64748B;width:20px;height:20px}
 @media(max-width:820px){.ss{width:100%}}
@@ -140,7 +132,6 @@ a{text-decoration:none;color:inherit}
 .vendor-item{display:inline-flex;align-items:center;gap:8px;margin-right:12px;background:#0F172A;border:1px solid #1E293B;color:#E2E8F0;border-radius:999px;padding:10px 18px;font-size:13px;font-weight:600;white-space:nowrap}
 .vendor-item::before{content:'';width:6px;height:6px;border-radius:999px;background:#38B6FF;display:inline-block}
 .note{text-align:center;color:#94A3B8;font-size:12px;margin-top:14px}
-/* Footer - Same on ALL pages */
 .footer{background:#0F172A;color:#CBD5E1;padding:44px 0 20px;margin-top:0}
 .footer-grid{max-width:1360px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
 @media(max-width:800px){.footer-grid{grid-template-columns:1fr 1fr}}
@@ -155,7 +146,6 @@ a{text-decoration:none;color:inherit}
 </style>
 </head>
 <body>
-<!-- TOP NAV - CSVN.in -->
 <header class="csvn-nav">
   <div class="csvn-nav-inner">
     <a href="/" class="csvn-logo">CSV<span>N</span></a>
@@ -178,7 +168,6 @@ a{text-decoration:none;color:inherit}
     <a href="/list-your-business.html" class="cta">List Your Business - Rs 3,999/yr</a>
   </div>
 </header>
-
 <section class="hero"><div class="wrap">
 <div class="badge"><i></i> Enterprise Procurement Directory</div>
 <h1>Corporate Services<br><span>Vendor Network</span></h1>
@@ -192,35 +181,28 @@ a{text-decoration:none;color:inherit}
 <div class="popular"><span>Popular:</span><a href="/facility-management.html?category=housekeeping-cleaning">Housekeeping AMC</a><a href="/it-technology.html?category=it-services">IT Support</a><a href="/security-safety.html?category=security-guards">Security Guards</a><a href="/hr-people.html?category=staffing">Manpower Staffing</a></div>
 <p style="margin-top:16px;font-size:12px;color:#64748B">For vendors: <a href="/list-your-business.html" style="color:#0D9BF0;font-weight:800">One flat plan — Rs.3,999/year. List your business →</a></p>
 </div></section>
-
 <div class="trust"><div class="wrap"><div class="trust-grid">
 <div class="trust-item"><div class="trust-ic"><i data-lucide="badge-check"></i></div><div><b>GST & KYC Verified</b><span>Screened business profiles</span></div></div>
 <div class="trust-item"><div class="trust-ic"><i data-lucide="building-2"></i></div><div><b>12 Core Verticals</b><span>End-to-end corporate needs</span></div></div>
 <div class="trust-item"><div class="trust-ic"><i data-lucide="zap"></i></div><div><b>Direct Vendor Access</b><span>Zero commission or markups</span></div></div>
 <div class="trust-item"><div class="trust-ic"><i data-lucide="file-check-2"></i></div><div><b>RFP & AMC Ready</b><span>Enterprise-grade suppliers</span></div></div>
 </div></div></div>
-
 <section class="section"><div class="wrap">
 <div class="sec-head"><div class="eyebrow">Facility Management • A to Z</div><h2>Find Any Service A to Z</h2><p>Tap any box. Every A to Z box lands on its Head page. Example: Carpet Shampooing, Deep Cleaning, Facade Cleaning all open Housekeeping & Cleaning page.</p></div>
 <div class="az-filter" id="azFilter"></div>
 <div class="az-grid" id="azGrid"></div>
 <p class="note" id="azCount">Showing 61 services • Filter by letter above</p>
 </div></section>
-
 <section class="section"><div class="wrap">
 <div class="sec-head"><div class="eyebrow">Facility Management • Head Wise</div><h2>10 Heads, 61 Services</h2><p>Each Head is ONE page. Every service under it opens that Head page with its service pre-selected.</p></div>
 <div class="head-grid" id="headGrid"></div>
 </div></section>
-
 <section class="section"><div class="wrap">
 <div class="sec-head"><div class="eyebrow">Procurement Catalog</div><h2>Browse Services by Sector</h2><p>12 verticals for all corporate needs. Facility Management is detailed above in A to Z + Head Wise.</p></div>
 <div class="sector-grid" id="sectorGrid"></div>
 </div></section>
-
 <div class="wrap"><div class="cta"><div><span style="font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#38B6FF">For Service Providers • Rs.3,999/Year</span><h2>Get Discovered by Corporate Procurement Teams</h2><p>Join our verified B2B vendor network to receive direct RFQ inquiries, showcase compliance credentials, and win recurring AMC contracts. One flat plan — Rs.3,999/year, everything included. Zero commission on closed deals.</p><div class="cta-tags"><span>No tiers</span><span>No upsells</span><span>Homepage rotation included</span></div></div><a href="/list-your-business.html">Register for Rs.3,999/yr →</a></div></div>
-
 <section class="vendor-strip"><div class="vendor-strip-head"><b><i></i> Our Trusted Vendors</b><span><span id="vendorCount">0</span> verified partners</span></div><div class="marquee"><div class="marquee-content" id="vendorTrack"><div style="color:#94A3B8;font-size:13px;padding:10px">Loading vendors…</div></div></div><p class="note">Tap any vendor name to open its Head page.</p></section>
-
 <footer class="footer">
 <div class="footer-grid">
 <div><div class="footer-logo">CSV<span>N</span></div><p style="margin-top:12px">Corporate Services Vendor Network. GST verified vendors for facility management, IT, security, HR, food, transport and more.</p><p style="margin-top:12px">Email: support@csvn.in<br>Pan India</p></div>
@@ -230,7 +212,6 @@ a{text-decoration:none;color:inherit}
 </div>
 <div class="footer-bottom"><span>© 2026 CSVN.in - All rights reserved.</span><span>Made in India • Pan India Directory</span></div>
 </footer>
-
 <script>
 var AZ_DATA = [{n:"AC & Chiller Maintenance",h:"HVAC & Cooling Systems",hs:"hvac-cooling",s:"ac-chiller-maintenance",ic:"snowflake"},
 {n:"Access Control & Biometric",h:"Security & Safety Systems",hs:"security-safety",s:"access-control",ic:"fingerprint"},
@@ -293,16 +274,16 @@ var AZ_DATA = [{n:"AC & Chiller Maintenance",h:"HVAC & Cooling Systems",hs:"hvac
 {n:"Warehouse Racking & Floor Cleaning",h:"Housekeeping & Cleaning",hs:"housekeeping-cleaning",s:"warehouse-cleaning",ic:"warehouse"},
 {n:"Water Tank Cleaning",h:"Housekeeping & Cleaning",hs:"housekeeping-cleaning",s:"water-tank-cleaning",ic:"droplets"},
 {n:"Wood Borer & Bed Bug",h:"Pest Control & Hygiene",hs:"pest-control-hygiene",s:"wood-borer-treatment",ic:"hammer"}];
-var HEAD_DATA = [{t:"Housekeeping & Cleaning",slug:"housekeeping-cleaning",ic:"sparkles",meta:"Soft FM \u2022 12 Services",desc:"Offices, hospitals, industrial & residential cleaning",num:"01"},
-{t:"Pest Control & Hygiene",slug:"pest-control-hygiene",ic:"bug",meta:"Soft FM \u2022 8 Services",desc:"AMC, one-time & quarantine grade treatments",num:"02"},
-{t:"Landscaping & Horticulture",slug:"landscaping-horticulture",ic:"sprout",meta:"Soft FM \u2022 6 Services",desc:"Design, maintenance & green spaces",num:"03"},
-{t:"Waste Management",slug:"waste-management",ic:"recycle",meta:"Soft FM \u2022 5 Services",desc:"Collection, recycling & compliant disposal",num:"04"},
-{t:"Front Office, Food & Support",slug:"front-office-support",ic:"bell-ring",meta:"Soft FM \u2022 8 Services",desc:"Reception, pantry, mailroom & workplace",num:"05"},
-{t:"Security & Safety Systems",slug:"security-safety",ic:"shield-check",meta:"Soft + Hard FM \u2022 4 Services",desc:"Manned guarding, CCTV & fire safety",num:"06"},
-{t:"Electrical & Power Systems",slug:"electrical-power",ic:"plug-zap",meta:"Hard FM \u2022 4 Services",desc:"Substation, DG, UPS & energy audits",num:"07"},
-{t:"HVAC & Cooling Systems",slug:"hvac-cooling",ic:"wind",meta:"Hard FM \u2022 4 Services",desc:"Chillers, ducting & indoor air quality",num:"08"},
-{t:"Plumbing & Water Treatment",slug:"plumbing-water",ic:"droplets",meta:"Hard FM \u2022 4 Services",desc:"Drainage, pumps, STP & ETP",num:"09"},
-{t:"Civil, Lifts & Building Automation",slug:"civil-lifts-bms",ic:"hard-hat",meta:"Hard FM \u2022 6 Services",desc:"Civil repairs, lifts & BMS",num:"10"}];
+var HEAD_DATA = [{t:"Housekeeping & Cleaning",slug:"housekeeping-cleaning",ic:"sparkles",meta:"Soft FM - 12 Services",desc:"Offices, hospitals, industrial & residential cleaning",num:"01"},
+{t:"Pest Control & Hygiene",slug:"pest-control-hygiene",ic:"bug",meta:"Soft FM - 8 Services",desc:"AMC, one-time & quarantine grade treatments",num:"02"},
+{t:"Landscaping & Horticulture",slug:"landscaping-horticulture",ic:"sprout",meta:"Soft FM - 6 Services",desc:"Design, maintenance & green spaces",num:"03"},
+{t:"Waste Management",slug:"waste-management",ic:"recycle",meta:"Soft FM - 5 Services",desc:"Collection, recycling & compliant disposal",num:"04"},
+{t:"Front Office, Food & Support",slug:"front-office-support",ic:"bell-ring",meta:"Soft FM - 8 Services",desc:"Reception, pantry, mailroom & workplace",num:"05"},
+{t:"Security & Safety Systems",slug:"security-safety",ic:"shield-check",meta:"Soft + Hard FM - 4 Services",desc:"Manned guarding, CCTV & fire safety",num:"06"},
+{t:"Electrical & Power Systems",slug:"electrical-power",ic:"plug-zap",meta:"Hard FM - 4 Services",desc:"Substation, DG, UPS & energy audits",num:"07"},
+{t:"HVAC & Cooling Systems",slug:"hvac-cooling",ic:"wind",meta:"Hard FM - 4 Services",desc:"Chillers, ducting & indoor air quality",num:"08"},
+{t:"Plumbing & Water Treatment",slug:"plumbing-water",ic:"droplets",meta:"Hard FM - 4 Services",desc:"Drainage, pumps, STP & ETP",num:"09"},
+{t:"Civil, Lifts & Building Automation",slug:"civil-lifts-bms",ic:"hard-hat",meta:"Hard FM - 6 Services",desc:"Civil repairs, lifts & BMS",num:"10"}];
 var SECTOR_DATA = [{t:"Facility Management",slug:"facility-management",ic:"sparkles",d:"Cleaning, pest, waste, landscaping"},
 {t:"Technical Services",slug:"technical-services",ic:"wrench",d:"AC, electrical, plumbing, solar"},
 {t:"Security & Safety",slug:"security-safety",ic:"shield-check",d:"Guards, CCTV, fire, access"},
@@ -321,12 +302,12 @@ function renderAZ(filter){
   var grid=document.getElementById('azGrid');
   var list=AZ_DATA.filter(function(x){return filter==='ALL'||letterOf(x.n)===filter});
   grid.innerHTML=list.map(function(x){return '<a href="/facility-management.html?category='+x.hs+'&service='+x.s+'" class="az-box"><span class="az-icon"><i data-lucide="'+x.ic+'"></i></span><span class="az-text"><span class="az-name">'+esc(x.n)+'</span><span class="az-head">'+esc(x.h)+'</span></span><span class="az-arrow">→</span></a>'}).join('');
-  document.getElementById('azCount').textContent='Showing '+list.length+' services'+(filter==='ALL'?' • Filter by letter above':' • Letter '+filter);
+  document.getElementById('azCount').textContent='Showing '+list.length+' services'+(filter==='ALL'?' - Filter by letter above':' - Letter '+filter);
   initIcons();
 }
 function renderAZFilter(){
   var letters=['ALL','A','B','C','D','E','F','G','H','I','J','L','M','O','P','R','S','T','U','V','W'];
-  document.getElementById('azFilter').innerHTML=letters.map(function(l){return '<button type="button" data-az="'+l+'" class="'+(l==='ALL'?'all active':'')+'">'+(l==='ALL'?'All • 61':l)+'</button>'}).join('');
+  document.getElementById('azFilter').innerHTML=letters.map(function(l){return '<button type="button" data-az="'+l+'" class="'+(l==='ALL'?'all active':'')+'">'+(l==='ALL'?'All - 61':l)+'</button>'}).join('');
   document.getElementById('azFilter').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;document.querySelectorAll('#azFilter button').forEach(function(x){x.classList.remove('active')});b.classList.add('active');renderAZ(b.dataset.az)});
 }
 function renderHeads(){
@@ -351,441 +332,57 @@ async function loadVendors(){
     for(var i=vendors.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=vendors[i];vendors[i]=vendors[j];vendors[j]=t}
     document.getElementById('vendorCount').textContent=vendors.length;
     var html=vendors.map(function(v){
-      var headSlug='facility-management';
-      // Map subcategory to head - simple: use facility page with search
       return '<a href="/facility-management.html?search='+encodeURIComponent(v.name||'')+'" class="vendor-item">'+esc(v.name)+'</a>';
     }).join('');
     document.getElementById('vendorTrack').innerHTML=html+html;
   }catch(e){document.getElementById('vendorTrack').innerHTML='<div style="color:#94A3B8;font-size:13px;padding:10px">Vendors loading — please refresh</div>'}
 }
-// Select placeholder colour: grey when "Select Service Category..." , dark when a real category chosen
 var catSel=document.getElementById('cat');function syncCatPlaceholder(){if(catSel) catSel.setAttribute('data-placeholder', catSel.value===''?'true':'false');}if(catSel){catSel.addEventListener('change',syncCatPlaceholder);syncCatPlaceholder();}
 document.getElementById('searchForm').addEventListener('submit',function(e){e.preventDefault();var sel=document.getElementById('cat');var err=document.getElementById('searchErr');var url=sel.value;var kw=document.getElementById('kw').value.trim();if(!url){err.style.display='block';return}err.style.display='none';if(kw){url+=(url.indexOf('?')!==-1?'&':'?')+'search='+encodeURIComponent(kw)}window.location.href=url});
 renderAZFilter();renderAZ('ALL');renderHeads();renderSectors();initIcons();loadVendors();
 </script>
-
-
-<!-- ========================================== -->
-<!-- FLOATING BUTTONS & MODALS START            -->
-<!-- ========================================== -->
-
 <style>
-  /* Floating Buttons Container */
-  .csvn-floating-menu {
-    position: fixed;
-    right: 20px;
-    top: 50%;
-    transform: translateY(-50%);
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    z-index: 9999;
-  }
-
-  /* Base Button Style */
-  .csvn-float-btn {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 70px;
-    height: 70px;
-    border-radius: 12px;
-    border: none;
-    color: white;
-    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-    font-weight: 700;
-    font-size: 11px;
-    text-align: center;
-    cursor: pointer;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-    transition: transform 0.2s, box-shadow 0.2s;
-    text-transform: uppercase;
-    line-height: 1.2;
-  }
-
-  .csvn-float-btn:hover {
-    transform: scale(1.05);
-    box-shadow: 0 6px 16px rgba(0,0,0,0.2);
-  }
-
-  /* Specific Colors */
-  .btn-post-free { background: #0F172A; } /* Dark Navy */
-  .btn-sell { background: #DC2626; }      /* Red */
-  .btn-buy { background: #16A34A; }       /* Green */
-
-  /* Chat Bubble */
-  .csvn-chat-bubble {
-    position: fixed;
-    right: 20px;
-    bottom: 20px;
-    width: 60px;
-    height: 60px;
-    background: #E11D48;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: white;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-    cursor: pointer;
-    z-index: 9999;
-    transition: transform 0.2s;
-  }
-  .csvn-chat-bubble:hover { transform: scale(1.1); }
-  .csvn-chat-bubble svg { width: 30px; height: 30px; fill: currentColor; }
-
-  /* Mobile Responsive */
-  @media (max-width: 768px) {
-    .csvn-floating-menu { right: 10px; gap: 8px; }
-    .csvn-float-btn { width: 60px; height: 60px; font-size: 10px; }
-    .csvn-chat-bubble { right: 10px; bottom: 10px; width: 50px; height: 50px; }
-  }
-
-  /* Modal Popup Styles */
-  .csvn-modal {
-    display: none;
-    position: fixed;
-    top: 0; left: 0; width: 100%; height: 100%;
-    background: rgba(15, 23, 42, 0.7);
-    z-index: 10000;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-  }
-  .csvn-modal.active { display: flex; }
-  
-  .csvn-modal-content {
-    background: #fff;
-    width: 100%;
-    max-width: 450px;
-    border-radius: 16px;
-    padding: 24px;
-    position: relative;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
-    font-family: 'Inter', system-ui, sans-serif;
-    animation: slideUp 0.3s ease;
-  }
-
-  @keyframes slideUp {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  .csvn-modal-close {
-    position: absolute;
-    top: 15px; right: 15px;
-    background: none; border: none;
-    font-size: 24px; color: #64748B;
-    cursor: pointer; line-height: 1;
-  }
-  .csvn-modal-close:hover { color: #0F172A; }
-
-  .csvn-modal h3 {
-    margin: 0 0 16px; font-size: 20px; color: #0F172A;
-    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-  }
-
-  .csvn-form-group { margin-bottom: 12px; }
-  .csvn-form-group input, .csvn-form-group textarea, .csvn-form-group select {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #CBD5E1;
-    border-radius: 8px;
-    font-family: inherit;
-    font-size: 14px;
-    outline: none;
-    background: #F8FAFC;
-  }
-  .csvn-form-group input:focus, .csvn-form-group textarea:focus, .csvn-form-group select:focus {
-    border-color: #0D9BF0;
-    background: #fff;
-  }
-  
-  .csvn-submit-btn {
-    width: 100%;
-    padding: 14px;
-    border: none;
-    border-radius: 8px;
-    color: white;
-    font-weight: 700;
-    font-size: 15px;
-    cursor: pointer;
-    margin-top: 8px;
-  }
+  .csvn-floating-menu{position:fixed;right:14px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px;z-index:9999}
+  .csvn-float-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;width:56px;height:60px;border-radius:11px;border:none;color:white;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:700;font-size:10px;text-align:center;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.15);transition:all .2s ease-in-out;text-transform:uppercase;line-height:1.2;padding:6px 3px}
+  .csvn-float-btn svg{width:18px;height:18px;fill:currentColor;margin-bottom:4px}
+  .csvn-float-btn:hover{transform:translateX(-3px);box-shadow:0 5px 14px rgba(0,0,0,.22)}
+  .btn-post-free{background:#0F172A}
+  .btn-sell{background:#DC2626}
+  .btn-buy{background:#16A34A}
+  .csvn-chat-bubble{position:fixed;right:14px;bottom:14px;width:50px;height:50px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;box-shadow:0 4px 12px rgba(0,0,0,.2);cursor:pointer;z-index:9999;transition:transform .2s}
+  .csvn-chat-bubble:hover{transform:scale(1.08)}
+  .csvn-chat-bubble svg{width:26px;height:26px;fill:currentColor}
+  @media(max-width:768px){.csvn-floating-menu{right:8px;gap:6px}.csvn-float-btn{width:50px;height:54px;font-size:9px}.csvn-float-btn svg{width:16px;height:16px}.csvn-chat-bubble{right:10px;bottom:10px;width:44px;height:44px}.csvn-chat-bubble svg{width:22px;height:22px}}
+  .csvn-modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(15,23,42,.7);z-index:10000;align-items:center;justify-content:center;padding:20px}
+  .csvn-modal.active{display:flex}
+  .csvn-modal-content{background:#fff;width:100%;max-width:450px;border-radius:16px;padding:24px;position:relative;box-shadow:0 20px 40px rgba(0,0,0,.2);font-family:'Inter',system-ui,sans-serif;animation:slideUp .3s ease}
+  @keyframes slideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+  .csvn-modal-close{position:absolute;top:15px;right:15px;background:none;border:none;font-size:24px;color:#64748B;cursor:pointer;line-height:1}
+  .csvn-modal-close:hover{color:#0F172A}
+  .csvn-modal h3{margin:0 0 16px;font-size:20px;color:#0F172A;font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+  .csvn-form-group{margin-bottom:12px}
+  .csvn-form-group input,.csvn-form-group textarea,.csvn-form-group select{width:100%;padding:12px;border:1px solid #CBD5E1;border-radius:8px;font-family:inherit;font-size:14px;outline:none;background:#F8FAFC}
+  .csvn-form-group input:focus,.csvn-form-group textarea:focus,.csvn-form-group select:focus{border-color:#0D9BF0;background:#fff}
+  .csvn-submit-btn{width:100%;padding:14px;border:none;border-radius:8px;color:white;font-weight:700;font-size:15px;cursor:pointer;margin-top:8px}
 </style>
-<!-- ========================================== -->
-<!-- FLOATING BUTTONS & MODALS START            -->
-<!-- ========================================== -->
-
-<style>
-  /* Floating Buttons Container */
-  .csvn-floating-menu {
-    position: fixed;
-    right: 20px;
-    top: 50%;
-    transform: translateY(-50%);
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    z-index: 9999;
-  }
-
-  /* Base Button Style */
-  .csvn-float-btn {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 70px;
-    height: 75px;
-    border-radius: 12px;
-    border: none;
-    color: white;
-    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-    font-weight: 700;
-    font-size: 11px;
-    text-align: center;
-    cursor: pointer;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-    transition: all 0.2s ease-in-out;
-    text-transform: uppercase;
-    line-height: 1.2;
-    padding: 8px 4px;
-  }
-
-  /* Icons inside buttons */
-  .csvn-float-btn svg {
-    width: 22px;
-    height: 22px;
-    fill: currentColor;
-    margin-bottom: 5px;
-  }
-
-  .csvn-float-btn:hover {
-    transform: translateX(-5px);
-    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
-  }
-
-  /* Specific Colors */
-  .btn-post-free { background: #0F172A; } /* Dark Navy */
-  .btn-sell { background: #DC2626; }      /* Red */
-  .btn-buy { background: #16A34A; }       /* Green */
-
-  /* WhatsApp Chat Bubble */
-  .csvn-chat-bubble {
-    position: fixed;
-    right: 20px;
-    bottom: 20px;
-    width: 60px;
-    height: 60px;
-    background: #25D366; /* Official WhatsApp Green */
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: white;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-    cursor: pointer;
-    z-index: 9999;
-    transition: transform 0.2s;
-  }
-  .csvn-chat-bubble:hover { transform: scale(1.1); }
-  .csvn-chat-bubble svg { width: 35px; height: 35px; fill: currentColor; }
-
-  /* Mobile Responsive */
-  @media (max-width: 768px) {
-    .csvn-floating-menu { right: 10px; gap: 8px; }
-    .csvn-float-btn { width: 60px; height: 65px; font-size: 10px; }
-    .csvn-float-btn svg { width: 18px; height: 18px; margin-bottom: 3px; }
-    .csvn-chat-bubble { right: 15px; bottom: 15px; width: 50px; height: 50px; }
-    .csvn-chat-bubble svg { width: 28px; height: 28px; }
-  }
-
-  /* Modal Popup Styles (Unchanged) */
-  .csvn-modal {
-    display: none;
-    position: fixed;
-    top: 0; left: 0; width: 100%; height: 100%;
-    background: rgba(15, 23, 42, 0.7);
-    z-index: 10000;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-  }
-  .csvn-modal.active { display: flex; }
-  
-  .csvn-modal-content {
-    background: #fff;
-    width: 100%;
-    max-width: 450px;
-    border-radius: 16px;
-    padding: 24px;
-    position: relative;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
-    font-family: 'Inter', system-ui, sans-serif;
-    animation: slideUp 0.3s ease;
-  }
-
-  @keyframes slideUp {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  .csvn-modal-close {
-    position: absolute;
-    top: 15px; right: 15px;
-    background: none; border: none;
-    font-size: 24px; color: #64748B;
-    cursor: pointer; line-height: 1;
-  }
-  .csvn-modal-close:hover { color: #0F172A; }
-
-  .csvn-modal h3 {
-    margin: 0 0 16px; font-size: 20px; color: #0F172A;
-    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-  }
-
-  .csvn-form-group { margin-bottom: 12px; }
-  .csvn-form-group input, .csvn-form-group textarea, .csvn-form-group select {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #CBD5E1;
-    border-radius: 8px;
-    font-family: inherit;
-    font-size: 14px;
-    outline: none;
-    background: #F8FAFC;
-  }
-  .csvn-form-group input:focus, .csvn-form-group textarea:focus, .csvn-form-group select:focus {
-    border-color: #0D9BF0;
-    background: #fff;
-  }
-  
-  .csvn-submit-btn {
-    width: 100%;
-    padding: 14px;
-    border: none;
-    border-radius: 8px;
-    color: white;
-    font-weight: 700;
-    font-size: 15px;
-    cursor: pointer;
-    margin-top: 8px;
-  }
-</style>
-
-<!-- Floating Buttons with Icons -->
 <div class="csvn-floating-menu">
-  <button class="csvn-float-btn btn-post-free" onclick="openCsvnModal('modal-post')">
-    <!-- Document Icon -->
-    <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
-    Post<br>Free
-  </button>
-  <button class="csvn-float-btn btn-sell" onclick="openCsvnModal('modal-sell')">
-    <!-- Tag Icon -->
-    <svg viewBox="0 0 24 24"><path d="M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.41l9 9c.36.36.86.59 1.41.59s1.05-.22 1.41-.59l7-7c.36-.36.59-.86.59-1.41s-.23-1.06-.59-1.42zM5.5 7C4.67 7 4 6.33 4 5.5S4.67 4 5.5 4 7 4.67 7 5.5 6.33 7 5.5 7z"/></svg>
-    Sell
-  </button>
-  <button class="csvn-float-btn btn-buy" onclick="openCsvnModal('modal-buy')">
-    <!-- Cart Icon -->
-    <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
-    Buy
-  </button>
+  <button class="csvn-float-btn btn-post-free" onclick="openCsvnModal('modal-post')"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>Post<br>Free</button>
+  <button class="csvn-float-btn btn-sell" onclick="openCsvnModal('modal-sell')"><svg viewBox="0 0 24 24"><path d="M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.41l9 9c.36.36.86.59 1.41.59s1.05-.22 1.41-.59l7-7c.36-.36.59-.86.59-1.41s-.23-1.06-.59-1.42zM5.5 7C4.67 7 4 6.33 4 5.5S4.67 4 5.5 4 7 4.67 7 5.5 6.33 7 5.5 7z"/></svg>Sell</button>
+  <button class="csvn-float-btn btn-buy" onclick="openCsvnModal('modal-buy')"><svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>Buy</button>
 </div>
-
-<!-- Chat Bubble (Official WhatsApp Icon) -->
-<a href="https://wa.me/918793932827" target="_blank" class="csvn-chat-bubble" aria-label="Chat on WhatsApp">
-  <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.264 8.264 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 0 1 2.41 5.83c.02 4.54-3.68 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
-</a>
-
-<!-- ================= MODALS (POPUPS) ================= -->
-
-<!-- 1. POST REQUIREMENT MODAL -->
-<div id="modal-post" class="csvn-modal">
-  <div class="csvn-modal-content">
-    <button class="csvn-modal-close" onclick="closeCsvnModal('modal-post')">&times;</button>
-    <h3>Post Requirement (Free)</h3>
-    <form action="https://formsubmit.co/indiatrades1@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="New Post Requirement from CSVN">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://csvn.in/">
-      
-      <div class="csvn-form-group"><input type="text" name="name" placeholder="Your Name" required></div>
-      <div class="csvn-form-group"><input type="email" name="email" placeholder="Your Email" required></div>
-      <div class="csvn-form-group"><input type="tel" name="mobile" placeholder="Mobile Number" required></div>
-      <div class="csvn-form-group"><textarea name="requirement" rows="3" placeholder="What product/service are you looking for?" required></textarea></div>
-      <button type="submit" class="csvn-submit-btn btn-post-free">Submit Requirement</button>
-    </form>
-  </div>
-</div>
-
-<!-- 2. SELL MODAL -->
-<div id="modal-sell" class="csvn-modal">
-  <div class="csvn-modal-content">
-    <button class="csvn-modal-close" onclick="closeCsvnModal('modal-sell')">&times;</button>
-    <h3>Post a Sell Offer</h3>
-    <form action="https://formsubmit.co/indiatrades1@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="New Sell Offer from CSVN">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://csvn.in/">
-      
-      <div class="csvn-form-group"><input type="text" name="name" placeholder="Your Name / Company" required></div>
-      <div class="csvn-form-group"><input type="tel" name="mobile" placeholder="Mobile Number" required></div>
-      <div class="csvn-form-group"><input type="text" name="product" placeholder="Product/Service Name" required></div>
-      <div class="csvn-form-group"><textarea name="details" rows="3" placeholder="Details, quantity, pricing, etc." required></textarea></div>
-      <button type="submit" class="csvn-submit-btn btn-sell">Submit Sell Offer</button>
-    </form>
-  </div>
-</div>
-
-<!-- 3. BUY MODAL -->
-<div id="modal-buy" class="csvn-modal">
-  <div class="csvn-modal-content">
-    <button class="csvn-modal-close" onclick="closeCsvnModal('modal-buy')">&times;</button>
-    <h3>Post a Buy Requirement</h3>
-    <form action="https://formsubmit.co/indiatrades1@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="New Buy Requirement from CSVN">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://csvn.in/">
-      
-      <div class="csvn-form-group"><input type="text" name="name" placeholder="Your Name / Company" required></div>
-      <div class="csvn-form-group"><input type="tel" name="mobile" placeholder="Mobile Number" required></div>
-      <div class="csvn-form-group"><input type="text" name="product" placeholder="Product/Service you want to buy" required></div>
-      <div class="csvn-form-group"><textarea name="details" rows="3" placeholder="Quantity, specifications, etc." required></textarea></div>
-      <button type="submit" class="csvn-submit-btn btn-buy">Submit Buy Requirement</button>
-    </form>
-  </div>
-</div>
-
+<a href="https://wa.me/918793932827" target="_blank" class="csvn-chat-bubble" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.264 8.264 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 0 1 2.41 5.83c.02 4.54-3.68 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg></a>
+<div id="modal-post" class="csvn-modal"><div class="csvn-modal-content"><button class="csvn-modal-close" onclick="closeCsvnModal('modal-post')">&times;</button><h3>Post Requirement (Free)</h3><form action="https://formsubmit.co/indiatrades1@gmail.com" method="POST"><input type="hidden" name="_subject" value="New Post Requirement from CSVN"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="https://csvn.in/"><div class="csvn-form-group"><input type="text" name="name" placeholder="Your Name" required></div><div class="csvn-form-group"><input type="email" name="email" placeholder="Your Email" required></div><div class="csvn-form-group"><input type="tel" name="mobile" placeholder="Mobile Number" required></div><div class="csvn-form-group"><textarea name="requirement" rows="3" placeholder="What product/service are you looking for?" required></textarea></div><button type="submit" class="csvn-submit-btn btn-post-free">Submit Requirement</button></form></div></div>
+<div id="modal-sell" class="csvn-modal"><div class="csvn-modal-content"><button class="csvn-modal-close" onclick="closeCsvnModal('modal-sell')">&times;</button><h3>Post a Sell Offer</h3><form action="https://formsubmit.co/indiatrades1@gmail.com" method="POST"><input type="hidden" name="_subject" value="New Sell Offer from CSVN"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="https://csvn.in/"><div class="csvn-form-group"><input type="text" name="name" placeholder="Your Name / Company" required></div><div class="csvn-form-group"><input type="tel" name="mobile" placeholder="Mobile Number" required></div><div class="csvn-form-group"><input type="text" name="product" placeholder="Product/Service Name" required></div><div class="csvn-form-group"><textarea name="details" rows="3" placeholder="Details, quantity, pricing, etc." required></textarea></div><button type="submit" class="csvn-submit-btn btn-sell">Submit Sell Offer</button></form></div></div>
+<div id="modal-buy" class="csvn-modal"><div class="csvn-modal-content"><button class="csvn-modal-close" onclick="closeCsvnModal('modal-buy')">&times;</button><h3>Post a Buy Requirement</h3><form action="https://formsubmit.co/indiatrades1@gmail.com" method="POST"><input type="hidden" name="_subject" value="New Buy Requirement from CSVN"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="https://csvn.in/"><div class="csvn-form-group"><input type="text" name="name" placeholder="Your Name / Company" required></div><div class="csvn-form-group"><input type="tel" name="mobile" placeholder="Mobile Number" required></div><div class="csvn-form-group"><input type="text" name="product" placeholder="Product/Service you want to buy" required></div><div class="csvn-form-group"><textarea name="details" rows="3" placeholder="Quantity, specifications, etc." required></textarea></div><button type="submit" class="csvn-submit-btn btn-buy">Submit Buy Requirement</button></form></div></div>
 <script>
-  function openCsvnModal(id) {
-    document.getElementById(id).classList.add('active');
-    document.body.style.overflow = 'hidden'; 
-  }
-
-  function closeCsvnModal(id) {
-    document.getElementById(id).classList.remove('active');
-    document.body.style.overflow = 'auto'; 
-  }
-
-  window.onclick = function(event) {
-    if (event.target.classList.contains('csvn-modal')) {
-      event.target.classList.remove('active');
-      document.body.style.overflow = 'auto';
-    }
-  }
+  function openCsvnModal(id){document.getElementById(id).classList.add('active');document.body.style.overflow='hidden';}
+  function closeCsvnModal(id){document.getElementById(id).classList.remove('active');if(!document.getElementById('csvnLeadGate')||!document.getElementById('csvnLeadGate').classList.contains('show')){document.body.style.overflow='auto';}}
+  window.onclick=function(event){if(event.target.classList.contains('csvn-modal')){event.target.classList.remove('active');document.body.style.overflow='auto';}}
 </script>
-<!-- ========================================== -->
-<!-- FLOATING BUTTONS & MODALS END              -->
-<!-- ========================================== -->
-
-  <!-- Gate Pass      
-  
-  <style>
+<style>
 #csvnLeadGate{position:fixed;inset:0;background:rgba(15,23,42,.94);z-index:20000;display:none;align-items:center;justify-content:center;padding:16px}
 #csvnLeadGate.show{display:flex}
-.lead-card{background:#fff;width:100%;max-width:430px;border-radius:18px;padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.lead-card{background:#fff;width:100%;max-width:430px;border-radius:18px;padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.4);max-height:92vh;overflow:auto}
 .lead-card h2{font-size:21px;margin:0 0 6px;color:#0F172A}
 .lead-card p{font-size:13px;color:#64748B;line-height:1.6;margin:0 0 16px}
 .lead-card label{display:block;font-size:13px;font-weight:700;margin:12px 0 6px;color:#0F172A}
@@ -797,7 +394,6 @@ renderAZFilter();renderAZ('ALL');renderHeads();renderSectors();initIcons();loadV
 .lead-note{font-size:12px!important;color:#94A3B8!important;text-align:center;margin-top:12px!important}
 #leadError{display:none;color:#DC2626;font-size:13px;font-weight:600;margin-top:10px}
 </style>
-
 <div id="csvnLeadGate">
   <div class="lead-card">
     <h2>Please share your details to browse vendors</h2>
@@ -807,9 +403,9 @@ renderAZFilter();renderAZ('ALL');renderHeads();renderSectors();initIcons();loadV
       <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="_template" value="table">
       <label>Your Name</label>
-      <input id="leadName" name="Name" type="text" placeholder="Your name" required>
+      <input id="leadName" name="Name" type="text" placeholder="Your name" required autocomplete="name">
       <label>Mobile or Email</label>
-      <input id="leadContact" name="Mobile or Email" type="text" placeholder="Mobile number or Email" required>
+      <input id="leadContact" name="Mobile or Email" type="text" placeholder="Mobile number or Email" required autocomplete="tel">
       <label>What service do you need?</label>
       <textarea id="leadReq" name="Requirement" placeholder="Example: Housekeeping in Pune"></textarea>
       <button class="lead-btn" id="leadBtn" type="submit">Continue to Browse Vendors</button>
@@ -818,8 +414,7 @@ renderAZFilter();renderAZ('ALL');renderHeads();renderSectors();initIcons();loadV
     </form>
   </div>
 </div>
-<iframe name="hiddenLeadFrame" style="display:none"></iframe>
-
+<iframe name="hiddenLeadFrame" style="display:none" title="form"></iframe>
 <script>
 var LEAD_KEY = 'csvn_lead_v2';
 var THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
@@ -847,6 +442,5 @@ document.getElementById('leadForm').addEventListener('submit', function(e){
   setTimeout(function(){ hideLead(); }, 1500);
 });
 </script>
-  
 </body>
 </html>
