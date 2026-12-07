@@ -839,28 +839,6 @@ renderAZFilter();renderAZ('ALL');renderHeads();renderSectors();initIcons();loadV
 #gateError{display:none;color:#DC2626;font-size:13px;font-weight:600;margin-top:10px}
 </style>
 
-<div id="csvnGate">
-  <div class="gate-card">
-    <h2>Please share your details to browse vendors</h2>
-    <p>Fill once, then browse all vendors and vendor details.</p>
-    <form id="gateForm" action="https://formsubmit.co/indiatrades1@gmail.com" method="POST" target="hiddenFrame">
-      <input type="hidden" name="_subject" value="New Lead to Browse Vendors - CSVN">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_template" value="table">
-      <label>Your Name</label>
-      <input id="gateName" name="Name" type="text" placeholder="Your name" required>
-      <label>Mobile or Email</label>
-      <input id="gateContact" name="Mobile or Email" type="text" placeholder="Mobile number or Email" required>
-      <label>What service do you need?</label>
-      <textarea id="gateReq" name="Requirement" placeholder="Example: Housekeeping in Pune"></textarea>
-      <button class="gate-btn" id="gateBtn" type="submit">Continue to Browse Vendors</button>
-      <p id="gateError"></p>
-      <p class="gate-note">Your details are safe. We will not share them.</p>
-    </form>
-  </div>
-</div>
-<iframe name="hiddenFrame" style="display:none"></iframe>
-
 <style>
 #csvnLeadGate{position:fixed;inset:0;background:rgba(15,23,42,.94);z-index:20000;display:none;align-items:center;justify-content:center;padding:16px}
 #csvnLeadGate.show{display:flex}
@@ -881,27 +859,24 @@ renderAZFilter();renderAZ('ALL');renderHeads();renderSectors();initIcons();loadV
   <div class="lead-card">
     <h2>Please share your details to browse vendors</h2>
     <p>Fill once, then browse all vendors and vendor details.</p>
-    <form id="leadForm" action="https://formsubmit.co/indiatrades1@gmail.com" method="POST" target="hiddenLeadFrame">
-      <input type="hidden" name="_subject" value="New Lead to Browse Vendors - CSVN">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_template" value="table">
+    <form id="leadForm">
       <label>Your Name</label>
-      <input id="leadName" name="Name" type="text" placeholder="Your name" required>
+      <input id="leadName" type="text" placeholder="Your name" required>
       <label>Mobile or Email</label>
-      <input id="leadContact" name="Mobile or Email" type="text" placeholder="Mobile number or Email" required>
+      <input id="leadContact" type="text" placeholder="Mobile number or Email" required>
       <label>What service do you need?</label>
-      <textarea id="leadReq" name="Requirement" placeholder="Example: Housekeeping in Pune"></textarea>
+      <textarea id="leadReq" placeholder="Example: Housekeeping in Pune"></textarea>
       <button class="lead-btn" id="leadBtn" type="submit">Continue to Browse Vendors</button>
       <p id="leadError"></p>
       <p class="lead-note">Your details are safe. We will not share them.</p>
     </form>
   </div>
 </div>
-<iframe name="hiddenLeadFrame" style="display:none"></iframe>
 
 <script>
 var LEAD_KEY = 'csvn_lead_v2';
 var THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
+var WEB3_KEY = 'YOUR_WEB3FORMS_KEY';
 function hasLead(){
   try{
     var raw = localStorage.getItem(LEAD_KEY);
@@ -914,16 +889,43 @@ function showLead(){ document.getElementById('csvnLeadGate').classList.add('show
 function hideLead(){ document.getElementById('csvnLeadGate').classList.remove('show'); document.body.style.overflow = 'auto'; }
 if(!hasLead()){ showLead(); }
 document.getElementById('leadForm').addEventListener('submit', function(e){
+  e.preventDefault();
   var name = document.getElementById('leadName').value.trim();
   var contact = document.getElementById('leadContact').value.trim();
+  var req = document.getElementById('leadReq').value.trim();
   var err = document.getElementById('leadError');
   err.style.display = 'none';
-  if(!name || !contact){ err.textContent = 'Please fill name and mobile or email.'; err.style.display = 'block'; e.preventDefault(); return; }
-  try{ localStorage.setItem(LEAD_KEY, JSON.stringify({name: name, contact: contact, req: document.getElementById('leadReq').value.trim(), ts: Date.now()})); }catch(e2){}
+  if(!name || !contact){ err.textContent = 'Please fill name and mobile or email.'; err.style.display = 'block'; return; }
+  if(WEB3_KEY === 'YOUR_WEB3FORMS_KEY'){ err.textContent = 'Please add your Web3Forms key in code.'; err.style.display = 'block'; return; }
+  var isEmail = contact.indexOf('@') !== -1;
   var btn = document.getElementById('leadBtn');
   btn.disabled = true;
-  btn.textContent = 'Please wait, opening vendors...';
-  setTimeout(function(){ hideLead(); }, 1200);
+  btn.textContent = 'Please wait...';
+  var payload = {
+    access_key: WEB3_KEY,
+    name: name,
+    email: isEmail ? contact : 'lead@csvn.in',
+    mobile: isEmail ? 'Not provided' : contact,
+    contact: contact,
+    message: req || 'Wants to browse vendors',
+    subject: 'New Lead to Browse Vendors - ' + name,
+    from_name: 'CSVN.in'
+  };
+  fetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+    body: JSON.stringify(payload)
+  }).then(function(r){ return r.json(); }).then(function(res){
+    if(!res.success){ throw new Error('failed'); }
+    try{ localStorage.setItem(LEAD_KEY, JSON.stringify({name: name, contact: contact, req: req, ts: Date.now()})); }catch(e2){}
+    btn.textContent = 'Welcome, opening vendors...';
+    setTimeout(function(){ hideLead(); }, 600);
+  }).catch(function(){
+    err.textContent = 'Mail not sent. Please check your Web3Forms key and try again.';
+    err.style.display = 'block';
+    btn.disabled = false;
+    btn.textContent = 'Continue to Browse Vendors';
+  });
 });
 </script>
 
