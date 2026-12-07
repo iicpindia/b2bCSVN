@@ -781,7 +781,111 @@ renderAZFilter();renderAZ('ALL');renderHeads();renderSectors();initIcons();loadV
 <!-- ========================================== -->
 
 
+<style>
+#csvnGate{position:fixed;inset:0;background:rgba(15,23,42,.94);z-index:20000;display:none;align-items:center;justify-content:center;padding:16px}
+#csvnGate.show{display:flex}
+.gate-card{background:#fff;width:100%;max-width:440px;border-radius:18px;padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.gate-logo{font-size:28px;font-weight:800;letter-spacing:-.02em;color:#0F172A}
+.gate-logo span{color:#38B6FF}
+.gate-card h2{font-size:22px;margin:10px 0 6px;color:#0F172A}
+.gate-card p{font-size:13px;color:#64748B;line-height:1.6;margin:0 0 16px}
+.gate-card label{display:block;font-size:13px;font-weight:700;margin:12px 0 6px;color:#0F172A}
+.gate-card input,.gate-card textarea{width:100%;padding:12px 13px;border:1px solid #CBD5E1;border-radius:11px;font-size:14px;font-family:inherit;background:#F8FAFC;color:#0F172A}
+.gate-card textarea{min-height:80px;resize:vertical}
+.gate-card input:focus,.gate-card textarea:focus{outline:none;border-color:#0D9BF0;background:#fff;box-shadow:0 0 0 3px #EFF6FF}
+.gate-btn{width:100%;padding:14px;border:0;border-radius:12px;background:#0D9BF0;color:#fff;font-size:15px;font-weight:800;cursor:pointer;margin-top:16px}
+.gate-btn:disabled{opacity:.6;cursor:not-allowed}
+.gate-note{font-size:12px!important;color:#94A3B8!important;text-align:center;margin-top:12px!important}
+.gate-or{text-align:center;font-size:12px;color:#94A3B8;margin:4px 0}
+#gateError{display:none;color:#DC2626;font-size:13px;font-weight:600;margin-top:10px}
+</style>
 
+<div id="csvnGate">
+  <div class="gate-card">
+    <div class="gate-logo">CSV<span>N</span></div>
+    <h2>Get Your Free Pass</h2>
+    <p>Fill once to unlock CSVN.in. Your pass is valid for 30 days on this device. No OTP, no payment.</p>
+    <form id="gateForm">
+      <label>Your Name *</label>
+      <input id="gateName" type="text" placeholder="Your full name" required>
+      <label>Email *</label>
+      <input id="gateEmail" type="email" placeholder="you@company.com">
+      <p class="gate-or">OR</p>
+      <label>Mobile Number *</label>
+      <input id="gateMobile" type="tel" placeholder="10-digit mobile number">
+      <label>Your Requirement *</label>
+      <textarea id="gateReq" placeholder="Example: Need housekeeping for office in Pune, 2000 sq ft" required></textarea>
+      <p style="font-size:12px;color:#64748B;margin:8px 0 0">Fill Email or Mobile, any one is enough.</p>
+      <button class="gate-btn" id="gateBtn" type="submit">Get Pass - Unlock Website</button>
+      <p id="gateError"></p>
+      <p class="gate-note">Pass valid for 30 days. We never ask for OTP, UPI PIN or card details.</p>
+    </form>
+  </div>
+</div>
+
+<script>
+var GATE_KEY = 'csvn_pass_v1';
+var THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
+function hasValidPass(){
+  try{
+    var raw = localStorage.getItem(GATE_KEY);
+    if(!raw) return false;
+    var data = JSON.parse(raw);
+    if(!data || !data.ts) return false;
+    return (Date.now() - data.ts) < THIRTY_DAYS;
+  }catch(e){ return false; }
+}
+function showGate(){
+  document.getElementById('csvnGate').classList.add('show');
+  document.body.style.overflow = 'hidden';
+}
+function hideGate(){
+  document.getElementById('csvnGate').classList.remove('show');
+  document.body.style.overflow = 'auto';
+}
+if(!hasValidPass()){
+  showGate();
+}
+document.getElementById('gateForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var name = document.getElementById('gateName').value.trim();
+  var email = document.getElementById('gateEmail').value.trim();
+  var mobile = document.getElementById('gateMobile').value.trim();
+  var req = document.getElementById('gateReq').value.trim();
+  var err = document.getElementById('gateError');
+  err.style.display = 'none';
+  if(!name){ err.textContent = 'Please enter your name.'; err.style.display = 'block'; return; }
+  if(!email && !mobile){ err.textContent = 'Please fill Email or Mobile, any one.'; err.style.display = 'block'; return; }
+  if(email && email.indexOf('@') === -1){ err.textContent = 'Please enter a valid email.'; err.style.display = 'block'; return; }
+  if(mobile && mobile.replace(/[^0-9]/g,'').length < 10){ err.textContent = 'Please enter a valid 10-digit mobile number.'; err.style.display = 'block'; return; }
+  if(req.length < 5){ err.textContent = 'Please write your requirement.'; err.style.display = 'block'; return; }
+  var btn = document.getElementById('gateBtn');
+  btn.disabled = true;
+  btn.textContent = 'Getting Your Pass...';
+  var payload = {
+    Name: name,
+    Email: email || 'Not provided',
+    Mobile: mobile || 'Not provided',
+    Requirement: req,
+    Source: 'CSVN.in - Get Pass Gate',
+    _subject: 'New Get Pass - ' + name + ' | CSVN',
+    _template: 'table',
+    _captcha: 'false'
+  };
+  fetch('https://formsubmit.co/ajax/indiatrades1@gmail.com', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+    body: JSON.stringify(payload)
+  }).catch(function(){})
+  .finally(function(){
+    try{
+      localStorage.setItem(GATE_KEY, JSON.stringify({name: name, email: email, mobile: mobile, requirement: req, ts: Date.now()}));
+    }catch(e){}
+    btn.textContent = 'Pass Activated - Welcome';
+    setTimeout(function(){ hideGate(); }, 600);
+  });
+});
+</script>
 
   
 </body>
