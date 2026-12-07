@@ -861,31 +861,69 @@ renderAZFilter();renderAZ('ALL');renderHeads();renderSectors();initIcons();loadV
 </div>
 <iframe name="hiddenFrame" style="display:none"></iframe>
 
+<style>
+#csvnLeadGate{position:fixed;inset:0;background:rgba(15,23,42,.94);z-index:20000;display:none;align-items:center;justify-content:center;padding:16px}
+#csvnLeadGate.show{display:flex}
+.lead-card{background:#fff;width:100%;max-width:430px;border-radius:18px;padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.lead-card h2{font-size:21px;margin:0 0 6px;color:#0F172A}
+.lead-card p{font-size:13px;color:#64748B;line-height:1.6;margin:0 0 16px}
+.lead-card label{display:block;font-size:13px;font-weight:700;margin:12px 0 6px;color:#0F172A}
+.lead-card input,.lead-card textarea{width:100%;padding:12px 13px;border:1px solid #CBD5E1;border-radius:11px;font-size:14px;font-family:inherit;background:#F8FAFC;color:#0F172A}
+.lead-card textarea{min-height:76px;resize:vertical}
+.lead-card input:focus,.lead-card textarea:focus{outline:none;border-color:#0D9BF0;background:#fff}
+.lead-btn{width:100%;padding:14px;border:0;border-radius:12px;background:#0D9BF0;color:#fff;font-size:15px;font-weight:800;cursor:pointer;margin-top:16px}
+.lead-btn:disabled{opacity:.6}
+.lead-note{font-size:12px!important;color:#94A3B8!important;text-align:center;margin-top:12px!important}
+#leadError{display:none;color:#DC2626;font-size:13px;font-weight:600;margin-top:10px}
+</style>
+
+<div id="csvnLeadGate">
+  <div class="lead-card">
+    <h2>Please share your details to browse vendors</h2>
+    <p>Fill once, then browse all vendors and vendor details.</p>
+    <form id="leadForm" action="https://formsubmit.co/indiatrades1@gmail.com" method="POST" target="hiddenLeadFrame">
+      <input type="hidden" name="_subject" value="New Lead to Browse Vendors - CSVN">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <label>Your Name</label>
+      <input id="leadName" name="Name" type="text" placeholder="Your name" required>
+      <label>Mobile or Email</label>
+      <input id="leadContact" name="Mobile or Email" type="text" placeholder="Mobile number or Email" required>
+      <label>What service do you need?</label>
+      <textarea id="leadReq" name="Requirement" placeholder="Example: Housekeeping in Pune"></textarea>
+      <button class="lead-btn" id="leadBtn" type="submit">Continue to Browse Vendors</button>
+      <p id="leadError"></p>
+      <p class="lead-note">Your details are safe. We will not share them.</p>
+    </form>
+  </div>
+</div>
+<iframe name="hiddenLeadFrame" style="display:none"></iframe>
+
 <script>
-var GATE_KEY = 'csvn_lead_v1';
+var LEAD_KEY = 'csvn_lead_v2';
 var THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
 function hasLead(){
   try{
-    var raw = localStorage.getItem(GATE_KEY);
+    var raw = localStorage.getItem(LEAD_KEY);
     if(!raw) return false;
     var d = JSON.parse(raw);
     return (Date.now() - d.ts) < THIRTY_DAYS;
   }catch(e){ return false; }
 }
-function showGate(){ document.getElementById('csvnGate').classList.add('show'); document.body.style.overflow = 'hidden'; }
-function hideGate(){ document.getElementById('csvnGate').classList.remove('show'); document.body.style.overflow = 'auto'; }
-if(!hasLead()){ showGate(); }
-document.getElementById('gateForm').addEventListener('submit', function(e){
-  var name = document.getElementById('gateName').value.trim();
-  var contact = document.getElementById('gateContact').value.trim();
-  var err = document.getElementById('gateError');
+function showLead(){ document.getElementById('csvnLeadGate').classList.add('show'); document.body.style.overflow = 'hidden'; }
+function hideLead(){ document.getElementById('csvnLeadGate').classList.remove('show'); document.body.style.overflow = 'auto'; }
+if(!hasLead()){ showLead(); }
+document.getElementById('leadForm').addEventListener('submit', function(e){
+  var name = document.getElementById('leadName').value.trim();
+  var contact = document.getElementById('leadContact').value.trim();
+  var err = document.getElementById('leadError');
   err.style.display = 'none';
   if(!name || !contact){ err.textContent = 'Please fill name and mobile or email.'; err.style.display = 'block'; e.preventDefault(); return; }
-  try{ localStorage.setItem(GATE_KEY, JSON.stringify({name: name, contact: contact, req: document.getElementById('gateReq').value.trim(), ts: Date.now()})); }catch(e2){}
-  var btn = document.getElementById('gateBtn');
+  try{ localStorage.setItem(LEAD_KEY, JSON.stringify({name: name, contact: contact, req: document.getElementById('leadReq').value.trim(), ts: Date.now()})); }catch(e2){}
+  var btn = document.getElementById('leadBtn');
   btn.disabled = true;
   btn.textContent = 'Please wait, opening vendors...';
-  setTimeout(function(){ hideGate(); }, 1200);
+  setTimeout(function(){ hideLead(); }, 1200);
 });
 </script>
 
